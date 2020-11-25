@@ -4,15 +4,15 @@ import PropTypes from 'prop-types';
 import { FormNext } from 'grommet-icons';
 
 const propTypes = {
-    about_stocks_data: PropTypes.string.isRequired,
+    about_data: PropTypes.string.isRequired,
 };
 
 const defaultProps = {
-    about_stocks_data: '',
+    about_data: '',
 };
 
-export default function WWWH({ about_stocks_data }) {
-    console.log("about_stocks_data", about_stocks_data);
+export default function WWWH({ about_data }) {
+    console.log("about_data", about_data);
     return (
         <React.Fragment>
             <Box pad={{ horizontal: "370px" }} margin={{ top: "25px", bottom: "25px" }}>
@@ -24,7 +24,7 @@ export default function WWWH({ about_stocks_data }) {
                     gap="medium"
                 >
                     {
-                        about_stocks_data.map((item, index) => (
+                        about_data.map((item, index) => (
                             <Box key={index} background="light-1" responsive elevation="small" round="5px">
                                 <Box direction="row-responsive" align="baseline" margin={{ top: "10px", left: "4px" }} >
                                     <Text size="40px" weight="bold">{item.topic}</Text>
@@ -34,7 +34,7 @@ export default function WWWH({ about_stocks_data }) {
                                 <Text size="18px" wordBreak="keep-all" margin="xsmall">{item.description}</Text>
                                 {
                                     item.steps && item.steps.length > 0 && item.steps.map((item, index) => (
-                                        <Text size="16px" wordBreak="keep-all" margin="small"><FormNext color="#c96" /> &nbsp; {item}</Text>
+                                        <Text size="17px" wordBreak="keep-all" margin="small"><FormNext color="#c96" /> &nbsp; {item}</Text>
                                     ))
                                 }
                             </Box>

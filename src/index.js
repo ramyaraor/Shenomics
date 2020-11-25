@@ -64,7 +64,7 @@ import PageNotFound from './components/main/pages/404';
 import AboutTwo from './components/main/pages/about-2';
 import MultiTab_PPF from './components/main/pages/MultiTab_PPF';
 import MultiTab_Stocks from './components/main/pages/MultiTab_Stocks';
-import MoneyAndYou from './components/main/pages/eachpage/money'
+import MultiTab_MutualFunds from './components/main/pages/MultiTab_MutualFunds';
 import ContactOne from './components/main/pages/contact-1';
 import ContactTwo from './components/main/pages/contact-2';
 import LoginOne from './components/main/pages/login';
@@ -205,9 +205,9 @@ export class Root extends Component {
 
                                 {/* Pages belonged in Page */}
                                 <Route exact path={ `${process.env.PUBLIC_URL}/pages/404`} component={ PageNotFound}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/ppf`} component={ MultiTab_PPF}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}stocks`} component={ MultiTab_Stocks}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/pages/eachpage/moneyandyou`} component={ MoneyAndYou}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/ppf`} component={ MultiTab_PPF}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/pages/about-2`} component={ AboutTwo}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/pages/contact`} component={ ContactOne}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/pages/contact-2`} component={ ContactTwo}/>

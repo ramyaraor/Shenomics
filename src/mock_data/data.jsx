@@ -1,3 +1,178 @@
+export const mutualfunds_about = [
+    {
+        topic: "What",
+        question: "is a Mutual Fund? ",
+        description: "Mutual Fund is a vehicle to mobilize funds to invest in various securities. Essentially, it is a pool of funds collected from investors like you and me. This money is invested in various securities to earn profits and those profits are distributed to the investors. ",
+        steps: ["A Mutual Fund is managed by an organization called the Asset Management Company. ", "The Asset Management Company appoints a Fund Manager for strategizing and making these investments. The Fund Manager plays a crucial role in deciding how the investment performs."]
+    },
+    {
+        topic: "Why",
+        question: "should you opt for Mutual Funds?",
+        description: "There are a myriad of options and there is a mutual fund for everyone and for every financial goal you may have. Invest in Mutual Funds if you want to grow your wealth and get higher returns for the money you saved up for meeting your goals. ",
+        steps: ["Mutual funds are an indirect way to invest in the stock market equity securities without having to take the burden of doing all the work yourself."]
+    },
+    {
+        topic: "How",
+        question: "can you open a Mutual Fund account?",
+        description: "A Mutual Fund account can be created very easily using several investment platforms. You may opt to purchase a Mutual Fund scheme directly on the website of an AMC. However, multiple Investment Management and Planning platforms have made it a hundred times simpler. ",
+        steps: ["A KYC is mandatory for first time investors.", "A PAN Card needs to be shown as an identity proof."]
+    },
+    {
+        topic: "Styles",
+        question: "of investing in mutual funds? ",
+        description: "Investors mostly have two majorly different styles of investments. They are either value investors and growth investors. ",
+        steps: ["Value investors are those who invest in companies with great potential to succeed in the future although they may be undervalued at present", "Growth investors are those that invest in companies with growing revenues and returns in the present."]
+    },
+    {
+        topic: "Approaches",
+        question: "of investing in mutual funds? ",
+        description: "Investors may use two broad approaches for making their investment decisions.  ",
+        steps: ["A top-down approach is one where the macro-economic factors (market situation) are analyzed first and then the industry is selected, following which company-specific matters are looked at", "A bottom-up approach first considers the company-related matters and then evaluates the industry, following which the macro-economic factors are considered."]
+    },
+];
+
+export const mutualfunds_advantages = [
+    {
+        info: 'Professional management',
+        details: 'They are managed professionally by Asset Management Companies that reduce the burden on your part as an investor leaving the main task of fund allocation to the experts who know it best ',
+    },
+    {
+        info: 'Cost-effective',
+        details: 'Cost of investment research, infrastructure, and operational charges are not borne by the investor due to end-to-end management of the fund being taken up by the AMC.',
+    },
+    {
+        info: 'Diversification',
+        details: 'The biggest advantage of Mutual Funds is the diversification. It spreads your money across various sectors and hence reduces risk.',
+    },
+    {
+        info: 'Liquidity',
+        details: 'You can easily move your money in and out of mutual funds',
+    },
+    {
+        info: 'Tax benefits',
+        details: 'Various tax benefits are available for investments in Mutual Funds.',
+    },
+    {
+        info: 'Convenient Options',
+        details: 'Investors can structure their liquidity preference and tax position according to their convenience.',
+    },
+    {
+        info: 'Regulatory comfort',
+        details: 'Mutual Funds are regulated by SEBI which has mandated strict checks and balances in the structure of the Mutual funds. Mutual funds hence offer that kind of protection to the investor.',
+    },
+    {
+        info: 'A systematic approach to investments ',
+        details: 'Through plans that are regular and timely, mutual funds help people develop a disciplined approach to financial investments. Systematic Investment Plan (SIP), Systematic Transfer Plan (STP), and Systematic Withdrawal Plan (SWP)',
+    }
+];
+
+
+export const mutualfunds_categories_1 = [
+    {
+        //   title: "Various ways of classifying Mutual funds. ",
+        title: "Based on the time period during which they are operational, they are classified into three types",
+        info: 'Open-ended funds',
+        details: 'These are open for investment round the year. Essentially, one can buy or sell units of mutual funds at any time.',
+    },
+    {
+        info: 'Close-ended funds',
+        details: 'These are open for investment for a limited period of time during which investors need to purchase the units. In order to provide liquidity, these units are then traded on stock exchange for the investors to redeem.',
+    },
+    {
+        info: 'Interval funds',
+        details: 'They are a combination of open-ended and closed-ended funds. They are not traded on the stock exchange as they open periodically for investors to buy back. The period when they are open-ended is called transaction period.',
+    }
+];
+
+export const mutualfunds_categories_2 = [
+    {
+        title: "Broadly speaking they can be classified into three types depending on the asset class they invest in.",
+        title_info: 'Equity Mutual Funds',
+        title_details: 'These are the funds that invest in equity securities. Equity means a piece of ownership in a company. Risk is higher and so is the return. ',
+        title_details_steps: ["Equity means a piece of ownership or stake in a company or organization. When an investor buys equity units of a mutual fund, he is essentially investing in a publicly traded or listed company in exchange for a portion of ownership. ", "As the company grows, he can either grow his money for the long-term or receive dividend payout from the profits.", "If the company doesn’t perform well, there may be losses incurred. There is no obligation for payback of the money invested in case of equity units. Hence, these are generally considered riskier than the others.", "However, the returns are much higher than the other schemes with a high potential for wealth creation."],
+        sub_title: "In a descending order of risk and return, here are the most common types of equity funds",
+        sub_types_details: "Different types of Equity Funds are as follows,",
+        sub_types: [{
+            sub_title_info: 'Thematic Funds',
+            sub_title_details: 'Invest in a theme for instance Pharma, IT, etc.',
+        },
+        {
+            sub_title_info: 'Focused Funds',
+            sub_title_details: 'Comprise a smaller variety with focus on just a few sectors.',
+        },
+        {
+            sub_title_info: 'Multi-cap funds',
+            sub_title_details: 'Diversified funds that invest across the market.',
+        },
+        {
+            sub_title_info: 'Dividend Yield Funds',
+            sub_title_details: 'Invest in stocks with high dividend declarations.',
+        },
+        {
+            sub_title_info: 'Index funds',
+            sub_title_details: 'Funds in-line with the market index.',
+        },
+        {
+            sub_title_info: 'ELSS',
+            sub_title_details: 'Equity Linked Saving Scheme for tax benefits and wealth growth.',
+        }]
+    },
+    {
+        title_info: 'Debt Mutual Funds ',
+        title_details: 'Debt securities offer interest rate on the investment and also generate fixed income. Risk is lower and so is the return.',
+        title_details_steps: ["Debt literally means loan. Similarly, debt mutual funds are similar to loans lent by the investor where a fixed income/interest is earned back.", "By virtue of their nature, debt funds are safer to invest as the investor is assured to get a fixed income or at the least the principal he paid for investment. ", "Debt funds are preferred if income generation is a necessity , Most of the Government or corporate bonds fall under this category. "],
+        sub_title: "In a descending order of risk and return, here are the most common types of balanced funds:",
+        sub_types: [{
+            sub_title_info: 'Credit Risk Fund',
+            sub_title_details: 'Junk bonds with high-yield and high-risk',
+        },
+        {
+            sub_title_info: 'Monthly Income Plans',
+            sub_title_details: 'Monthly Income Plans for regular fixed income options  ',
+        },
+        {
+            sub_title_info: 'Diversified Debt Funds',
+            sub_title_details: 'Give a broad market exposure ',
+        },
+        {
+            sub_title_info: 'Gilt Funds',
+            sub_title_details: 'Invest in Government Securities with zero credit risk',
+        },
+        {
+            sub_title_info: 'Liquid Funds',
+            sub_title_details: 'Can be liquidated easily and have a duration of less than 90 days',
+        },
+        {
+            sub_title_info: 'Arbitrage Funds',
+            sub_title_details: 'Low risk and high return schemes ',
+        }]
+    },
+    {
+        title_info: 'Hybrid Mutual Funds or Balanced Mutual funds ',
+        title_details: 'Hybrid Mutual Funds are a mixture of both Equity and Debt schemes. To offer the advantages in both and hence balance an investor’s portfolio.',
+        title_details_steps: ["Balanced funds could be equity-oriented or debt-oriented, i.e. have a greater share of their portfolio be invested in equity or debt respectively. "],
+        sub_title: "In a descending order of risk and return, here are the most common types of balanced funds:",
+        sub_types: [{
+            sub_title_info: 'Aggressive Balanced Funds: ',
+            sub_title_details: 'Equity exposure is 65% to 80%; Debt exposure is 20 to 35%',
+        },
+        {
+            sub_title_info: 'Dynamic Asset Allocation',
+            sub_title_details: 'Units shifted from equity to debt and vice-versa based on market and other factors',
+        },
+        {
+            sub_title_info: 'Conservative balanced fund',
+            sub_title_details: 'Equity exposure is 10 to 25% and debt exposure is 75 to 90%',
+        },
+        {
+            sub_title_info: 'Multi asset allocation',
+            sub_title_details: 'Invested in more than 3 asset classes',
+        },]
+    },
+];
+
+
+
 export const stocks_about = [
     {
         topic: "What",
@@ -371,11 +546,11 @@ export const stocks_tradingtypes = [
     },
     {
         long_form: "Fundamental trading",
-        steps: ["Fundamental trading is a method where a trader focuses on company-specific events to determine which stock to buy and when to buy it.","Trading on fundamentals is more closely associated with a buy-and-hold strategy rather than short-term trading. There are, however, specific instances where trading on fundamentals can generate substantial profits in a short period."]
+        steps: ["Fundamental trading is a method where a trader focuses on company-specific events to determine which stock to buy and when to buy it.", "Trading on fundamentals is more closely associated with a buy-and-hold strategy rather than short-term trading. There are, however, specific instances where trading on fundamentals can generate substantial profits in a short period."]
     },
     {
         long_form: "Momentum Trading",
-        steps: ["Momentum investing is a trading strategy in which investors buy securities that are rising and sell them when they look to have peaked. The goal is to work with volatility by finding buying opportunities in short-term uptrends and then sell when the securities start to lose momentum.","Trading on fundamentals is more closely associated with a buy-and-hold strategy rather than short-term trading. There are, however, specific instances where trading on fundamentals can generate substantial profits in a short period.", "Then, the investor takes the cash and looks for the next short-term uptrend, or buying opportunity, and repeats the process. Skilled traders understand when to enter into a position, how long to hold it for, and when to exit. They can also react to short-term, news-driven spikes or selloffs. "],
+        steps: ["Momentum investing is a trading strategy in which investors buy securities that are rising and sell them when they look to have peaked. The goal is to work with volatility by finding buying opportunities in short-term uptrends and then sell when the securities start to lose momentum.", "Trading on fundamentals is more closely associated with a buy-and-hold strategy rather than short-term trading. There are, however, specific instances where trading on fundamentals can generate substantial profits in a short period.", "Then, the investor takes the cash and looks for the next short-term uptrend, or buying opportunity, and repeats the process. Skilled traders understand when to enter into a position, how long to hold it for, and when to exit. They can also react to short-term, news-driven spikes or selloffs. "],
         note: "Risks of momentum trading include moving into a position too early, closing out too late, and getting distracted and missing key trends and technical deviations.",
     },
     {
@@ -399,7 +574,7 @@ export const stocks_tradingtypes = [
 export const stocks_ordertypes = [
     {
         long_form: "Market Order",
-        steps: ["The market order is the simplest order which is an order to purchase at the current asking price. This is like walking into the store and purchasing the toothpaste at the current price.","Think of using limit orders when you want to buy a stock as soon as possible. If you have done your research and the price is right, then a market order is the fastest way to purchase a stock."],
+        steps: ["The market order is the simplest order which is an order to purchase at the current asking price. This is like walking into the store and purchasing the toothpaste at the current price.", "Think of using limit orders when you want to buy a stock as soon as possible. If you have done your research and the price is right, then a market order is the fastest way to purchase a stock."],
         note: "The advantage of a market order is that as long as there are willing buyers and sellers, you are almost always guaranteed your order will be executed. The disadvantage is the price you pay when your order is executed may not be the price you expected."
     },
     {
@@ -407,7 +582,6 @@ export const stocks_ordertypes = [
         steps: ["A limit order is an order to sell at a higher specified price or buy at a lower specified price. For example, if you’re looking to buy toothpaste and you’re not willing to buy it for more than $1. You can set a limit order to tell the system to only purchase 5 boxes of toothpaste when the price is lower than $1. When a sale comes, the system will automatically execute the order and buys the 5 boxes at a price lower than $1.", "Think of using limit orders when you’re looking to automatically realize your gains or purchase a stock at a value."]
     },
 ];
-
 
 
 export const stocks_types = [
@@ -421,6 +595,6 @@ export const stocks_types = [
     },
     {
         long_form: "Small cap stocks",
-        steps: ["As is suggestive of the name, small cap stocks have the smallest value in the market as compared to its counterparts. These are small sized companies that have a market capitalization of upto INR 250 and have the potential to grow at a good pace in the future.", "Investors who are willing to commit to a long term and are not very particular about the current dividends, and are willing to stand their ground during price volatility, can make significant gains in the future.", "As an investor you can buy these stocks when they are available at a cheap price during the initial stage of the company. There is no surety about how the company will perform in the market since they are relatively new. ","Because these small cap companies are new they are highly volatile and their growth impacts the value and revenue of the company to a huge extent."]
+        steps: ["As is suggestive of the name, small cap stocks have the smallest value in the market as compared to its counterparts. These are small sized companies that have a market capitalization of upto INR 250 and have the potential to grow at a good pace in the future.", "Investors who are willing to commit to a long term and are not very particular about the current dividends, and are willing to stand their ground during price volatility, can make significant gains in the future.", "As an investor you can buy these stocks when they are available at a cheap price during the initial stage of the company. There is no surety about how the company will perform in the market since they are relatively new. ", "Because these small cap companies are new they are highly volatile and their growth impacts the value and revenue of the company to a huge extent."]
     },
 ];

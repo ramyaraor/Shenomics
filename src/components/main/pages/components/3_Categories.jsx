@@ -1,49 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Box, Drop, Grommet, Text, Grid, Heading, Avatar } from 'grommet-v2';
-import { Diamond } from 'grommet-icons';
+import { FormNext } from 'grommet-icons';
 
-const data = [
-  {
-  title: "Equity Funds",
-  sub_title: "Based on the time period during which they are operational, they are classified into three types",
-  }
-];
-
-const test_data = [
-  {
-    info: 'Open-ended funds',
-    details: 'These are open for investment round the year. Essentially, one can buy or sell units of mutual funds at any time.',
-  },
-  {
-    info: 'Close-ended funds',
-    details: 'These are open for investment for a limited period of time during which investors need to purchase the units. In order to provide liquidity, these units are then traded on stock exchange for the investors to redeem.',
-  },
-  {
-    info: 'Interval funds',
-    details: 'They are a combination of open-ended and closed-ended funds. They are not traded on the stock exchange as they open periodically for investors to buy back. The period when they are open-ended is called transaction period.',
-  }
-];
-
-
-
-// const test = [{
-//   category: "Equityfunds",
-//   sub_category:
-//   {
-//     "Sector-specific funds":
-//     {
-//       details: "These are mutual funds that invest in a specific sector. These can be sectors like infrastructure, banking, mining, etc. or specific segments like mid-cap, small-cap or large-cap segments. They are suitable for investors having a high risIndex funds are ideal for investors who want to invest in equity mutual funds but at the same time dont want to depend on the fund manager. An index mutual fund follows the same strategy as the index it is based on.k appetite and have the potential to give high returns",
-//       note: "here is the note",
-//     }
-//     ,
-//     "Index funds":
-//       { details: "Index funds are ideal for investors who want to invest in equity mutual funds but at the same time don't want to depend on the fund manager. An index mutual fund follows the same strategy as the index it is based on." },
-//     "Tax saving funds":
-//       { details: "These funds offer tax benefits to investors. They invest in equities and are also called Equity Linked Saving Schemes (ELSS). These type of schemes have a 3 year lock-in period. The investments in the scheme are eligible for tax deduction u/s 80C of the Income-Tax Act, 1961" },
-//   },
-// }];
-
-export default function SimpleDrop() {
+export default function Categories({ Categories_data }) {
   const targetRef = useRef();
 
   const [, setShowDrop] = useState(false);
@@ -53,7 +12,7 @@ export default function SimpleDrop() {
 
   return (
     <React.Fragment>
-      <Box background="light-1" border>
+      <Box margin="medium">
         <Grid
           fill
           columns={['20%', '60%', '20%']}
@@ -62,40 +21,46 @@ export default function SimpleDrop() {
             ['col1', 'col2', 'col3'],
           ]}
         >
-          <Box gridArea="col1" pad="small" background="light-5" />
-          <Box gridArea="col2" background="light-3">
-            <Text size="36px" weight="bold" style={{ textDecoration: "underline" }}>{data[0].title}</Text>
-            <Text size="20px" weight="600">{data[0].sub_title}</Text>
+          <Box gridArea="col1" pad="small" background="white" />
+          <Box gridArea="col2" background="light-1" pad={{ top: "20px", bottom: "20px" }}>
+            <Text size="36px" weight="bold" style={{ textDecoration: "underline" }}>{Categories_data[0].title}</Text>
+            <Box direction="row" pad={{ top: "15px", bottom: "20px", left: "20px" }} align="baseline">
+              <FormNext size="22px" color="#c96" /><Text size="22px" weight="500">{Categories_data[0].title}</Text>
+            </Box>
             {/* one sub category */}
-            {test_data.map((item, index) => (
-              <Box pad={{ bottom: "25px", left: "25px" }} gap="xsmall">
+            {Categories_data.map((item, index) => (
+              <Box pad={{ bottom: "25px", left: "45px" }} gap="small">
                 <Box direction="row" align="center" gap="small">
-                  <Avatar round="30%" size="30px" background="dark-2">{index + 1}</Avatar>
-                  <Text size="30px" weight="600">{item.info}</Text>
-                  </Box>
-                <Box elevation="small" background="light-1" pad="xsmall">
-                  <Text size="15px" wordBreak="break-word">{item.details}</Text>
-                  </Box>
+                  {/* <Avatar round="30%" size="25px" background="dark-3"><strong>{index + 1}</strong></Avatar> */}
+                  <Text size="22px" weight="500">{item.title_info} : </Text>
+                </Box>
+
+                <Box elevation="small" background="light-1" margin={{ left: "35px", right: "30px" }} pad="small" gap="small" border>
+                  <Text size="17px" wordBreak="break-word">{item.title_details}</Text>
+                  {item.title_details_steps && item.title_details_steps.map((stepitem, index) => (
+                    <Text size="17px" wordBreak="break-word"><FormNext size="22px" color="#c96" />{stepitem}</Text>
+                  ))}
+                  <Text size="22px" weight="500">{item.titlesub_types_details_info}</Text>
+                  {item.sub_types && item.sub_types.map((item) => (
+                    <Box pad="small" border elevation="small">
+                      <Text size="20px" weight="400"><FormNext size="22px" color="#c96" />{item.sub_title_info}</Text>
+                      <Text size="18px" margin={{ left: "80px" }}>{item.sub_title_details}</Text>
+                    </Box>
+                  ))
+                  }
+                  {/* done till here  */}
+                </Box>
               </Box>))
             }
-            {/* one sub category end*/}
-            {/* <Box pad={{ bottom: "25px", left: "25px" }} gap="xsmall">
-              <Box direction="row" align="center" gap="small"><Avatar round="30%" size="30px" background="dark-2">2</Avatar><Text size="30px" weight="600">Index funds</Text></Box>
-              <Box elevation="small" background="light-1" pad="xsmall"><Text size="15px" wordBreak="break-word"> Index funds are ideal for investors who want to invest in equity mutual funds but at the same time don't want to depend on the fund manager. An index mutual fund follows the same strategy as the index it is based on.</Text></Box>
-            </Box>
-            <Box pad={{ bottom: "25px", left: "25px" }} gap="xsmall">
-              <Box direction="row" align="center" gap="xsmall"><Avatar round="30%" size="30px" background="dark-2">3</Avatar><Text size="30px" weight="600">Tax saving funds</Text></Box>
-              <Box elevation="small" background="light-1" pad="xsmall"><Text size="15px" wordBreak="break-word">These funds offer tax benefits to investors. They invest in equities and are also called Equity Linked Saving Schemes (ELSS). These type of schemes have a 3 year lock-in period. The investments in the scheme are eligible for tax deduction u/s 80C of the Income-Tax Act, 1961</Text></Box>
-            </Box> */}
           </Box>
-          <Box gridArea="col3" pad="small" background="light-5" />
+          <Box gridArea="col3" pad="small" background="white" />
         </Grid>
       </Box>
     </React.Fragment>
   );
 };
 
-export const Simple = () => <SimpleDrop />;
+export const Simple = () => <Categories />;
 Simple.story = {
   parameters: {
     chromatic: { disable: true },

@@ -34,7 +34,7 @@ class HeaderTwentyTwo extends Component {
     render() {
         return (
             <header className="header">
-	            <div className="header-top">
+	            {/* <div className="header-top">
 	                <div className="header-left">
 	                    <div className="header-dropdown">
 	                        <Link to="#">Usd</Link>
@@ -71,7 +71,7 @@ class HeaderTwentyTwo extends Component {
 	                        </li>
 	                    </ul>
 	                </div>
-	            </div>
+	            </div> */}
 
 	            <div className="header-middle sticky-header">
 	                <div className="header-left">

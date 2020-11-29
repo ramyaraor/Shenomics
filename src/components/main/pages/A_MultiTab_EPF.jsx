@@ -3,19 +3,17 @@ import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
 import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
-import Connections from '../pages/components/Connections';
-import PPFCalc from './ppf-calc';
-import { stocks_about, stocks_prosncons, stocks_abbreviation, stocks_glossary, stocks_tradingtypes, stocks_ordertypes, stocks_types } from '../../../mock_data/data.jsx';
-import { scrollToElement } from '../../../utils/utils';
+import WWWH from './components/0_WWWHAccordian';
+import { epf_about } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About", "Calculator"];
+const switch_panel = ["About","Features & Factors", "Calculator"];
 
-export default function MultiTab_PPF() {
+export default function MultiTab_EPF({about_ppf}) {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
                 {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
-                <PageHeader title="Testing" subTitle="a Governement Scheme" />
+                <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -27,10 +25,10 @@ export default function MultiTab_PPF() {
                         }
                     </TabList>
                     <TabPanel>
-                        <Connections />  
+                    <WWWH
+                            about_data={epf_about} />
                     </TabPanel>
                     <TabPanel>
-                        < PPFCalc />  
                     </TabPanel>
                 </Tabs>
             </Box>

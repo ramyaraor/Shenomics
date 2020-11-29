@@ -33,7 +33,7 @@ export default function WWWH({ about_data }) {
                                 </Box>
                                 <Text size="18px" wordBreak="keep-all" margin="xsmall">{item.description}</Text>
                                 {
-                                    item.steps && item.steps.length > 0 && item.steps.map((item, index) => (
+                                    item.steps && item.steps.length > 0 && item.steps.map((item) => (
                                         <Text size="17px" wordBreak="keep-all" margin="small"><FormNext color="#c96" /> &nbsp; {item}</Text>
                                     ))
                                 }

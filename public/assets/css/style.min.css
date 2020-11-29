@@ -2948,12 +2948,13 @@ p{
      /* text-decoration-color: violet; */
      /* font-family: "gilroy"; */
      border-top-width: 20px;
-     font-size: 2.4em;
-     font-weight:700;
-     color: red;
+     font-size: 2.1em;
+     font-weight:600;
+     color: #ce3f09;
      letter-spacing:0.12em;
-     padding-top: 30px;
-     border-top: 10px solid red;
+     padding-top: 25px;
+     border-top: 15px solid #ce3f09;
+     /* box-shadow: 1px 4px 32px 6px rgba(255,255,255,0.42); */
      /* -webkit-box-shadow: 12px -4px 3px rgba(240, 234, 234, 0.75);
      -moz-box-shadow: 12px -4px 3px rgba(255, 251, 251, 0.75);
      box-shadow: 0px -4px 3px rgba(248, 248, 248, 0.75); */

@@ -18,7 +18,6 @@ class MainTable extends React.Component {
     }
 
     refreshData = (data, columns) => {
-        console.log("Refreshing data......")
         this.setState({
             data: data,
             columns: columns
@@ -33,19 +32,10 @@ class MainTable extends React.Component {
         })
 
         return format.format(value);
-        //   console.log(format.format(1000)); // "$1,000.00"
-        //   console.log(format.format(10)); // "$10.00"
-        //   console.log(format.format(123233000)); // "$123,233,000.00"   
     };
 
 
     render() {
-        // console.log("?? hell", this.state.data);
-        // console.log("?? hell", typeof (this.state.data));
-        // console.log("?? hell", this.state.data.length);
-        // console.log("?? hell", this.state.data[this.state.data.length - 1]);
-        // console.log("?? hell", this.state.columns);
-        // console.log("?? columns", this.state.columns[this.state.columns.length - 1]);
         return (
             <React.Fragment>
                 <Grommet theme={grommet}>

@@ -35,7 +35,7 @@ class HeaderSixteen extends Component {
     render() {
         return (
             <header className="header header-10 header-intro-clearance">
-                <div className="header-top">
+                {/* <div className="header-top">
                     <div className="container">
                         <div className="header-left">
                            <Link to="tel:#"><i className="icon-phone"></i>Call: +0123 456 789</Link>
@@ -154,7 +154,7 @@ class HeaderSixteen extends Component {
                         </div>
                     </div>
                 </div>
-                <LoginModal />
+                <LoginModal /> */}
             </header>
             
         );

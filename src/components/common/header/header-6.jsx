@@ -1,6 +1,7 @@
 import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
 import { connect } from 'react-redux';
+import { Box } from 'grommet-v2'
 
 // Common Header Components
 import MainMenu from './common/main-menus/menu-1';
@@ -23,7 +24,7 @@ class HeaderSix extends Component {
     render() {
         return (
             <header className="header header-10">
-                <div className="header-top">
+                {/* <div className="header-top">
                     <div className="container">
                         <div className="header-left">
                             <ul className="top-menu">
@@ -128,10 +129,9 @@ class HeaderSix extends Component {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
                 
             </header>
-            
         );
     }
 }

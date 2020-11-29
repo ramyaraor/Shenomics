@@ -34,7 +34,7 @@ class HeaderEight extends Component {
     render() {
         return(
             <header className="header header-6">
-                <div className="header-top">
+                {/* <div className="header-top">
                     <div className="container">
                         <div className="header-left">
                             <ul className="top-menu top-link-menu d-none d-md-block">
@@ -132,8 +132,8 @@ class HeaderEight extends Component {
                             <i className="la la-lightbulb-o"></i><p>Clearance<span className="highlight">&nbsp;Up to 30% Off</span></p>
                         </div>
                     </div>
-                </div>
-                <LoginModal />
+                </div> */}
+                {/* <LoginModal /> */}
             </header>
         )
     }

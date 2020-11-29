@@ -33,7 +33,7 @@ class HeaderEleven extends Component {
     render() {
         return(
             <header className="header header-6">
-                <div className="header-top">
+                {/* <div className="header-top">
                     <div className="container">
                         <div className="header-left">
                             <ul className="top-menu top-link-menu d-none d-md-block">
@@ -134,7 +134,7 @@ class HeaderEleven extends Component {
                         </div>
                     </div>
                 </div>
-                <LoginModal />
+                <LoginModal /> */}
             </header>
         )
     }

@@ -281,19 +281,19 @@ export const mobileMenu = function(e) {
     let showMobile = document.querySelector('.mobile-menu-toggler');
     let mobileMenu = document.querySelector('body'); 
 
-    showMobile.addEventListener("click", function(e) {
-        mobileMenu.classList.add('mmenu-active');
-    });
+    // showMobile.addEventListener("click", function(e) {
+    //     mobileMenu.classList.add('mmenu-active');
+    // });
 
-    let mobileClose = document.querySelector('.mobile-menu-close');
-    mobileClose.addEventListener("click", function(e) {
-        mobileMenu.classList.remove('mmenu-active');
-    });
+    // let mobileClose = document.querySelector('.mobile-menu-close');
+    // mobileClose.addEventListener("click", function(e) {
+    //     mobileMenu.classList.remove('mmenu-active');
+    // });
 
-    let overLay =  document.querySelector('.mobile-menu-overlay');
-    overLay.addEventListener("click", function(e) {
-        mobileMenu.classList.remove('mmenu-active');
-    });
+    // let overLay =  document.querySelector('.mobile-menu-overlay');
+    // overLay.addEventListener("click", function(e) {
+    //     mobileMenu.classList.remove('mmenu-active');
+    // });
 
     let items = document.querySelector('.mobile-menu').querySelectorAll('li');
     

@@ -7,6 +7,7 @@ import store from '../store';
 
 import MobileMenu from './common/header/common/mobile-menus/menu-3';
 import OuterOverlay from './common/overlay/outer-overlay';
+import { Image } from 'grommet-v2';
 
 // import Utils
 import { isotopeLoad, scrollToElement, mobileMenu } from '../utils/utils';
@@ -78,51 +79,53 @@ class Landing extends Component {
                         <section className="banner section-dark mb-0" style={ {backgroundColor: "#222"} }>
                             <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/header_splash.jpg` } alt="splash" width="1920" height="1120" />
                             <div className="banner-text text-center">
-                                <h1>Multi-Purpose eCommerce React Template</h1>
-                                <h5 className="mb-3">Molla is simply the best choice for your new website. Your search for the best solution is over, get your own copy and join thousands of happy customers.</h5>
+                                <h1>Learning Module</h1>
+                                <h5 className="mb-3">In this Section , you will learn about most populat saving and investment options avalable</h5>
                                 <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={ scrollToElement }>Explore Demos</Link></p>
                             </div>
                         </section>
                         <section className="section section-demos text-center container-lg"  >
-                            <h2>20 Pre-Build Demos</h2>
-                            <p>Comes with 20 homepages available with multi style that better for your choice.<br />Molla store is one of the best Multi-Purpose eCommerce HTML Template for your store.</p>
+                            <h2>Here goes our very first Module on Learning</h2>
+                            <p>In this Section , you will learn about most populat saving and investment options avalable</p>
                             <div className="demo-filter menu">
-                                <Link to="#homepages" className="active" data-filter=".homepages">Home Pages</Link>
-                                <Link to="#shoppages" data-filter=".shoppages">Shop Pages</Link>
-                                <Link to="#productpages" data-filter=".productpages">Product Pages</Link>
-                                <Link to="#otherpages" data-filter=".otherpages">Other Pages</Link>
+                                <Link to="#productpages" data-filter=".productpages">Tax Exemption Schemes</Link>
+                                <Link to="#homepages" className="active" data-filter=".homepages">Popular Investment Options</Link>
+                                <Link to="#shoppages" data-filter=".shoppages">Government Schemes</Link>
+                                <Link to="#otherpages" data-filter=".otherpages">Insurance</Link>
+                                <Link to="#otherpages" data-filter=".otherpages">Fixed Deposits</Link>
+                                <Link to="#otherpages" data-filter=".otherpages">Stocks</Link>
                             </div>
                             <div className="row demos" id="scroll-to-content">
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-1`} target="_blank">
+                                <div className="demo-elem ">
+                                    <Link to={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} target="_blank">
                                         <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_furniture1.jpg` } width="500" height="385"   alt="Furniture 1" />
+                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/investment.jpg` } width="500" height="385"   alt="Mutual Funds" />
                                         </figure>
-                                        <h5>Furniture 1</h5>
+                                        <h3>learn all about Mutual Funds</h3>
                                     </Link>
                                 </div>
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-2`} target="_blank">
+                                    <Link to={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} target="_blank">
                                         <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_furniture2.jpg` } width="500" height="385"   alt="Furniture 2" />
+                                            <Image fit="contain" src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/ELSS.jpg` } width="300" height="200" alt="MutualFunds" />
                                         </figure>
-                                        <h5>Furniture 2</h5>
+                                        <h5>Learn all about ELSS</h5>
                                     </Link>
                                 </div>
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
                                     <Link to={ `${process.env.PUBLIC_URL}/demo-3`} target="_blank">
                                         <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_electronic1.jpg` } width="500" height="385"   alt="Electronic 1" />
+                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/ULIP.jpg` } width="500" height="385"   alt="PPF" />
                                         </figure>
-                                        <h5>Electronic 1</h5>
+                                        <h5>Learn all about ULIP</h5>
                                     </Link>
                                 </div>
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
                                     <Link to={ `${process.env.PUBLIC_URL}/demo-4`} target="_blank">
                                         <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_electronic2.jpg` } width="500" height="385"   alt="Electronic 2" />
+                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/SSY.jpg` } width="500" height="385"   alt="SSY" />
                                         </figure>
-                                        <h5>Electronic 2</h5>
+                                        <h5>Learn All about SSY</h5>
                                     </Link>
                                 </div>
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
@@ -382,29 +385,29 @@ class Landing extends Component {
                                         <h5>My Account</h5>
                                     </Link>
                                 </div>
-
+                                {/* Starting of Tax exemption schemes */}
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
                                     <Link to={ `${process.env.PUBLIC_URL}/product/default/27`} target="_blank">
                                         <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/32_product_default.jpg` } width="500" height="385"   alt="Product default" />
+                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/PPF.jpg` } width="500" height="385"   alt="Product default" />
                                         </figure>
-                                        <h5>Product default</h5>
+                                        <h4>Learn all about PPF</h4>
                                     </Link>
                                 </div>
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
                                     <Link to={ `${process.env.PUBLIC_URL}/product/centered/28`} target="_blank">
                                         <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/33_product_centered.jpg` } width="500" height="385"   alt="Product centered" />
+                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/EPF.jpg` } width="500" height="385"   alt="Product centered" />
                                         </figure>
-                                        <h5>Product centered</h5>
+                                        <h4>Learn all about EPF</h4>
                                     </Link>
                                 </div>
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
                                     <Link to={ `${process.env.PUBLIC_URL}/product/extended/29`} target="_blank">
                                         <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/34_product_extended_description_boxed.jpg` } width="500" height="385"   alt="Product extended description" />
+                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/ULIP.jpg` } width="500" height="385"   alt="Product extended description" />
                                         </figure>
-                                        <h5>Product extended description</h5>
+                                        <h5>Learn all about ULIP</h5>
                                     </Link>
                                 </div>
                                 <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">

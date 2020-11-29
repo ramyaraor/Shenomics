@@ -3,7 +3,8 @@ import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
 import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from './components/1_Header';
-import WWWH from './components/0_WhatWhyWhenHow';
+import WWWH from './components/0_WWWHAccordian';
+import HowDoesItWork from './components/0_HowDoesItWork';
 import Prosnsons from './components/0_ProsNCons';
 import Abbreviation from './components/0_Abbreviations';
 import StockTypes from './components/1.0_StockTypes';
@@ -32,10 +33,12 @@ export default function MultiTab_Stocks() {
                     <TabPanel>
                         <WWWH
                             about_data={stocks_about} />
-                        <Prosnsons
+                         <Prosnsons
                             stocks_prosncons_data={stocks_prosncons} />
                     </TabPanel>
-                    <TabPanel></TabPanel>
+                    <TabPanel>
+                        <HowDoesItWork />
+                    </TabPanel>
                     <TabPanel>
                         <Box align="center" justify="center">
                             <ul className="menu">

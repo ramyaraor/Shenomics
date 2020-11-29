@@ -1,69 +1,79 @@
+
+// Here goes the About Section
+
+export const mutualfunds_simpleterms = ["Investors pool their Money in a fund","A Professional Manager invests in a diverse set of securities",
+"Investment returns generated (gains or losses are shared by investors)"];
+
 export const mutualfunds_about = [
-    {
-        topic: "What",
+    {   
+        highlighter: "What",
         question: "is a Mutual Fund? ",
         description: "Mutual Fund is a vehicle to mobilize funds to invest in various securities. Essentially, it is a pool of funds collected from investors like you and me. This money is invested in various securities to earn profits and those profits are distributed to the investors. ",
-        steps: ["A Mutual Fund is managed by an organization called the Asset Management Company. ", "The Asset Management Company appoints a Fund Manager for strategizing and making these investments. The Fund Manager plays a crucial role in deciding how the investment performs."]
+        answer_in_steps: ["A Mutual Fund is managed by an organization called the Asset Management Company. ", "The Asset Management Company appoints a Fund Manager for strategizing and making these investments. The Fund Manager plays a crucial role in deciding how the investment performs."]
     },
     {
-        topic: "Why",
+        highlighter: "Why",
         question: "should you opt for Mutual Funds?",
         description: "There are a myriad of options and there is a mutual fund for everyone and for every financial goal you may have. Invest in Mutual Funds if you want to grow your wealth and get higher returns for the money you saved up for meeting your goals. ",
-        steps: ["Mutual funds are an indirect way to invest in the stock market equity securities without having to take the burden of doing all the work yourself."]
+        answer_in_steps: ["Mutual funds are an indirect way to invest in the stock market equity securities without having to take the burden of doing all the work yourself."]
     },
     {
-        topic: "How",
+        highlighter: "How",
         question: "can you open a Mutual Fund account?",
         description: "A Mutual Fund account can be created very easily using several investment platforms. You may opt to purchase a Mutual Fund scheme directly on the website of an AMC. However, multiple Investment Management and Planning platforms have made it a hundred times simpler. ",
-        steps: ["A KYC is mandatory for first time investors.", "A PAN Card needs to be shown as an identity proof."]
+        answer_in_steps: ["A KYC is mandatory for first time investors.", "A PAN Card needs to be shown as an identity proof."]
     },
     {
-        topic: "Styles",
+        highlighter: "Styles",
         question: "of investing in mutual funds? ",
         description: "Investors mostly have two majorly different styles of investments. They are either value investors and growth investors. ",
-        steps: ["Value investors are those who invest in companies with great potential to succeed in the future although they may be undervalued at present", "Growth investors are those that invest in companies with growing revenues and returns in the present."]
+        answer_in_steps: ["Value investors are those who invest in companies with great potential to succeed in the future although they may be undervalued at present", "Growth investors are those that invest in companies with growing revenues and returns in the present."]
     },
     {
-        topic: "Approaches",
+        highlighter: "Approaches",
         question: "of investing in mutual funds? ",
         description: "Investors may use two broad approaches for making their investment decisions.  ",
-        steps: ["A top-down approach is one where the macro-economic factors (market situation) are analyzed first and then the industry is selected, following which company-specific matters are looked at", "A bottom-up approach first considers the company-related matters and then evaluates the industry, following which the macro-economic factors are considered."]
-    },
-];
-
-export const mutualfunds_advantages = [
-    {
-        info: 'Professional management',
-        details: 'They are managed professionally by Asset Management Companies that reduce the burden on your part as an investor leaving the main task of fund allocation to the experts who know it best ',
+        answer_in_steps: ["A top-down approach is one where the macro-economic factors (market situation) are analyzed first and then the industry is selected, following which company-specific matters are looked at", "A bottom-up approach first considers the company-related matters and then evaluates the industry, following which the macro-economic factors are considered."]
     },
     {
-        info: 'Cost-effective',
-        details: 'Cost of investment research, infrastructure, and operational charges are not borne by the investor due to end-to-end management of the fund being taken up by the AMC.',
+        highlighter: "Advantages",
+        question: "of mutual funds? ",
+        advantages: 
+            [
+                {   
+                    info: 'Professional management',
+                    details: 'They are managed professionally by Asset Management Companies that reduce the burden on your part as an investor leaving the main task of fund allocation to the experts who know it best ',
+                },
+                {
+                    info: 'Cost-effective',
+                    details: 'Cost of investment research, infrastructure, and operational charges are not borne by the investor due to end-to-end management of the fund being taken up by the AMC.',
+                },
+                {
+                    info: 'Diversification',
+                    details: 'The biggest advantage of Mutual Funds is the diversification. It spreads your money across various sectors and hence reduces risk.',
+                },
+                {
+                    info: 'Liquidity',
+                    details: 'You can easily move your money in and out of mutual funds',
+                },
+                {
+                    info: 'Tax benefits',
+                    details: 'Various tax benefits are available for investments in Mutual Funds.',
+                },
+                {
+                    info: 'Convenient Options',
+                    details: 'Investors can structure their liquidity preference and tax position according to their convenience.',
+                },
+                {
+                    info: 'Regulatory comfort',
+                    details: 'Mutual Funds are regulated by SEBI which has mandated strict checks and balances in the structure of the Mutual funds. Mutual funds hence offer that kind of protection to the investor.',
+                },
+                {
+                    info: 'A systematic approach to investments ',
+                    details: 'Through plans that are regular and timely, mutual funds help people develop a disciplined approach to financial investments. Systematic Investment Plan (SIP), Systematic Transfer Plan (STP), and Systematic Withdrawal Plan (SWP)',
+                },
+            ],   
     },
-    {
-        info: 'Diversification',
-        details: 'The biggest advantage of Mutual Funds is the diversification. It spreads your money across various sectors and hence reduces risk.',
-    },
-    {
-        info: 'Liquidity',
-        details: 'You can easily move your money in and out of mutual funds',
-    },
-    {
-        info: 'Tax benefits',
-        details: 'Various tax benefits are available for investments in Mutual Funds.',
-    },
-    {
-        info: 'Convenient Options',
-        details: 'Investors can structure their liquidity preference and tax position according to their convenience.',
-    },
-    {
-        info: 'Regulatory comfort',
-        details: 'Mutual Funds are regulated by SEBI which has mandated strict checks and balances in the structure of the Mutual funds. Mutual funds hence offer that kind of protection to the investor.',
-    },
-    {
-        info: 'A systematic approach to investments ',
-        details: 'Through plans that are regular and timely, mutual funds help people develop a disciplined approach to financial investments. Systematic Investment Plan (SIP), Systematic Transfer Plan (STP), and Systematic Withdrawal Plan (SWP)',
-    }
 ];
 
 
@@ -175,49 +185,390 @@ export const mutualfunds_categories_2 = [
 
 export const stocks_about = [
     {
-        topic: "What",
+        highlighter: "What",
         question: "are stocks?",
-        description: "Stock or a share is a financial instrument that represents ownership in a company. A single share of stock represents fractional ownership of the corporation in proportion to the total number of shares. Even while investing the now-popular Mutual Funds, you are indirectly investing in stocks of a company. There is a direct provision of investing in stocks and that is facilitated by a Stock Exchange, a marketplace for selling and buying stocks."
+        answer_in_steps: ["Stock or a share is a financial instrument that represents ownership in a company.","A single share of stock represents fractional ownership of the corporation in proportion to the total number of shares.", "Even while investing the now-popular Mutual Funds, you are indirectly investing in stocks of a company. There is a direct provision of investing in stocks and that is facilitated by a Stock Exchange, a marketplace for selling and buying stocks."]
     },
     {
-        topic: "What",
-        question: "is the difference between stocks and shares?",
-        description: "Stocks is the more general, generic term. It is often used to describe a slice of ownership of one or more companies. In contrast, in common parlance, shares has a more specific meaning: It often refers to the ownership of a particular company. Simply put, stocks are a generic, market-level term while shares are a company-specific term used to denote the same thing - ownership in a company. ."
+        highlighter: "Difference",
+        question: "between stocks and shares?",
+        answer_in_steps: ["Stocks is the more general, generic term. It is often used to describe a slice of ownership of one or more companies.","In contrast, in common parlance, shares has a more specific meaning: It often refers to the ownership of a particular company,","Simply put, stocks are a generic, market-level term while shares are a company-specific term used to denote the same thing - ownership in a company."],
     },
     {
-        topic: "How",
+        highlighter: "How",
         question: "does the Stock Market work?",
-        description: "To put it simply and succinctly this is how the stock market works. A company goes public and opens up for investors to buy its shares. The shareholders can earn money in two ways: Trade these stocks in the stock market or earn dividends from the company’s profits. Stock Market provides a platform for buyers and sellers to transact through Stock exchanges."
+        description: "To put it simply and succinctly this is how the stock market works.",
+        answer_in_steps: ["A company goes public and opens up for investors to buy its shares. ", "The shareholders can earn money in two ways: Trade these stocks in the stock market or earn dividends from the company’s profits. Stock Market provides a platform for buyers and sellers to transact through Stock exchanges."]
     },
     {
-        topic: "What",
-        question: "do we mean by Trading and Demat accounts?",
-        description: "Trading account is the account used for buying or selling the stocks. Demat account is where those are dematerialized or held in digital form for redemption. Difference between Demat and trading Account is that a Demat Account holds the shares and securities (Bonds, ETFs, Mutual Fund units, etc.) in digital mode, while a Trading Account provides the interface to buy and sell shares in the stock market. We can trade stocks using a demat account. A demat account can be created with a bank or on other online platforms like Zerodha, etc. A trading account is created with a stock broker or firm."
+        highlighter: "Learn",
+        question: "about Trading and Demat accounts?",
+        answer_in_steps: ["Trading account is the account used for buying or selling the stocks."," Demat account is where those are dematerialized or held in digital form for redemption.","Difference between Demat and trading Account is that a Demat Account holds the shares and securities (Bonds, ETFs, Mutual Fund units, etc.) in digital mode, while a Trading Account provides the interface to buy and sell shares in the stock market. We can trade stocks using a demat account. ","A demat account can be created with a bank or on other online platforms like Zerodha, etc.","A trading account is created with a stock broker or firm."]
     },
     {
-        topic: "How",
-        question: "to start trading on stock exchange?",
+        highlighter: "Start",
+        question: "trading on stock exchange?",
         description: "The basic three steps involved in starting trading on the stock market are as follows:",
-        steps: ["Open a Trading account with a stock broker or firm", "Open a Demat account with a bank or online platforms", "Decide which stocks to buy and the number of stocks to invest in."]
+        answer_in_steps: ["Open a Trading account with a stock broker or firm", "Open a Demat account with a bank or online platforms", "Decide which stocks to buy and the number of stocks to invest in."]
     },
     {
-        topic: "What",
-        question: "are the tax implications of trading?",
-        description: "Other than that, the gain or loss generated through stock trading will need to be classified as short term (STCG for shares held up to an year) or long term (LTCG for shares held for more than an year). The STCG shall be taxed at 15% and LTCG shall be taxed at 10%. However, LTCG up to Rs 1 lakh a year will be tax free. STT is yet another kind of financial transaction tax which is similar to tax collected at source (TCS). STT is a direct tax levied on every purchase and sale of securities that are listed on the recognized stock exchanges in India.These are the procedure for opening Trading and Demat account ",
+        highlighter: "Tax",
+        question: "implications of trading?",
+        description: "Gain or loss generated through stock trading will need to be classified as short term (STCG for shares held up to an year) or long term (LTCG for shares held for more than an year.",
+        answer_in_steps: ["The STCG shall be taxed at 15% and LTCG shall be taxed at 10%. However, LTCG up to Rs 1 lakh a year will be tax free. ","STT is yet another kind of financial transaction tax which is similar to tax collected at source (TCS). ","STT is a direct tax levied on every purchase and sale of securities that are listed on the recognized stock exchanges in India.",]
     },
     {
-        topic: "Documents",
+        highlighter: "Documents",
         question: "required to open a Demat or Trading account?",
         description: "These are the documents required for a Demat or Trading account(throgh online portal)",
-        steps: ["PAN Card", "Proof of Identity", "Proof of Address", "Proof of Income", "Proof of Bank account (cancelled cheque)"]
+        answer_in_steps: ["PAN Card", "Proof of Identity", "Proof of Address", "Proof of Income", "Proof of Bank account (cancelled cheque)"]
     },
     {
-        topic: "Procedures",
+        highlighter: "Procedures",
         question: "for opening Trading and Demat account?",
         description: "These are the procedure for opening Trading and Demat account ",
-        steps: ["Go to the selected broking firm or banks website", "Submit all the required documents with proper personal details", "Complete KYC process and await confirmation"]
+        answer_in_steps: ["Go to the selected broking firm or banks website", "Submit all the required documents with proper personal details", "Complete KYC process and await confirmation"]
     },
 ];
+
+
+export const elss_about = [
+    {
+        highlighter: "What",
+        question: "is an Equity Linked Savings Scheme(ELSS)?",
+        answer_in_steps: ["ELSS is a kind of mutual fund scheme that invest a major portion of their corpus into equity or equity-linked instruments. ", "ELSS are also called tax-saving schemes as they offer a tax deduction of upto Rs. 1,50,000 & it is the only mutual fund scheme eligible for tax deductions under Section 80(C) of the IT Act. "]
+    },
+    {
+        highlighter: "Why",
+        question: "should we create an ELSS-Mutual Fund?",
+        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors.","ELSS has many benefits over the traditional tax saving deposits like FD, NPS, etc. It has the lowest lock-in period for only 3 years. ","Investments of up to 1.5 Lac done in ELSS Mutual Funds are eligible for tax deduction under section 80C of the Income Tax Act."],
+    },
+    {
+        highlighter: "What",
+        question: "are some things to keep in mind before starting ELSS?",
+        description: "ELSS takes 5-7 years to stabilize. So not keeping a short time horizon could be beneficial for the investors. Instead of making it ",
+    },
+    {
+        highlighter: "How",
+        question: "can you create an ELSS MF?",
+        description: "To create an ELSS MF account, you can either purchase units directly from the AMC website or use the services of an online distributor like MoneyPlanned, etc that simplify the process for you. ",
+    },
+    {
+        highlighter: "Start",
+        question: "trading on stock exchange?",
+        description: "The basic three steps involved in starting trading on the stock market are as follows:",
+        answer_in_steps: ["Open a Trading account with a stock broker or firm", "Open a Demat account with a bank or online platforms", "Decide which stocks to buy and the number of stocks to invest in."]
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages: 
+            [
+                {   
+                    info: 'What is the risk involved?',
+                    details: 'Due to 80% equity exposure, they come with moderate to high risk.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The returns are high and an added advantage is the tax benefits.',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on ELSS?',
+                    details: 'Under Section 80C, upto 1.5 Lakh INR tax can be exempted. ',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period or maturity period is for 3 years',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Investment upto Rs. 1,50,000 is possible',
+                },
+            ],   
+    },
+];
+
+export const ulip_about = [
+    {
+        highlighter: "What",
+        question: "is a Unit Linked Savings Plan(ULIP)?",
+        answer_in_steps: ["Unit Linked Savings Plan is a type of insurance which combines benefits of protection and savings in one plan.", "Units linked in the name ULIP means that there is exposure to the units of Mutual Fund. ", ""]
+    },
+    {
+        highlighter: "Why",
+        question: "should we create a ULIP?",
+        answer_in_steps: ["ULIP is both an insurance policy and investment at the same time. If the policy holder passes away during the tenure of the ULIP, the nominees can avail the death benefits of the insurance policy.  It gives the best of both worlds; returns of investments and life coverage of insurance. ","It also has tax benefits under EEE tax exemption."],
+    },
+    {
+        highlighter: "How",
+        question: "can you create a ULIP?",
+        description: "To create a ULIP account, either go through an insurance agent or online through the insurance company’s portal",
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages: 
+            [
+                {   
+                    info: 'What is the risk involved?',
+                    details: 'Equity or market exposure brings some risk with it but is compensated by the insurance life coverage. ',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: '',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on ELSS?',
+                    details: 'EEE Tax Exemption ,',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: '',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Investment upto Rs. 1,50,000 is possible',
+                },
+            ],   
+    },
+];
+
+
+export const ssy_about = [
+    {
+        highlighter: "What",
+        question: "is  Sukanya Samriddhi Yojana(SSY)?",
+        answer_in_steps: ["SSY is a government backed scheme targeted at the parents of a young girl. It encourages them to build a fund for a girl’s future education and marriage expenses. ", "It is a small deposit scheme launched under the “Beti Bachao Beti Padhao” scheme. "]
+    },
+    {
+        highlighter: "Why ",
+        question: "should we opt Sukanya Samriddhi Yojana scheme?",
+        answer_in_steps: ["It offers a high interest rate of 7.6% and the interest is tax-free.", "The interest is announced every year and is compounded annually.", "If you are the parent of a girl child below the age of 18, it would be a great savings option for you as it offers tax benefits as well as gives a high return", "It is a EEE investment and is eligible for deduction under Section 80C. "],
+    },
+    {
+        highlighter: "How",
+        question: "can you create a SSY?",
+        description: "SSY accounts can be created with any bank. It can be created online or at a bank. ",
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages: 
+            [
+                {   
+                    info: 'What is the risk involved?',
+                    details: 'No risk as it is a government backed scheme.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The interest rate on the savings deposit is 7.6% and is compounded annually. The returns are good. ',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on ELSS?',
+                    details: 'Tax benefits under Section 80 C as EEE investment',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period till 21 years or wedding; whichever is earlier.',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
+                },
+            ],   
+    },
+];
+
+// NPS start 404
+export const nps_about = [
+    {
+        highlighter: "What",
+        question: "is a National Pension Scheme(NPS)?",
+        answer_in_steps: ["ELSS Mutual funds invest a major portion of their corpus into equity or equity-linked instruments. ","ELSS are also called tax-saving schemes as they offer a tax deduction of upto Rs. 1,50,000 under Section 80C. "]
+    },
+    {
+        highlighter: "Why ",
+        question: "Why should we opt for National Pension Scheme",
+        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors. ", "The interest is announced every year and is compounded annually.", "If you are the parent of a girl child below the age of 18, it would be a great savings option for you as it offers tax benefits as well as gives a high return", "It is a EEE investment and is eligible for deduction under Section 80C. "],
+    },
+    {
+        highlighter: "How",
+        question: "can you create a SSY?",
+        description: "SSY accounts can be created with any bank. It can be created online or at a bank. ",
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages: 
+            [
+                {   
+                    info: 'What is the risk involved?',
+                    details: 'No risk as it is a government backed scheme.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The interest rate on the savings deposit is 7.6% and is compounded annually. The returns are good. ',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on ELSS?',
+                    details: 'Tax benefits under Section 80 C as EEE investment',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period till 21 years or wedding; whichever is earlier.',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
+                },
+            ],   
+    },
+];
+
+// 404
+export const scss_about = [
+    {
+        highlighter: "What",
+        question: "is a Senior Citizen Savings Scheme(SCSS)?",
+        answer_in_steps: ["Senior Citizens Savings Scheme is a government scheme for senior citizens.","This scheme has been introduced to provide a steady stream of income post-retirement."]
+    },
+    {
+        highlighter: "Why ",
+        question: "should we opt for Senior Citizen Savings Scheme",
+        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors. ", "The interest is announced every year and is compounded annually.", "If you are the parent of a girl child below the age of 18, it would be a great savings option for you as it offers tax benefits as well as gives a high return", "It is a EEE investment and is eligible for deduction under Section 80C. "],
+    },
+    {
+        highlighter: "How",
+        question: "can you create a SSY?",
+        description: "SSY accounts can be created with any bank. It can be created online or at a bank. ",
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages: 
+            [
+                {   
+                    info: 'What is the risk involved?',
+                    details: 'No risk as it is a government backed scheme.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The interest rate on the savings deposit is 7.6% and is compounded annually. The returns are good. ',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on ELSS?',
+                    details: 'Tax benefits under Section 80 C as EEE investment',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period till 21 years or wedding; whichever is earlier.',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
+                },
+            ],   
+    },
+];
+
+// 404
+export const ppf_about = [
+    {
+        highlighter: "What",
+        question: "is Public Provident Fund(PPF)?",
+        answer_in_steps: [""]
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for PPF?",
+        answer_in_steps: ["PPF is the best option for those with a low risk appetite. It is an EEE investment and has tax benefits under 80C. ", "Interest is announced every year and is compounded annually. The interest is tax free. The withdrawal is tax-free upto Rs. 1,50,000. ", "A minimum amount of Rs. 500 and a maximum of Rs. 1,50,000 every year is permitted either in lump sum or in installments. "],
+    },
+    {
+        highlighter: "How",
+        question: "can you create a SSY?",
+        description: "SSY accounts can be created with any bank. It can be created online or at a bank. ",
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages: 
+            [
+                {   
+                    info: 'What is the risk involved?',
+                    details: 'No risk as it is a government backed scheme.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The interest rate on the savings deposit is 7.6% and is compounded annually. The returns are good. ',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on ELSS?',
+                    details: 'Tax benefits under Section 80 C as EEE investment',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period till 21 years or wedding; whichever is earlier.',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
+                },
+            ],   
+    },
+];
+
+
+export const epf_about = [
+    {
+        highlighter: "What",
+        question: "is Employee Provident Fund(EPF)?",
+        answer_in_steps: ["The Employee Provident Fund (EPF) is a scheme that helps people save up a sufficient corpus for retirement. The plan was introduced with the Employees' Provident Funds Act in 1952 and is today managed by the Employees' Provident Fund Organisation (EPFO).        "]
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for EPF?",
+        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors. ", "ELSS has many benefits over the traditional tax saving deposits like FD, NPS, etc. It has the lowest lock-in period for only 3 years. ", "Investments of up to 1.5 Lac done in ELSS Mutual Funds are eligible for tax deduction under section 80C of the Income Tax Act."],
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages: 
+            [
+                {   
+                    info: 'What is the risk involved?',
+                    details: 'Due to 80% equity exposure, they come with moderate to high risk. ',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The returns are high and an added advantage is the tax benefits. ',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on EPF?',
+                    details: 'Under Section 80C, upto 1.5 Lakh INR tax can be exempted. ',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period or maturity period is for 3 years',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Investment upto Rs. 1,50,000 is possible',
+                },
+            ],   
+    },
+];
+
+export const tfd_about=[];
+
+export const nsc_about=[];
+
+export const pord_about=[];
+
+export const pomis_about=[];
+
+export const htoba_about=[];
+
+export const fd_about=[];
 
 export const stocks_prosncons = [
     {
@@ -245,6 +596,8 @@ export const stocks_prosncons = [
         cons: 'If a company goes bankrupt, preferred stockholders and bondholders/creditors get paid first. But this could only happen if a corporation/company goes bankrupt. A well-diversified portfolio should keep you safe if any one of its company goes under.',
     },
 ];
+
+
 
 
 export const stocks_abbreviation = [
@@ -598,3 +951,6 @@ export const stocks_types = [
         steps: ["As is suggestive of the name, small cap stocks have the smallest value in the market as compared to its counterparts. These are small sized companies that have a market capitalization of upto INR 250 and have the potential to grow at a good pace in the future.", "Investors who are willing to commit to a long term and are not very particular about the current dividends, and are willing to stand their ground during price volatility, can make significant gains in the future.", "As an investor you can buy these stocks when they are available at a cheap price during the initial stage of the company. There is no surety about how the company will perform in the market since they are relatively new. ", "Because these small cap companies are new they are highly volatile and their growth impacts the value and revenue of the company to a huge extent."]
     },
 ];
+
+
+

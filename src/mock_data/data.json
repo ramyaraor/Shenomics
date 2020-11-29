@@ -965,7 +965,7 @@
     "demo9": {
         "introBanners": [
             {
-                "image": "assets/images/demos/demo-9/slider/slide-1.jpg",
+                "image": "C",
                 "srcSet": "assets/images/demos/demo-9/slider/slide-1-480w.jpg",
                 "subtitle": "New Collection",
                 "title": "Women’s <br />Sportswear & Joggers",

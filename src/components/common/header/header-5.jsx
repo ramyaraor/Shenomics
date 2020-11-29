@@ -38,22 +38,22 @@ class HeaderFive extends Component {
                                 <img src={ process.env.PUBLIC_URL + '/' + logo } alt="Webiste Logo" width="105" height="25" />
                             </Link> */}
 
-                            <MainMenu />
+                            {/* <MainMenu /> */}
                         </div>
 
                         <div className="header-right">
                             <div className="header-search header-search-extended header-search-visible">
                                 <Link to="#" className="search-toggle" role="button"><i className="icon-search"></i></Link>
-                                {/* <form action="#" method="get">
+                                <form action="#" method="get">
                                     <div className="header-search-wrapper">
                                         <label htmlFor="q" className="sr-only">Search</label>
                                         <input type="search" className="form-control" name="q" id="q" placeholder="Example: PPF, Taxation ..." required />
                                         <button className="btn btn-primary" type="submit"><i className="icon-search"></i></button>
                                     </div>
-                                </form> */}
+                                </form>
                             </div>
 
-                            <Box
+                            {/* <Box
                                 // ref={boxRef}
                                 width="large"
                                 direction="row"
@@ -90,7 +90,7 @@ class HeaderFive extends Component {
                                     // onSuggestionsOpen={() => setSuggestionOpen(true)}
                                     // onSuggestionsClose={() => setSuggestionOpen(false)}
                                 />
-                            </Box>
+                            </Box> */}
 
                             {/* <Link to={ `${process.env.PUBLIC_URL}/shop/wishlist`} className="wishlist-link">
                                 <i className="icon-heart-o"></i>

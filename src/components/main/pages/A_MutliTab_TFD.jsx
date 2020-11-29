@@ -3,22 +3,17 @@ import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
 import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
-import Categories from '../pages/components/3_Categories';
-import Connections from '../pages/components/Connections';
-import PPFCalc from './ppf-calc';
-import WWWH from './components/0_WhatWhyWhenHow';
-import Advantages from './components/4_Advantages';
-import { mutualfunds_about, mutualfunds_advantages, mutualfunds_categories_1, mutualfunds_categories_2 } from '../../../mock_data/data.jsx';
-import { scrollToElement } from '../../../utils/utils';
+import WWWH from './components/0_WWWHAccordian';
+import { tfd_about } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About","How does it work?", "Types of Mutual Funds"];
+const switch_panel = ["About","Features & Factors", "Calculator"];
 
-export default function MultiTab_MutualFunds() {
+export default function MultiTab_TFD({tfd_about}) {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
                 {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
-                <PageHeader title="Mutual Funds" subTitle="a good investment" />
+                <PageHeader title="Fixed Deposit" subTitle="Tax Saving Scheme" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -30,18 +25,10 @@ export default function MultiTab_MutualFunds() {
                         }
                     </TabList>
                     <TabPanel>
-                        <WWWH
-                            about_data={mutualfunds_about} />
-                        <Advantages 
-                            about_advantages={mutualfunds_advantages}/>
+                    <WWWH
+                            about_data={tfd_about} />
                     </TabPanel>
                     <TabPanel>
-                        
-                    </TabPanel>
-                    <TabPanel>
-                        {/* <Connections /> */}
-                        <Categories 
-                            Categories_data={mutualfunds_categories_2} />
                     </TabPanel>
                 </Tabs>
             </Box>

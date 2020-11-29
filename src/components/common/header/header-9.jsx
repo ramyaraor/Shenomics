@@ -35,7 +35,7 @@ class HeaderNine extends Component {
         const { wishlist } = this.props;    
         return (
             <header className="header header-7">
-                <div className="header-top">
+                {/* <div className="header-top">
                     <div className="container-fluid">
                         <div className="header-left">
                             <div className="header-dropdown">
@@ -101,7 +101,7 @@ class HeaderNine extends Component {
                         </div>
                     </div>
                 </div>
-                <LoginModal />
+                <LoginModal /> */}
             </header>
             
         );

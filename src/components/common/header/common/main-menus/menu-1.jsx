@@ -22,20 +22,20 @@ class MainMenu extends BaseMenu {
             </li> */
             <Box direction="row" gap="xlarge" margin="medium">
                 <Link to={`${process.env.PUBLIC_URL}/learn`}>
-                    <Text color="red" size="xlarge" weight="500" className="sample" style={{ letterSpacing: "0.05em" }}>
-                        <Spa color="red" size="medium" margin={{bottom: "10px"}}/> Learn
+                    <Text color="#ffa040" size="xlarge" weight="500" className="sample" style={{ letterSpacing: "0.05em" }}>
+                        <Spa color="#ffa040" size="medium" margin={{bottom: "10px"}}/> Learn
                     </Text>
                 </Link>
 
                 <Link to={`${process.env.PUBLIC_URL}/plan`}>
-                    <Text color="red" size="xlarge" weight="500" className="sample" style={{ letterSpacing: "0.05em" }}>
-                        <Grow color="red" size="medium" /> Planner
+                    <Text color="#ffa040" size="xlarge" weight="500" className="sample" style={{ letterSpacing: "0.05em" }}>
+                        <Grow color="#ffa040" size="medium" /> Planner
                     </Text>
                 </Link>
 
                 <Link to={`${process.env.PUBLIC_URL}/MoneyPlanned`}>
-                    <Text color="red" size="xlarge" weight="500" className="sample" style={{ letterSpacing: "0.05em" }}>
-                        <TreeOption color="red" size="medium" /> Grow
+                    <Text color="#ffa040" size="xlarge" weight="500" className="sample" style={{ letterSpacing: "0.05em" }}>
+                        <TreeOption color="#ffa040" size="medium" /> Grow
                     </Text>
                 </Link>
             </Box>

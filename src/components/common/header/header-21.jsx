@@ -24,7 +24,7 @@ class HeaderTwentyOne extends Component {
 
         return (
             <header className="header">
-                <div className="header-top">
+                {/* <div className="header-top">
                     <div className="container">
                         <div className="header-left">
                             <div className="header-dropdown">
@@ -91,7 +91,7 @@ class HeaderTwentyOne extends Component {
                             <CartMenu/>
                         </div>
                     </div>
-                </div>
+                </div> */}
             </header>
             
         );

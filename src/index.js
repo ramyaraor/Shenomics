@@ -62,12 +62,35 @@ import Listing from './components/main/blog/listing';
 import PageNotFound from './components/main/pages/404';
 // import AboutOne from './components/main/pages/about-1';
 import AboutTwo from './components/main/pages/about-2';
-import MultiTab_PPF from './components/main/pages/MultiTab_PPF';
-import MultiTab_Stocks from './components/main/pages/MultiTab_Stocks';
-import MultiTab_MutualFunds from './components/main/pages/MultiTab_MutualFunds';
-import ContactOne from './components/main/pages/contact-1';
-import ContactTwo from './components/main/pages/contact-2';
-import LoginOne from './components/main/pages/login';
+
+// A
+import MultiTab_EPF from './components/main/pages/A_MultiTab_EPF';
+import MultiTab_PPF from './components/main/pages/A_MultiTab_PPF';
+import MultiTab_NPS from './components/main/pages/A_MultiTab_NPS';
+import MultiTab_POTD from './components/main/pages/A_MultiTab_POTD';
+import MultiTab_PORD from './components/main/pages/A_MultiTab_PORD';
+import MultiTab_POMIS from './components/main/pages/A_MultiTab_POMIS';
+import MultiTab_ELSS from './components/main/pages/A_MultiTab_ELSS';
+import MultiTab_ULIP from './components/main/pages/A_MultiTab_ULIP';
+import MultiTab_SSY from './components/main/pages/A_MultiTab_SSY';
+import MultiTab_SCSS from './components/main/pages/A_MultiTab_SCSS';
+import MultiTab_NSC from './components/main/pages/A_MultiTab_NSC';
+import MultiTab_TFD from './components/main/pages/A_MultiTab_TFD';
+
+// B
+
+// C
+
+// D
+
+// E
+
+// F
+import MultiTab_MutualFunds from './components/main/pages/B_MultiTab_MF';
+
+
+
+
 import FAQ from './components/main/pages/faq';
 import ComingSoon from './components/main/pages/coming-soon';
 
@@ -160,7 +183,7 @@ export class Root extends Component {
                             <Route exact path={ `${process.env.PUBLIC_URL}/demo-20`} component={ Index20}/>
                             <Route exact path={ `${process.env.PUBLIC_URL}/demo-21`} component={ Index21}/>
                             <Route exact path={ `${process.env.PUBLIC_URL}/demo-22`} component={ Index22}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-23`} component={ Index23}/>
+                            <Route exact path={ `${process.env.PUBLIC_URL}/learn`} component={ Index23}/>
                             <Route exact path={ `${process.env.PUBLIC_URL}/demo-24`} component={ Index24}/>
             
                             <Route exact path={ `${process.env.PUBLIC_URL}/pages/coming-soon`} component={ ComingSoon}/>
@@ -204,15 +227,23 @@ export class Root extends Component {
                                 <Route exact path={ `${process.env.PUBLIC_URL}/blog/single-3/:id`} component={ SingleFwSidebar}/>
 
                                 {/* Pages belonged in Page */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/pages/404`} component={ PageNotFound}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/404`} component={ PageNotFound}/>
+                                {/* <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds}/> */}
+                                {/* Tax Saving Schemes */}
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/ppf`} component={ MultiTab_PPF}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/pages/about-2`} component={ AboutTwo}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/pages/contact`} component={ ContactOne}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/pages/contact-2`} component={ ContactTwo}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/pages/login`} component={ LoginOne}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/pages/faq`} component={ FAQ}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/epf`} component={ MultiTab_EPF}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/elss`} component={ MultiTab_ELSS }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/ulip`} component={ MultiTab_ULIP}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/ssy`} component={ MultiTab_SSY }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/nps`} component={ MultiTab_NPS }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/potd`} component={ MultiTab_POTD }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/pord`} component={ MultiTab_PORD}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/pomis`} component={ MultiTab_POMIS }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/nps`} component={ MultiTab_NPS }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
+
 
                                 {/* Product Pages */}
                                 <Route exact path={ `${process.env.PUBLIC_URL}/product/default/:id`} component={ SingleProduct}/>

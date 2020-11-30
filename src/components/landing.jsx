@@ -7,7 +7,7 @@ import store from '../store';
 
 import MobileMenu from './common/header/common/mobile-menus/menu-3';
 import OuterOverlay from './common/overlay/outer-overlay';
-import { Image, Text } from 'grommet-v2';
+import { Box, Text } from 'grommet-v2';
 
 // import Utils
 import { isotopeLoad, scrollToElement, mobileMenu } from '../utils/utils';
@@ -91,65 +91,71 @@ class Landing extends Component {
                                 <Link to="#taxexemption" className="active" data-filter=".taxexemption">Tax Exemption Schemes</Link>
                                 <Link to="#popularinvests" data-filter=".popularinvests">Popular Investment Options</Link>
                                 <Link to="#govtschemes" data-filter=".govtschemes">Government Schemes</Link>
-                                <Link to="#others" data-filter=".others">Stocks</Link>
+                                <Link to="#others" data-filter=".others">Others</Link>
                             </div>
 
                             <div className="row demos" id="scroll-to-content">
                                 {/* Section - A */}
-                                    <div className="row">
-                                        {_data.taxExemp.map(item => (
-                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 taxexemption" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                    <div className="img-box all">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </div>
-                                                </Link>
-                                            </div>
-                                        ))}
-                                    </div>
+                                <div className="row">
+                                    {_data.taxExemp.map(item => (
+                                        <div className="demo-elem col-sm-6 col-md-3 taxexemption" key={item.name}>
+                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <div className="img-box all">
+                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
+                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </Box>
+                                                </div>
+                                            </Link>
+                                        </div>
+                                    ))}
+                                </div>
 
                                 {/* Section - B */}
-                                    <div className="row">
-                                        {_data.popInvest.map(item => (
-                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 popularinvests" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                    <div className="img-box all">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </div>
-                                                </Link>
-                                            </div>
-                                        ))}
-                                    </div>
+                                <div className="row">
+                                    {_data.popInvest.map(item => (
+                                        <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 popularinvests" key={item.name}>
+                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <div className="img-box all">
+                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
+                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </Box>
+                                                </div>
+                                            </Link>
+                                        </div>
+                                    ))}
+                                </div>
 
                                 {/* Section - C */}
-                                    <div className="row">
-                                        {_data.govtSchemes.map(item => (
-                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 govtschemes" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                    <div className="img-box all">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </div>
-                                                </Link>
-                                            </div>
-                                        ))}
-                                    </div>
+                                <div className="row">
+                                    {_data.govtSchemes.map(item => (
+                                        <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 govtschemes" key={item.name}>
+                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <div className="img-box all">
+                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
+                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </Box>
+                                                </div>
+                                            </Link>
+                                        </div>
+                                    ))}
+                                </div>
                                 {/* </section> */}
 
-                                 {/* Section - D */}
-                                    <div className="row">
-                                        {_data.others.map(item => (
-                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 others" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                    <div className="img-box all">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </div>
-                                                </Link>
-                                            </div>
-                                        ))}
-                                    </div>
+                                {/* Section - D */}
+                                <div className="row">
+                                    {_data.others.map(item => (
+                                        <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 others" key={item.name}>
+                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <div className="img-box all">
+                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
+                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </Box>
+                                                </div>
+                                            </Link>
+                                        </div>
+                                    ))}
+                                </div>
                                 {/* </section> */}
-
-                                
                             </div>
                             <h5 className="text-load-more">More New Demos Coming Soon ...</h5>
                         </section>

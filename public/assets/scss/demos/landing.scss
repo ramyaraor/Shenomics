@@ -173,6 +173,21 @@ label {
   	display: none;
 }
 
+.all {
+	background-color: white;
+
+		&:hover {
+			// transform: translateY(-2rem);
+			// display: block; 
+			// transition: transform .25s; 
+			// transition: transform 1s;
+			// transform: translate(05px, 15px);
+			// transform: skewX(-4deg);
+			// background: #eec882;
+		}
+	
+}
+
 /* plugins */
 
 .demo-elem {
@@ -405,6 +420,7 @@ section.banner {
 	padding: 3.5rem 1rem 3rem; 
 	margin-bottom: 3rem; 
 	transition: box-shadow .25s; 
+	text-overflow: ellipsis; 
 
 	h5 { 
 		text-transform: uppercase; 
@@ -419,17 +435,17 @@ section.banner {
 		text-overflow: ellipsis; 
 	}
 
-	i { 
-		background: url(/assets/images/demos-img/elements.png) no-repeat; 
-		display: block; 
-		margin: 0 auto 2rem; 
-		width: 100px; 
-		height: 50px; 
-		transition: background .25s; 
-	}
+	// i { 
+	// 	background: url(/assets/images/demos-img/elements.png) no-repeat; 
+	// 	display: block; 
+	// 	margin: 0 auto 2rem; 
+	// 	width: 100px; 
+	// 	height: 50px; 
+	// 	transition: background .25s; 
+	// }
 
 	&:hover {
-		box-shadow: 0 5px 20px 0 rgba(0, 0, 0, .05);
+		box-shadow: 0 10px 20px 0 rgba(0, 0, 0, .05);
 
 		.img-accordions { 
 			background-position: -100px 0;

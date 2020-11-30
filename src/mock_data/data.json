@@ -1,28 +1,5 @@
 
 {
-    "Stocks_about" : [
-        {
-            "topic": "What",
-            "question": "are stocks?",
-            "description": "Stock or a share is a financial instrument that represents ownership in a company. A single share of stock represents fractional ownership of the corporation in proportion to the total number of shares. Even while investing the now-popular Mutual Funds, you are indirectly investing in stocks of a company. There is a direct provision of investing in stocks and that is facilitated by a Stock Exchange, a marketplace for selling and buying stocks."
-        },
-        {
-            "topic": "Why",
-            "question": "should we create PPF Account?",
-            "description": "Investors can save tax from Rs. 500 to a maximum Rs. 1,50,000 in one financial year, and can get facilities such as loan, withdrawal, and extension of account. PPF is a good alternative for self-employed people, or for those who are from unorganized sectors since EPF/GPF is not available for them."
-        },
-        {
-            "topic": "When",
-            "question": "can we deposit amount in PPF?",
-            "description": "Even though the interest on PPF deposits is calculated and becomes due every month, it is credited only at the end of the financial year. Hence, if you are also planning to invest in PPF in the new financial year 2020 to save tax or simply as an investment then you should do it before the 5th of April.."
-        },
-        {
-            "topic": "How",
-            "question": "can you create PPF account?",
-            "description": "Usually, PPF account can be easily opened in a designated post office or a bank branch. However, if you are an SBI Bank customer, opening a PPF account is an extremely easy task that can be completed in a few minutes without any hassle. SBI customers can now open a PPF account online anytime, 24X7. SBI  has announced the launch of a digital service that enables customers to open a Public Provident Fund (PPF) account instantly in a completely online and paperless manner. An SBI Bank customer has the option of opening a PPF account conveniently anytime, anywhere, using the bank’s digital channels of the internet and mobile banking/Mobile App.  As per SBI’s claim, it is one of the first banks in India to offer instant Public Provident Fund (PPF) account facility."
-        }
-    ],
-
     "team_members": [
         {
             "img": "assets/images/team/about-2/member-1.jpg",
@@ -196,76 +173,120 @@
         ]
     },
 
-    "elementsUrl": [
+    "taxExemp": [
         {
-            "url": "/elements/accordions",
-            "name": "accordions",
-            "class": "img-accordions"
-        },
-        {
-            "url": "/elements/banners",
-            "name": "banners",
-            "class": "img-banners"
-        },
-        {
-            "url": "/elements/blog-posts",
-            "name": "blog posts",
-            "class": "img-blog-posts"
-        },
-        {
-            "url": "/elements/buttons",
-            "name":  "buttons",
-            "class": "img-buttons"
-        },
-        {
-            "url": "/elements/cta",
-            "name": "call to action",
-            "class": "img-cta"
-        },
-        {
-            "url": "/elements/icon-boxes",
-            "name": "icon boxes",
-            "class": "img-icon-boxes"
-        },
-        {
-            "url": "/elements/portfolios",
-            "name": "portfolio",
-            "class": "img-portfolio"
-        },
-        {
-            "url": "/elements/categories",
-            "name": "product catigories",
-            "class": "img-product-categories"
-        },
-        {
-            "url": "/elements/products",
-            "name": "products",
-            "class": "img-products"
-        },
-        {
-            "url": "/elements/tabs",
-            "name": "tabs",
+            "url": "/learn/elss",
+            "name": "Equity Linked Savings Scheme",
             "class": "img-tabs"
         },
         {
-            "url": "/elements/testimonials",
-            "name": "testimonials",
-            "class": "img-testimonials"
+            "url": "/learn/epf",
+            "name": "Employee Provident Fund",
+            "class": "img-accordions"
         },
         {
-            "url": "/elements/titles",
-            "name": "titles",
-            "class": "img-titles"
+            "url": "/learn/ppf",
+            "name": "Public Provident Fund",
+            "class": "img-banners"
         },
         {
-            "url": "/elements/typography",
-            "name": "typography",
-            "class": "img-typography"
+            "url": "/learn/nps",
+            "name": "National Pension Scheme",
+            "class": "img-blog-posts"
         },
         {
-            "url": "/elements/video-banners",
-            "name": "video",
-            "class": "img-video"
+            "url": "/learn/nsc",
+            "name":  "National Savings Certificate",
+            "class": "img-buttons"
+        },
+        {
+            "url": "/learn/pos",
+            "name": "Post Office Schemes",
+            "class": "img-cta"
+        },
+        {
+            "url": "/learn/scss",
+            "name": "Senior Citizen Saving Schemes",
+            "class": "img-icon-boxes"
+        },
+        {
+            "url": "/learn/ssy",
+            "name": "Sukanya Samriddhi Yojana",
+            "class": "img-portfolio"
+        },
+        {
+            "url": "/learn/tfd",
+            "name": "Tax Saving Fixed Deposits",
+            "class": "img-product-categories"
+        },
+        {
+            "url": "/learn/ulip",
+            "name": "Unit Linked Insurance Plan ",
+            "class": "img-products"
+        }
+    ],
+
+    "popInvest": [
+        {
+            "url": "/learn/mutualfunds",
+            "name": "Mutual Funds",
+            "class": "img-tabs"
+        },
+        {
+            "url": "/learn/stocks",
+            "name": "Stocks",
+            "class": "img-accordions"
+        },
+        {
+            "url": "/learn/sip",
+            "name": "Systematic Investment Plan",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/ppf",
+            "name": "Public Provident Fund",
+            "class": "img-blog-posts"
+        }
+    ],
+
+    "govtSchemes": [
+        {
+            "url": "/learn/entrepreneurs",
+            "name": "Women Entrepreneurs ",
+            "class": "img-tabs"
+        },
+        {
+            "url": "/learn/child",
+            "name": "Young Girl Child",
+            "class": "img-accordions"
+        },
+        {
+            "url": "/learn/seniorcitizens",
+            "name": "Senior Citizens",
+            "class": "img-banners"
+        }
+    ],
+
+    "others": [
+        {
+            "url": "/learn/insurance",
+            "name": "Insurance Types",
+            "class": "img-tabs"
+        },
+        {
+            "url": "/learn/stocks",
+            "name": "All about Stocks",
+            "class": "img-accordions"
+        },
+        {
+            "url": "/learn/fixeddeposits",
+            "name": "Fixed Deposits Types",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/bankacc",
+            "name": "how to open a Bank Account",
+            "class": "img-banners"
         }
     ],
 
@@ -379,6 +400,7 @@
             "subtitle": "10% off by subscribing to our newsletter"
         }
     ],
+
 
     "demo1": {
         "introBanners": [

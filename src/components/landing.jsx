@@ -7,7 +7,7 @@ import store from '../store';
 
 import MobileMenu from './common/header/common/mobile-menus/menu-3';
 import OuterOverlay from './common/overlay/outer-overlay';
-import { Image } from 'grommet-v2';
+import { Image, Text } from 'grommet-v2';
 
 // import Utils
 import { isotopeLoad, scrollToElement, mobileMenu } from '../utils/utils';
@@ -19,7 +19,7 @@ import style from './style.scss';
 class Landing extends Component {
     componentDidMount() {
         mobileMenu();
-        isotopeLoad( isotope, imagesLoaded, '.demos', '.demo-elem', '.demo-filter' ); 
+        isotopeLoad(isotope, imagesLoaded, '.demos', '.demo-elem', '.demo-filter');
         document.getElementById('scroll-top').style.display = 'none';
     }
 
@@ -38,7 +38,7 @@ class Landing extends Component {
 
     render() {
         console.log("test", process.env.PUBLIC_URL);
-        return(
+        return (
             <React.Fragment>
                 <OuterOverlay />
                 <div className="page-wrapper">
@@ -46,25 +46,25 @@ class Landing extends Component {
                         <div className="container-lg">
                             <div className="header-left">
                                 <div className="logo">
-                                <Link to="#"><img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/logo.png` } alt="Molla Logo" /></Link>
+                                    <Link to="#"><img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/logo.png`} alt="Molla Logo" /></Link>
                                 </div>
                             </div>
                             <div className="header-main">
                                 <ul className="menu">
                                     <li>
-                                        <Link to="#" className="goto-demos" data-target=".section-demos" onClick={ scrollToElement }>Demos</Link>
+                                        <Link to="#" className="goto-demos" data-target=".section-demos" onClick={scrollToElement}>Demos</Link>
                                     </li>
                                     <li>
-                                        <Link to="#" className="goto-features" data-target=".section-features" onClick={ scrollToElement }>Features</Link>
+                                        <Link to="#" className="goto-features" data-target=".section-features" onClick={scrollToElement}>Features</Link>
                                     </li>
                                     <li>
-                                        <Link to="#" className="goto-elements" data-target=".section-elements" onClick={ scrollToElement }>Elements</Link>
+                                        <Link to="#" className="goto-elements" data-target=".section-elements" onClick={scrollToElement}>Elements</Link>
                                     </li>
                                     <li>
-                                        <Link to="#" className="goto-support" data-target=".section-support" onClick={ scrollToElement }>Support</Link>
+                                        <Link to="#" className="goto-support" data-target=".section-support" onClick={scrollToElement}>Support</Link>
                                     </li>
                                     <li>
-                                        <Link to={ `${process.env.PUBLIC_URL}/documentation` } target="_blank" >Documentation</Link>
+                                        <Link to={`${process.env.PUBLIC_URL}/documentation`} target="_blank" >Documentation</Link>
                                     </li>
                                 </ul>
                             </div>
@@ -76,445 +76,80 @@ class Landing extends Component {
                     </header>
 
                     <div id="main">
-                        <section className="banner section-dark mb-0" style={ {backgroundColor: "#222"} }>
-                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/header_splash.jpg` } alt="splash" width="1920" height="1120" />
+                        <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
+                            <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
                             <div className="banner-text text-center">
                                 <h1>Learning Module</h1>
                                 <h5 className="mb-3">In this Section , you will learn about most populat saving and investment options avalable</h5>
-                                <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={ scrollToElement }>Explore Demos</Link></p>
+                                <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Demos</Link></p>
                             </div>
                         </section>
                         <section className="section section-demos text-center container-lg"  >
                             <h2>Here goes our very first Module on Learning</h2>
                             <p>In this Section , you will learn about most populat saving and investment options avalable</p>
                             <div className="demo-filter menu">
-                                <Link to="#productpages" data-filter=".productpages">Tax Exemption Schemes</Link>
-                                <Link to="#homepages" className="active" data-filter=".homepages">Popular Investment Options</Link>
-                                <Link to="#shoppages" data-filter=".shoppages">Government Schemes</Link>
-                                <Link to="#otherpages" data-filter=".otherpages">Insurance</Link>
-                                <Link to="#otherpages" data-filter=".otherpages">Fixed Deposits</Link>
-                                <Link to="#otherpages" data-filter=".otherpages">Stocks</Link>
+                                <Link to="#taxexemption" className="active" data-filter=".taxexemption">Tax Exemption Schemes</Link>
+                                <Link to="#popularinvests" data-filter=".popularinvests">Popular Investment Options</Link>
+                                <Link to="#govtschemes" data-filter=".govtschemes">Government Schemes</Link>
+                                <Link to="#others" data-filter=".others">Stocks</Link>
                             </div>
+
                             <div className="row demos" id="scroll-to-content">
-                                <div className="demo-elem ">
-                                    <Link to={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/investment.jpg` } width="500" height="385"   alt="Mutual Funds" />
-                                        </figure>
-                                        <h3>learn all about Mutual Funds</h3>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} target="_blank">
-                                        <figure>
-                                            <Image fit="contain" src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/ELSS.jpg` } width="300" height="200" alt="MutualFunds" />
-                                        </figure>
-                                        <h5>Learn all about ELSS</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-3`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/ULIP.jpg` } width="500" height="385"   alt="PPF" />
-                                        </figure>
-                                        <h5>Learn all about ULIP</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-4`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/SSY.jpg` } width="500" height="385"   alt="SSY" />
-                                        </figure>
-                                        <h5>Learn All about SSY</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-5`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion1.jpg` } width="500" height="385"   alt="Fashion 1" />
-                                        </figure>
-                                        <h5>Fashion 1</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-6`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion2.jpg` } width="500" height="385"   alt="Fashion 2" />
-                                        </figure>
-                                        <h5>Fashion 2</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-7`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion3.jpg` } width="500" height="385"   alt="Fashion 3" />
-                                        </figure>
-                                        <h5>Fashion 3</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-8`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fahion4.jpg` } width="500" height="385"   alt="Fashion 4" />
-                                        </figure>
-                                        <h5>Fashion 4</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-9`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion5.jpg` } width="500" height="385"   alt="Fashion 5" />
-                                        </figure>
-                                        <h5>Fashion 5</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-10`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_shoesstore.jpg` } width="500" height="385"   alt="Shoes Store " />
-                                        </figure>
-                                        <h5>Shoes Store</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-11`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_furniture_simple.jpg` } width="500" height="385"   alt="Furniture 3" />
-                                        </figure>
-                                        <h5>Furniture 3 <span>(Simple)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-12`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion_simple.jpg` } width="500" height="385"   alt="Fashion 6 (Simple)" />
-                                        </figure>
-                                        <h5>Fashion 6 <span>(Simple)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-13`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_market1.jpg` } width="500" height="385"   alt="Market" />
-                                        </figure>
-                                        <h5>Market</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-14`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_market.jpg` } width="500" height="385"   alt="Market (Full Width)" />
-                                        </figure>
-                                        <h5>Market <span>(Full Width)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-15`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_lookbook.jpg` } width="500" height="385"   alt="Lookbook 1" />
-                                        </figure>
-                                        <h5>Lookbook 1</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-16`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_lookbook2.jpg` } width="500" height="385"   alt="Lookbook 2" />
-                                        </figure>
-                                        <h5>Lookbook 2</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-17`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion7.jpg` } width="500" height="385"   alt="Fashion 7" />
-                                        </figure>
-                                        <h5>Fashion 7</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-18`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion8.jpg` } width="500" height="385"   alt="ashion 8 (With Sidebar)" />
-                                        </figure>
-                                        <h5>Fashion 8 <span>(With Sidebar)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-19`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_gamestore.jpg` } width="500" height="385"   alt="Game Store" />
-                                        </figure>
-                                        <h5>Game Store</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-20`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_bookstore.jpg` } width="500" height="385"   alt="Book Store" />
-                                        </figure>
-                                        <h5>Book Store</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-21`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_sport.jpg` } width="500" height="385"   alt="Furniture 2" />
-                                        </figure>
-                                        <h5>Sport Store</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-22`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_tools.jpg` } width="500" height="385"   alt="Furniture 2" />
-                                        </figure>
-                                        <h5>My Tools Store</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-23`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_fashion9.jpg` } width="500" height="385"   alt="Furniture 2" />
-                                        </figure>
-                                        <h5>Fashion 9 <span>(Left Navigation)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 homepages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/demo-24`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/molla_extreme_sport.jpg` } width="500" height="385"   alt="Furniture 2" />
-                                        </figure>
-                                        <h5>Extreme Sport Store</h5>
-                                    </Link>
-                                </div>
+                                {/* Section - A */}
+                                    <div className="row">
+                                        {_data.taxExemp.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 taxexemption" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
 
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/sidebar/list`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/21_shop_list.jpg` } width="500" height="385"   alt="Shop List" />
-                                        </figure>
-                                        <h5>Shop List</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/sidebar/2cols`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/22_shop_grid_2col.jpg` } width="500" height="385"   alt="Shop Grid" />
-                                        </figure>
-                                        <h5>Shop Grid <span>(2 Col)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/sidebar/3cols`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/23_shop_grid_3col.jpg` } width="500" height="385"   alt="Shop Grid" />
-                                        </figure>
-                                        <h5>Shop Grid <span>(3 Col)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/sidebar/4cols`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/24_shop_grid_4col.jpg` } width="500" height="385"   alt="Book Store" />
-                                        </figure>
-                                        <h5>Shop Grid <span>(4 Col)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/nosidebar/boxed`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/25_shop_boxed_no_sidebar.jpg` } width="500" height="385"   alt="Shop Boxed" />
-                                        </figure>
-                                        <h5>Shop Boxed <span>(No Sidebar)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/nosidebar/fullwidth`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/26_shop_fullwidth_no_sidebar.jpg` } width="500" height="385"   alt="Shop Fullwidth" />
-                                        </figure>
-                                        <h5>Shop Fullwidth <span>(No Sidebar)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/category/boxed`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/27_shop_product_category_boxed.jpg` } width="500" height="385"   alt="Product Category" />
-                                        </figure>
-                                        <h5>Product Category <span>(Boxed)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/category/fullwidth`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/28_shop_product_category_fullwidth.jpg` } width="500" height="385"   alt="Product Category" />
-                                        </figure>
-                                        <h5>Product Category <span>(Full Width)</span></h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/cart`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/29_shop_shopping_cart.jpg` } width="500" height="385"   alt="Shopping Cart" />
-                                        </figure>
-                                        <h5>Shopping Cart</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/checkout`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/30_shop_checkout.jpg` } width="500" height="385"   alt="Checkout" />
-                                        </figure>
-                                        <h5>Checkout</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/wishlist`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/31_shop_wishlist.jpg` } width="500" height="385"   alt="WishList" />
-                                        </figure>
-                                        <h5>Wishlist</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 shoppages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/shop/dashboard`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/shop_my_account.jpg` } width="500" height="385"   alt="My Account" />
-                                        </figure>
-                                        <h5>My Account</h5>
-                                    </Link>
-                                </div>
-                                {/* Starting of Tax exemption schemes */}
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/default/27`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/PPF.jpg` } width="500" height="385"   alt="Product default" />
-                                        </figure>
-                                        <h4>Learn all about PPF</h4>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/centered/28`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/EPF.jpg` } width="500" height="385"   alt="Product centered" />
-                                        </figure>
-                                        <h4>Learn all about EPF</h4>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/extended/29`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/ULIP.jpg` } width="500" height="385"   alt="Product extended description" />
-                                        </figure>
-                                        <h5>Learn all about ULIP</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/gallery/30`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/35_product_gallery.jpg` } width="500" height="385"   alt="Product gallery" />
-                                        </figure>
-                                        <h5>Product gallery</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/sticky/34`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/36_product_sticky_info.jpg` } width="500" height="385"   alt="Product sticky info" />
-                                        </figure>
-                                        <h5>Product sticky info</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/sidebar/32`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/37_product_with_sidebar.jpg` } width="500" height="385"   alt="Product with sidebar" />
-                                        </figure>
-                                        <h5>Product with sidebar</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/fullwidth/33`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/38_product_fullwidth.jpg` } width="500" height="385"   alt="Product fullwidth" />
-                                        </figure>
-                                        <h5>Product fullwidth</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 productpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/product/masonry/35`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/39_product_masonry_sticky_info.jpg` } width="500" height="385"   alt="Product masonry (sticky info)" />
-                                        </figure>
-                                        <h5>Product masonry <span>(sticky info)</span></h5>
-                                    </Link>
-                                </div>
+                                {/* Section - B */}
+                                    <div className="row">
+                                        {_data.popInvest.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 popularinvests" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
 
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/about`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/40_pages_aboutus.jpg` } width="500" height="385"   alt="About Us" />
-                                        </figure>
-                                        <h5>About Us</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/about-2`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/41_pages_aboutus_2.jpg` } width="500" height="385"   alt="About Us 2" />
-                                        </figure>
-                                        <h5>About Us 2</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/contact`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/42_pages_contactus.jpg` } width="500" height="385"   alt="Contact Us" />
-                                        </figure>
-                                        <h5>Contact Us</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/contact-2`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/43_pages_contactus_2.jpg` } width="500" height="385"   alt="Contact us 2" />
-                                        </figure>
-                                        <h5>Contact us 2</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/login`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/44_pages_login.jpg` } width="500" height="385"   alt="Login page" />
-                                        </figure>
-                                        <h5>Login page</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/faq`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/45_pages_FAQ.jpg` } width="500" height="385"   alt="F.A.Q page" />
-                                        </figure>
-                                        <h5>F.A.Q page</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/404`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/46_pages_error_404.jpg` } width="500" height="385"   alt="Error 404 page" />
-                                        </figure>
-                                        <h5>Error 404 page</h5>
-                                    </Link>
-                                </div>
-                                <div className="demo-elem col-xl-5col col-sm-6 col-md-4 col-lg-3 otherpages">
-                                    <Link to={ `${process.env.PUBLIC_URL}/pages/coming-soon`} target="_blank">
-                                        <figure>
-                                            <img src={ `${ process.env.PUBLIC_URL }/assets/images/demos-img/47_pages_coming_soon.jpg` } width="500" height="385"   alt="Coming Soon page" />
-                                        </figure>
-                                        <h5>Coming Soon page</h5>
-                                    </Link>
-                                </div>
+                                {/* Section - C */}
+                                    <div className="row">
+                                        {_data.govtSchemes.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 govtschemes" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
+                                {/* </section> */}
+
+                                 {/* Section - D */}
+                                    <div className="row">
+                                        {_data.others.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 others" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
+                                {/* </section> */}
+
+                                
                             </div>
                             <h5 className="text-load-more">More New Demos Coming Soon ...</h5>
                         </section>
@@ -584,7 +219,7 @@ class Landing extends Component {
                                             </div>
                                             <div className="col-sm-6 col-lg-3">
                                                 <div className="icon-box">
-                                                    <i className="icon-html5" style={ {fontSize: "2.4rem"} }></i>
+                                                    <i className="icon-html5" style={{ fontSize: "2.4rem" }}></i>
                                                     <h4>Valid HTML 5 And CSS 3</h4>
                                                     <p>We have used latest HTML and Css Coding style that makes the pages in well working state.</p>
                                                 </div>
@@ -619,7 +254,7 @@ class Landing extends Component {
                                             </div>
                                             <div className="col-sm-6 col-lg-3">
                                                 <div className="icon-box">
-                                                    <i className="icon-searchengin" style={ {fontSize: "2.4rem"} }></i>
+                                                    <i className="icon-searchengin" style={{ fontSize: "2.4rem" }}></i>
                                                     <h4>SEO Friendly</h4>
                                                     <p>SEO Friendly is one of our top priorities while working on Molla improvements, you can expect high seo performance while using Molla.</p>
                                                 </div>
@@ -630,27 +265,27 @@ class Landing extends Component {
                             </div>
                         </section>
 
-                        <section className="section section-elements container">
+                        {/* <section className="section section-elements container">
                             <h2 className="text-center">Elements For Everything</h2>
                             <p className="text-center">Use your creativity and the power of Molla elements to create your pages,<br />check out some of them.</p>
                             <br />
                             <div className="row">
-                            { _data.elementsUrl.map( item => (
-                                <div className="col-sm-6 col-md-3 col-lg-1-5" key={ item.name  }>
-                                    <Link to={ process.env.PUBLIC_URL + item.url} target="_blank">
-                                        <div className="img-box">
-                                            <i className={ item.class }></i>
-                                            <h5>{ item.name }</h5>
-                                        </div>
-                                    </Link>
-                                </div>
+                                {_data.elementsUrl.map(item => (
+                                    <div className="col-sm-6 col-md-3 col-lg-1-5" key={item.name}>
+                                        <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                            <div className="img-box">
+                                                <i className={item.class}></i>
+                                                <h5>{item.name}</h5>
+                                            </div>
+                                        </Link>
+                                    </div>
 
-                                )) }
+                                ))}
                             </div>
-                        </section>
-                        
+                        </section> */}
+
                         <section className="section section-support section-dark">
-                            <div className="container molla-lz text-center" style={{ backgroundImage: `url(${ process.env.PUBLIC_URL }/assets/images/demos-img/support_bg.jpg)` }}>
+                            <div className="container molla-lz text-center" style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/assets/images/demos-img/support_bg.jpg)` }}>
                                 <h2>Outstanding Support Center<span className="fw-400">+</span>Extensive Documentation</h2>
                                 <p>Support is one of our priorities, our dedicatated support<br />will be waiting for you if you have any questions.</p>
                             </div>
@@ -658,7 +293,7 @@ class Landing extends Component {
                         <section className="section section-light section-ready container text-center">
                             <h2 className="mb-1">Molla Is Ready To Use. Get It Now!</h2>
                             <p>DON'T FORGET TO APPRECIATE OUR WORK. RATE US NOW!</p>
-                            <div className="star-rating pb-1" style={{ marginBottom: '1.5rem'}}>
+                            <div className="star-rating pb-1" style={{ marginBottom: '1.5rem' }}>
                                 <i className="icon-star"></i><i className="icon-star"></i><i className="icon-star"></i><i className="icon-star"></i><i className="icon-star"></i>
                             </div>
                             <p><Link className="btn btn-primary btn-outline" to="#"><i className="icon-shopping-cart"></i>Buy Molla</Link></p>
@@ -668,15 +303,15 @@ class Landing extends Component {
                     <footer id="footer" className="container-lg">
                         <div className="row">
                             <div className="col-md-6 text-center text-md-left mb-1 mb-md-0">
-                                <p className="copyright mb-0">Copyright © {(new Date()).getFullYear() } Molla Store. All Rights Reserved.<Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link></p>
+                                <p className="copyright mb-0">Copyright © {(new Date()).getFullYear()} Molla Store. All Rights Reserved.<Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link></p>
                             </div>
                             <div className="col-md-6 text-center text-md-right social-icons">
                                 <label className="mr-3">Social Media</label>
-                            <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
-                            <Link to="#" title="Twitter"><i className="icon-twitter"></i></Link>
-                            <Link to="#" title="Instagram"><i className="icon-instagram"></i></Link>
-                            <Link to="#" title="Youtube"><i className="icon-youtube"></i></Link>
-                            <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link>
+                                <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
+                                <Link to="#" title="Twitter"><i className="icon-twitter"></i></Link>
+                                <Link to="#" title="Instagram"><i className="icon-instagram"></i></Link>
+                                <Link to="#" title="Youtube"><i className="icon-youtube"></i></Link>
+                                <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link>
                             </div>
                         </div>
                     </footer>

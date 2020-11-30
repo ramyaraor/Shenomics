@@ -26,7 +26,7 @@ export default function MultiTab_FD() {
                     </TabList>
                     <TabPanel>
                     <WWWH
-                            about_data={fd_about} />
+                            about_data={htoba_about} />
                     </TabPanel>
                     <TabPanel>
                     </TabPanel>

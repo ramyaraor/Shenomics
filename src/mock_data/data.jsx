@@ -570,17 +570,15 @@ export const htoba_about=[];
 
 export const fd_about=[];
 
-export const htoba_about=[];
-
 export const healthi_about=[];
 
 export const mobilei_about=[];
 
+export const lifei_about=[];
+
 export const motori_about=[];
 
 export const traveli_about=[];
-
-export const healthi_about=[];
 
 export const stocks_prosncons = [
     {

@@ -12,9 +12,15 @@ import _data from '../../../mock_data/data.json';
 class TopCollection extends Component {
 
     render() {
+
+        console.log("products <>",products);
+        console.log("addToCart <>",addToCart);
+        console.log("toggleWishlist <>",toggleWishlist);
+        console.log("_data.demo1 <>",_data.demo1);
         const { products, addToCart, toggleWishlist } = this.props;
          
         let topProducts = getTopSellingProducts(getProductsByDemo( products, "demo1" ));
+        console.log("topProducts <>",topProducts);
         
         return(
             <Tabs defaultIndex={ 0 }  selectedTabClassName="show">

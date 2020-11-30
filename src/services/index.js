@@ -166,6 +166,7 @@ export const getTopSellingProducts = (products) => {
 
 /**
  * Get products filtered by demo
+ * 
  * @param {Array} products
  * @param {String} demo
  * @return {Array} filtered products

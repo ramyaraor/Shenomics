@@ -297,7 +297,7 @@ blockquote.text-white cite span{
     padding-left:10px;
     padding-right:10px
 }
-@media screen and (min-width: 1200px){
+@media screen and (min-width: 1000px){
     .container-fluid{
         padding-left:30px;
         padding-right:30px

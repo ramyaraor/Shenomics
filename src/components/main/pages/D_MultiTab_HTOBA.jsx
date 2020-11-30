@@ -8,12 +8,12 @@ import { htoba_about  } from '../../../mock_data/data.jsx';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
-export default function MultiTab_HTOBA() {
+export default function MultiTab_FD() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
                 {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
-                <PageHeader title="Equity Linked Savings Scheme" subTitle="A Tax Saving Scheme" />
+                <PageHeader title="How to open a bank account" subTitle="Type: Saving" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -26,7 +26,7 @@ export default function MultiTab_HTOBA() {
                     </TabList>
                     <TabPanel>
                     <WWWH
-                            about_data={htoba_about} />
+                            about_data={fd_about} />
                     </TabPanel>
                     <TabPanel>
                     </TabPanel>

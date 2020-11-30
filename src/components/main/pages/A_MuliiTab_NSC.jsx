@@ -4,7 +4,6 @@ import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import PPFCalc from './ppf-calc';
 import {  nsc_about } from '../../../mock_data/data.jsx';
 
 const switch_panel = ["About", "Calculator"];

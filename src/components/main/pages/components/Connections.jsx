@@ -72,7 +72,7 @@ const Container = ({ align, node, index }) => (
   />
 );
 
-export default function connections() {
+export default function Connections() {
   const reducer = draw => !draw;
 
   const [draw, toogleDraw] = useReducer(reducer, true);

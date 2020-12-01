@@ -14,7 +14,7 @@ import MainTable from './MainTable';
 // 6. loan ,
 // 7. withdraw,
 
-
+var chart_data = [];
 export default function PPFCalc() {
     const SerialArray = [];
     const OpeningBalance = [];
@@ -30,14 +30,14 @@ export default function PPFCalc() {
     const [frequency, setFrequency] = useState('Monthly');
     const [amount, setAmount] = useState(0);
     const [interest, setInterest] = useState('7.1');
-    console.log("test <>",ClosingBalance[ClosingBalance.length -1]);
+    console.log("test <>", ClosingBalance[ClosingBalance.length - 1]);
 
     const columns = [
-        {property: 'SerialArray', header: 'Years', align: 'center', border: true, footer: 'Total'},
-        {property: 'OpeningBalance', header: 'Opening Balance', align: 'center'},
-        {property: 'AmountDeposited', header: 'Amount Deposited', align: 'center', aggregate: 'sum', footer: { aggregate: true } },
-        {property: 'InterestEarned', header: 'Interest Earned', align: 'center', aggregate: 'sum', footer: { aggregate: true } },
-        {property: 'ClosingBalance', header: 'Closing Balance', align: 'center', aggregate: '' , footer: { aggregate : true } },
+        { property: 'SerialArray', header: 'Years', align: 'center', border: true, footer: 'Total' },
+        { property: 'OpeningBalance', header: 'Opening Balance', align: 'center' },
+        { property: 'AmountDeposited', header: 'Amount Deposited', align: 'center', aggregate: 'sum', footer: { aggregate: true } },
+        { property: 'InterestEarned', header: 'Interest Earned', align: 'center', aggregate: 'sum', footer: { aggregate: true } },
+        { property: 'ClosingBalance', header: 'Closing Balance', align: 'center', aggregate: '', footer: { aggregate: true } },
         // { property: 'loan', header: 'Loan Limit', align: 'center' },
         // { property: 'withdraw', header: 'Withdrawal Limit', align: 'center' },
     ]
@@ -86,10 +86,6 @@ export default function PPFCalc() {
                 InterestEarned: InterestEarned[i],
                 ClosingBalance: ClosingBalance[i]
             });
-
-            // const money = document.querySelector(".bta-DVs:nth-child(3) .hUokoe").textContent;
-            // const money1 = 
-            // console.log("money **", money);
         }
 
         // const formatter = new Intl.NumberFormat('en-IN', {
@@ -97,17 +93,17 @@ export default function PPFCalc() {
         //     currency: 'INR',
         //     minimumFractionDigits: 2
         //   })
-          
+
         //   console.log(formatter.format(1000)); // "$1,000.00"
         //   console.log(formatter.format(10)); // "$10.00"
         //   console.log(formatter.format(123233000)); // "$123,233,000.00"
 
 
         let totalInterestEarned = 0;
-        let totalClosingBalance=0;
-        let totalAmountDeposited=0;
+        let totalClosingBalance = 0;
+        let totalAmountDeposited = 0;
 
-        DATA.forEach((data)=>{
+        DATA.forEach((data) => {
             totalInterestEarned += data["InterestEarned"];
             totalAmountDeposited += data["AmountDeposited"];
         });
@@ -117,6 +113,11 @@ export default function PPFCalc() {
         console.log(`Total amount deposited is ${totalAmountDeposited}`);
         console.log(`Total closing balance is ${totalClosingBalance}`);
         ref.current.refreshData(DATA, columns);
+
+        chart_data.push(totalAmountDeposited);
+        chart_data.push(totalInterestEarned);
+        chart_data.push(totalClosingBalance);
+
     }
 
     return (
@@ -135,14 +136,13 @@ export default function PPFCalc() {
                                 onChange={({ option }) => setTenure(option)}
                             />
                         </FormField>
-
-                        <FormField name="two" label="Deposit Frequency" background="white" color="white">
+                        {/* <FormField name="two" label="Deposit Frequency" background="white" color="white">
                             <Select
                                 options={['Monthly', 'Yearly', 'Half-Yearly', 'Quaterly']}
                                 value={frequency}
                                 onChange={({ option }) => setFrequency(option)}
                             />
-                        </FormField>
+                        </FormField> */}
                         <FormField htmlFor="select" name="three" label="Investment Amount" background="white" color="white">
                             <TextInput
                                 id="amount"
@@ -173,6 +173,7 @@ export default function PPFCalc() {
             </Box>
             <MainTable
                 ref={ref}
+                passed_data={chart_data}
             />
         </React.Fragment>
     );

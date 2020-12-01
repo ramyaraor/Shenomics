@@ -1,11 +1,10 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import FF from './components/0_FeaturesFactors';
-import { elss_about, elss_feafac } from '../../../mock_data/data.jsx';
+import { elss_about, elss_featfact } from '../../../mock_data/data.jsx';
 
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
@@ -31,7 +30,7 @@ export default function MultiTab_ELSS() {
                             about_data={elss_about} />
                     </TabPanel>
                     <TabPanel>
-                        <FF featfact={elss_feafac}
+                        <FF featfact_data={elss_featfact}
                             name="Equity Linked Savings Scheme(ELSS)" />
                     </TabPanel>
                 </Tabs>

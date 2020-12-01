@@ -1,10 +1,10 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { nps_about  } from '../../../mock_data/data.jsx';
+import { nps_about, nps_featfact } from '../../../mock_data/data.jsx';
+import FF from './components/0_FeaturesFactors';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -25,10 +25,12 @@ export default function MultiTab_NPS() {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={nps_about} />
                     </TabPanel>
                     <TabPanel>
+                        <FF featfact_data={nps_featfact}
+                            name="Unit Linked Insurance Plan(ULIP)" />
                     </TabPanel>
                 </Tabs>
             </Box>

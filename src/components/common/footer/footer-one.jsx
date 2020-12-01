@@ -7,11 +7,11 @@ class FooterOne extends Component {
         return (
             <footer className={ `footer ${adClass}` }>
                 { this.props.children}
-                <div className={ `footer-middle ${border?'':'border-0' }` }>
-                    <div className="container">
-                        <div className="row">
-                            <div className="col-sm-6 col-lg-3">
-                                <div className="widget widget-about">
+                {/* <div className={ `footer-middle ${border?'':'border-0' }` }> */}
+                    {/* <div className="container"> */}
+                        {/* <div className="row">
+                            <div className="col-sm-6 col-lg-3"> */}
+                                {/* <div className="widget widget-about">
                                     <img src={ process.env.PUBLIC_URL + '/' + logo } className="footer-logo" alt="Footer Logo" width={ width} height={ height}/>
                                     <p>Praesent dapibus, neque id cursus ucibus, tortor neque egestas augue, eu vulputate magna eros eu erat. </p>
                                     <div className="social-icons">
@@ -68,11 +68,11 @@ class FooterOne extends Component {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
 
                 <div className="footer-bottom">
                     <div className="container">
-                        <p className="footer-copyright">Copyright © { (new Date()).getFullYear() } Molla Store. All Rights Reserved.</p>
+                        <p className="footer-copyright">Copyright © { (new Date()).getFullYear() } she. All Rights Reserved.</p>
                         <figure className="footer-payments">
                             <img src={ `${process.env.PUBLIC_URL}/assets/images/payments.png` } alt="Payment methods" width="272" height="20" />
                         </figure>

@@ -1,11 +1,11 @@
 
 // Here goes the About Section
 
-export const mutualfunds_simpleterms = ["Investors pool their Money in a fund","A Professional Manager invests in a diverse set of securities",
-"Investment returns generated (gains or losses are shared by investors)"];
+export const mutualfunds_simpleterms = ["Investors pool their Money in a fund", "A Professional Manager invests in a diverse set of securities",
+    "Investment returns generated (gains or losses are shared by investors)"];
 
 export const mutualfunds_about = [
-    {   
+    {
         highlighter: "What",
         question: "is a Mutual Fund? ",
         description: "Mutual Fund is a vehicle to mobilize funds to invest in various securities. Essentially, it is a pool of funds collected from investors like you and me. This money is invested in various securities to earn profits and those profits are distributed to the investors. ",
@@ -38,9 +38,9 @@ export const mutualfunds_about = [
     {
         highlighter: "Advantages",
         question: "of mutual funds? ",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'Professional management',
                     details: 'They are managed professionally by Asset Management Companies that reduce the burden on your part as an investor leaving the main task of fund allocation to the experts who know it best ',
                 },
@@ -72,7 +72,7 @@ export const mutualfunds_about = [
                     info: 'A systematic approach to investments ',
                     details: 'Through plans that are regular and timely, mutual funds help people develop a disciplined approach to financial investments. Systematic Investment Plan (SIP), Systematic Transfer Plan (STP), and Systematic Withdrawal Plan (SWP)',
                 },
-            ],   
+            ],
     },
 ];
 
@@ -187,12 +187,12 @@ export const stocks_about = [
     {
         highlighter: "What",
         question: "are stocks?",
-        answer_in_steps: ["Stock or a share is a financial instrument that represents ownership in a company.","A single share of stock represents fractional ownership of the corporation in proportion to the total number of shares.", "Even while investing the now-popular Mutual Funds, you are indirectly investing in stocks of a company. There is a direct provision of investing in stocks and that is facilitated by a Stock Exchange, a marketplace for selling and buying stocks."]
+        answer_in_steps: ["Stock or a share is a financial instrument that represents ownership in a company.", "A single share of stock represents fractional ownership of the corporation in proportion to the total number of shares.", "Even while investing the now-popular Mutual Funds, you are indirectly investing in stocks of a company. There is a direct provision of investing in stocks and that is facilitated by a Stock Exchange, a marketplace for selling and buying stocks."]
     },
     {
         highlighter: "Difference",
         question: "between stocks and shares?",
-        answer_in_steps: ["Stocks is the more general, generic term. It is often used to describe a slice of ownership of one or more companies.","In contrast, in common parlance, shares has a more specific meaning: It often refers to the ownership of a particular company,","Simply put, stocks are a generic, market-level term while shares are a company-specific term used to denote the same thing - ownership in a company."],
+        answer_in_steps: ["Stocks is the more general, generic term. It is often used to describe a slice of ownership of one or more companies.", "In contrast, in common parlance, shares has a more specific meaning: It often refers to the ownership of a particular company,", "Simply put, stocks are a generic, market-level term while shares are a company-specific term used to denote the same thing - ownership in a company."],
     },
     {
         highlighter: "How",
@@ -203,7 +203,7 @@ export const stocks_about = [
     {
         highlighter: "Learn",
         question: "about Trading and Demat accounts?",
-        answer_in_steps: ["Trading account is the account used for buying or selling the stocks."," Demat account is where those are dematerialized or held in digital form for redemption.","Difference between Demat and trading Account is that a Demat Account holds the shares and securities (Bonds, ETFs, Mutual Fund units, etc.) in digital mode, while a Trading Account provides the interface to buy and sell shares in the stock market. We can trade stocks using a demat account. ","A demat account can be created with a bank or on other online platforms like Zerodha, etc.","A trading account is created with a stock broker or firm."]
+        answer_in_steps: ["Trading account is the account used for buying or selling the stocks.", " Demat account is where those are dematerialized or held in digital form for redemption.", "Difference between Demat and trading Account is that a Demat Account holds the shares and securities (Bonds, ETFs, Mutual Fund units, etc.) in digital mode, while a Trading Account provides the interface to buy and sell shares in the stock market. We can trade stocks using a demat account. ", "A demat account can be created with a bank or on other online platforms like Zerodha, etc.", "A trading account is created with a stock broker or firm."]
     },
     {
         highlighter: "Start",
@@ -215,7 +215,7 @@ export const stocks_about = [
         highlighter: "Tax",
         question: "implications of trading?",
         description: "Gain or loss generated through stock trading will need to be classified as short term (STCG for shares held up to an year) or long term (LTCG for shares held for more than an year.",
-        answer_in_steps: ["The STCG shall be taxed at 15% and LTCG shall be taxed at 10%. However, LTCG up to Rs 1 lakh a year will be tax free. ","STT is yet another kind of financial transaction tax which is similar to tax collected at source (TCS). ","STT is a direct tax levied on every purchase and sale of securities that are listed on the recognized stock exchanges in India.",]
+        answer_in_steps: ["The STCG shall be taxed at 15% and LTCG shall be taxed at 10%. However, LTCG up to Rs 1 lakh a year will be tax free. ", "STT is yet another kind of financial transaction tax which is similar to tax collected at source (TCS). ", "STT is a direct tax levied on every purchase and sale of securities that are listed on the recognized stock exchanges in India.",]
     },
     {
         highlighter: "Documents",
@@ -236,18 +236,18 @@ export const elss_about = [
     {
         highlighter: "What",
         question: "is an Equity Linked Savings Scheme(ELSS)?",
-        answer_in_steps: ["ELSS is a type of mutual fund that invests a large portion of its corpus in equity or equity-linked instruments.", "ELSS are also called tax-saving schemes as they offer a tax deduction of upto Rs. 1,50,000 under Section 80C." ,"Further, the income that you earn under this scheme at the end of the three-year tenure will be considered as Long Term Capital Gain (LTCG) and will be taxed at 10% (if the income is above Rs. 1 lakh)."],
+        answer_in_steps: ["ELSS is a type of mutual fund that invests a large portion of its corpus in equity or equity-linked instruments.", "ELSS are also called tax-saving schemes as they offer a tax deduction of upto Rs. 1,50,000 under Section 80C.", "Further, the income that you earn under this scheme at the end of the three-year tenure will be considered as Long Term Capital Gain (LTCG) and will be taxed at 10% (if the income is above Rs. 1 lakh)."],
         examples: ["Example: Here's how it will work. Say, one invests Rs 8,000 monthly in ELSS (Rs 1 lakh annually) for 20 years of one's working life towards retirement. Assuming a growth rate of 12 percent a year, the corpus could be nearly Rs 80 lakh, which could be part of one's retirement portfolio in addition to other investments earmarked for retirement."]
     },
     {
         highlighter: "Why",
         question: "should we opt for the ELSS-Mutual Fund?",
-        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors.","ELSS has many benefits over the traditional tax saving deposits like FD, NPS, etc. It has the lowest lock-in period for only 3 years. ","Investments of up to 1.5 Lac done in ELSS Mutual Funds are eligible for tax deduction under section 80C of the Income Tax Act."],
+        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors.", "ELSS has many benefits over the traditional tax saving deposits like FD, NPS, etc. It has the lowest lock-in period for only 3 years. ", "Investments of up to 1.5 Lac done in ELSS Mutual Funds are eligible for tax deduction under section 80C of the Income Tax Act."],
     },
     {
         highlighter: "What",
         question: "are some things to keep in mind before starting ELSS-Mutual Fund?",
-        answer_in_steps: ["ELSS takes 5-7 years to stabilize. So not keeping a short time horizon could be beneficial for the investors. Instead of making it a short-term investment and making a withdrawal during maturity, It's advisable to let it grow as it is.","As there is equity exposure, higher returns can be expected but however there is risk involved. Timing is important and one must ensure that it is utilized. "]
+        answer_in_steps: ["ELSS takes 5-7 years to stabilize. So not keeping a short time horizon could be beneficial for the investors. Instead of making it a short-term investment and making a withdrawal during maturity, It's advisable to let it grow as it is.", "As there is equity exposure, higher returns can be expected but however there is risk involved. Timing is important and one must ensure that it is utilized. "]
     },
     {
         highlighter: "How",
@@ -257,7 +257,7 @@ export const elss_about = [
     {
         highlighter: "Tax Implication",
         question: "exaplaned with an example?",
-        examples: ["Example: Let’s say, an individual has ₹2 lakh disposable taxable income in a given financial year, and s/he decides to invest the amount in a MF Scheme. Only ₹1.5 lakh out of this amount would be eligible for deductions, reducing your taxable income in that year. Keep in mind that is applicable if you do not have any other tax saving investments allowed for deduction under Section 80(C) of the IT Act.", "You should also be aware of the capital gains tax that is applicable to returns generated by equity mutual funds. The returns from this fund are taxed like that from any other equity mutual fund scheme. However, since the units can’t be redeemed before 3 years of investment, only Long Term Capital Gains Tax (LTCG) of 10% on gains above ₹1 lakh will be levied.","Suppose an investor has made a capital gain of ₹1.5 lakh on investment in this scheme at the time of redemption, LTCG of 10% would be levied on ₹50,000 in that financial year. ₹1Lakh in capital gains is exempted from taxation. The payable tax would be ₹5,000."]
+        examples: ["Example: Let’s say, an individual has ₹2 lakh disposable taxable income in a given financial year, and s/he decides to invest the amount in a MF Scheme. Only ₹1.5 lakh out of this amount would be eligible for deductions, reducing your taxable income in that year. Keep in mind that is applicable if you do not have any other tax saving investments allowed for deduction under Section 80(C) of the IT Act.", "You should also be aware of the capital gains tax that is applicable to returns generated by equity mutual funds. The returns from this fund are taxed like that from any other equity mutual fund scheme. However, since the units can’t be redeemed before 3 years of investment, only Long Term Capital Gains Tax (LTCG) of 10% on gains above ₹1 lakh will be levied.", "Suppose an investor has made a capital gain of ₹1.5 lakh on investment in this scheme at the time of redemption, LTCG of 10% would be levied on ₹50,000 in that financial year. ₹1Lakh in capital gains is exempted from taxation. The payable tax would be ₹5,000."]
     },
     {
         highlighter: "Who",
@@ -267,9 +267,9 @@ export const elss_about = [
     {
         highlighter: "Quick Overview",
         question: "section",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'What is the risk involved?',
                     details: 'Due to 80% equity exposure, they come with moderate to high risk.',
                 },
@@ -289,15 +289,14 @@ export const elss_about = [
                     info: 'How much can I invest?',
                     details: 'Investment upto Rs. 1,50,000 is possible',
                 },
-            ],   
+            ],
     },
 ];
 
-export const elss_feafac = [{
-    // feature_name: ["Equity Linked Savings Scheme(ELSS)"],
-    features: 
+export const elss_featfact = [{
+    features:
         [
-            {   
+            {
                 f_highlighter: 'High Returns',
                 f_details: 'Despite the risk factor involved die to equity exposure, ELSS can earn greater returns compared to traditional savings instruments.',
             },
@@ -317,12 +316,12 @@ export const elss_feafac = [{
                 f_highlighter: 'Disciplined Investment',
                 f_details: 'Investment in ELSS requires a minimum lock-in of 3 years, which instills investment discipline amongst consumers either through the SIP route or lumpsum. ',
             },
-        ],   
+        ],
 },
 {
-    factors: 
+    factors:
         [
-            {   
+            {
                 ff_highlighter: 'Investment + Tax Planning',
                 ff_details: 'Being the only type of mutual fund which invests in the equity market and offers tax benefits, many investors look at ELSS funds only for tax planning purposes. If saving tax is your sole purpose, then there are several options available under Section 80C of the Income Tax Act. Before investing in ELSS, you must ensure that you primarily create an investment plan to help you achieve your financial goals. This plan will naturally include tax planning. ELSS funds can be used to achieve your long-term goals.',
             },
@@ -334,7 +333,7 @@ export const elss_feafac = [{
                 ff_highlighter: 'Recommended Investment Horizon',
                 ff_details: 'Many young investors prefer ELSS funds to PPF or NSC due to its short lock-in period of 3 years. This can be a counterproductive strategy since equity investments are known to take around 5-7 years to stabilize. Being inherently volatile, keeping a short-term investment horizon with ELSS funds should be avoided.',
             },
-        ],   
+        ],
 }
 ];
 //done
@@ -349,7 +348,7 @@ export const ulip_about = [
     {
         highlighter: "Why",
         question: "should we opt for ULIP Scheme?",
-        answer_in_steps: ["ULIP is both an insurance policy and investment at the same time. If the policy holder passes away during the tenure of the ULIP, the nominees can avail the death benefits of the insurance policy.  It gives the best of both worlds; returns of investments and life coverage of insurance. ","It also has tax benefits under EEE tax exemption."],
+        answer_in_steps: ["ULIP is both an insurance policy and investment at the same time. If the policy holder passes away during the tenure of the ULIP, the nominees can avail the death benefits of the insurance policy.  It gives the best of both worlds; returns of investments and life coverage of insurance. ", "It also has tax benefits under EEE tax exemption."],
     },
     {
         highlighter: "Things",
@@ -364,7 +363,7 @@ export const ulip_about = [
     {
         highlighter: "Working",
         question: "of ULIP? ",
-        answer_in_steps: ["ULIPs are products that provide you a combination of a life insurance policy and also an investment opportunity though a mutual fund in a single plan. Ulips are provided by life insurers so your payments to these companies when you buy a Ulip plan are called ‘premiums’ as primarily Ulips are more similar to insurance plans.", "A portion of your premium is diverted towards the investment bit, which is the mutual fund portion: equity, debt, hybrid or as the case may be. There are fund managers who look after your investments.","You are also allowed to switch between different types of funds to make the best ULIP plan for yourself."]
+        answer_in_steps: ["ULIPs are products that provide you a combination of a life insurance policy and also an investment opportunity though a mutual fund in a single plan. Ulips are provided by life insurers so your payments to these companies when you buy a Ulip plan are called ‘premiums’ as primarily Ulips are more similar to insurance plans.", "A portion of your premium is diverted towards the investment bit, which is the mutual fund portion: equity, debt, hybrid or as the case may be. There are fund managers who look after your investments.", "You are also allowed to switch between different types of funds to make the best ULIP plan for yourself."]
     },
     {
         highlighter: "Lock-in-Period",
@@ -374,9 +373,9 @@ export const ulip_about = [
     {
         highlighter: "Quick Overview",
         question: "section",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'What is the risk involved?',
                     details: 'Equity or market exposure brings some risk with it but is compensated by the insurance life coverage.',
                 },
@@ -396,19 +395,18 @@ export const ulip_about = [
                     info: 'How much can I invest?',
                     details: 'Investment upto Rs. 1,50,000 is possible',
                 },
-            ],   
+            ],
     },
 ];
 
-export const ulip_feafac = [{
-    // feature_name: ["Equity Linked Savings Scheme(ELSS)"],
-    features: 
+export const ulip_featfact = [{
+    features:
         [
-            {   
+            {
                 f_highlighter: 'Double Benefits – ULIP Plans Returns And Insurance Cover',
                 f_details: 'When you choose to opt for a ULIP online or otherwise you get an insurance cover plus investment option. Through this you can avail family protection as well as good returns due to equity exposure. Its a great Investment for long-term goals.',
             },
-            {   
+            {
                 f_highlighter: 'Lock-in period ensures discipline',
                 f_details: 'A ULIP policy can come with lock-in periods of around five years, meaning that the investor must continue to add money into the policy for that time frame. The lock-in period encourages investors to save consistently and build their savings. After the lock-in period, investors can withdraw a part of their money if they want to or even discontinue the ULIP plan.',
             },
@@ -448,12 +446,12 @@ export const ulip_feafac = [{
                 f_highlighter: 'ULIP policies help family planning',
                 f_details: 'One of the most attractive aspects of a ULIP policy is that it offers insurance coverage and death benefits. So if the investor dies suddenly, their family can fall back on the ULIP and get financial security. ULIP plans are also good for family planning like retirement and children’s education, and any emergencies.',
             },
-        ],   
+        ],
 },
 {
-    factors: 
+    factors:
         [
-            {   
+            {
                 ff_highlighter: 'Dont let tax planning be the only motivator.',
                 ff_details: 'A decision that arises solely from the need to save taxes often results in the purchase of an incorrect or unsuitable product. Have a clear purpose in mind before you make an investment.',
             },
@@ -473,7 +471,7 @@ export const ulip_feafac = [{
                 ff_highlighter: 'Check the charges. These could derail your planning',
                 ff_details: 'All Ulips come with a set of charges, such as the premium allocation charge, mortality charge, policy administration charge and fund management charge. It is critical to understand the quantum of each of these charges as they can substantially reduce the amount available for investment. For instance, the premium allocation charge is normally front-ended or higher in the first few years of the policy tenure.',
             },
-        ],   
+        ],
 }
 ];
 // done
@@ -501,20 +499,25 @@ export const ssy_about = [
         highlighter: "How",
         question: "can you open a SSY account?",
         description: "SSY accounts can be created with any bank. It can be created online or at a bank. If you are creating offline , then you will have to fill up the application form and submit it along with the following documents such as:",
-        answer_in_steps: ["An account opening form duly filled in","Birth certificate of the girl child.","ID and address proofs of the depositor.","Medical certificates as proof of birth of multiple girl children at once.","Any other document as requested by the bank or post office.","You will have to make an initial investment of at least ₹1,000 through cash, cheque, demand draft or online payment."],
+        answer_in_steps: ["An account opening form duly filled in", "Birth certificate of the girl child.", "ID and address proofs of the depositor.", "Medical certificates as proof of birth of multiple girl children at once.", "Any other document as requested by the bank or post office.", "You will have to make an initial investment of at least ₹1,000 through cash, cheque, demand draft or online payment."],
     },
     {
         highlighter: "Eligibility Criteria",
         question: "to open a SSY account",
         description: "Eligibility criteria for the beneficiary (the girl child) and for those who will open and operate the account are listed as follow:",
-        answer_in_steps: ["Only girl children can claim the benefits of this scheme.","The girl child cannot be more than 10 years of age, although a grace period of one year is allowed. This means you can open an account for your daughter within a year of her turning ten years of age.","You will have to submit your daughter's age proof documents.","You can only open an account on behalf of your daughter if you are a biological parent or her legal guardian.","Each parent or legal guardian can only open a maximum of two accounts."],
+        answer_in_steps: ["Only girl children can claim the benefits of this scheme.", "The girl child cannot be more than 10 years of age, although a grace period of one year is allowed. This means you can open an account for your daughter within a year of her turning ten years of age.", "You will have to submit your daughter's age proof documents.", "You can only open an account on behalf of your daughter if you are a biological parent or her legal guardian.", "Each parent or legal guardian can only open a maximum of two accounts."]
+    },
+    {
+        highlighter: "Difference",
+        question: "between SSY and PPF schemes",
+        answer_in_steps: ["PPF and SSY are quite similar in many ways, yet different. So, would it be better if you open a PPF account for a minor child than an SSY account? The only major difference between the two is the interest rates, which is higher for SSY than that on PPF. SSY also has a slightly longer lock-in period of 21 years, unless the female beneficiary gets married before that.", "Tax benefits on both schemes are the same. You get an exemption up to Rs. 1.5 lakh under Section 80C in a year and interest earned, and final corpus too are exempt from tax. In short, both PPF and SSY have the same EEE (exempt, exempt, exempt) benefit.", "Can you use SSY as a substitute for PPF for your retirement savings? No, you cannot do this since the funds in the SSY account belong to the beneficiary after the age of 18.", "One thing to remember about SSY is that since the maturity period is 21 years, you might want to invest when the girl child is very young. If you start SSY at 10, your child will get the benefit only at 31, unless she’s married "]
     },
     {
         highlighter: "Quick Overview",
         question: "section",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'What is the risk involved?',
                     details: 'No risk as it is a government backed scheme.',
                 },
@@ -524,7 +527,7 @@ export const ssy_about = [
                 },
                 {
                     info: 'What are the tax exemptions applicable on ELSS?',
-                    details: 'Tax benefits under Section 80 C as EEE investment',
+                    details: 'Tax benefits under Section 80 C as EEE investment and also the interest on your investment is also exempted from tax i.e, you do not have to pay any taxes on maturity or withdrawal.',
                 },
                 {
                     info: 'Time limit for investment?',
@@ -534,19 +537,19 @@ export const ssy_about = [
                     info: 'How much can I invest?',
                     details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
                 },
-            ],   
+            ],
     },
 ];
 
-
-export const ssy_feafac = [{
+//verified
+export const ssy_featfact = [{
     // feature_name: ["Equity Linked Savings Scheme(ELSS)"],
-    features: 
+    features:
         [
-            {   
+            {
                 f_details: 'The account can be opened on behalf of the girl child by her parents or legal guardians.',
             },
-            {   
+            {
                 f_details: 'A maximum of 2 accounts can be opened, and in the case of twins, a total of 3 accounts can be opened.',
             },
             {
@@ -585,12 +588,12 @@ export const ssy_feafac = [{
             {
                 f_details: 'Only one account can be held for one girl child, and a maximum of two accounts can be opened in one family. You can open more than two accounts in case you have triplets (all girls) or in case the first child is a girl and twin girl babies are born later.',
             },
-        ],   
+        ],
 },
 {
-    factors: 
+    factors:
         [
-            {   
+            {
                 ff_details: 'SSY accounts should be opened by a natural or legal guardian of a girl child while she is below the age of 10 years. ',
             },
             {
@@ -605,103 +608,247 @@ export const ssy_feafac = [{
             {
                 ff_details: 'Partial withdrawal is allowed upto 50% after the girl child attains 18 years',
             },
-        ],   
+        ],
 }
 ];
 // done
 
 
-// NPS start 404
+// verified
 export const nps_about = [
     {
         highlighter: "What",
         question: "is a National Pension Scheme(NPS)?",
-        answer_in_steps: ["ELSS Mutual funds invest a major portion of their corpus into equity or equity-linked instruments. ","ELSS are also called tax-saving schemes as they offer a tax deduction of upto Rs. 1,50,000 under Section 80C. "]
+        answer_in_steps: ["Like EPF and PPF, NPS is a voluntary contribution pension system of India. It is a EEE investment instrument where the entire investment escapes tax at maturity and the entire pension withdrawal is tax-free", "NPS is the go-to way to create a corpus for retirement as an important part of financial planning. It not only allows individuals to fulfil their expenditure requirements but also allows them to sail through their post-retirement life with the least hassles.", "To address this concern of the growing senior citizen demography in the country, the Indian Government thus introduced schemes like the National Pension System or NPS. The scheme allows for systemised savings during one’s working years, thus inculcating a financial discipline among individuals to save for the future."]
     },
     {
-        highlighter: "Why ",
-        question: "Why should we opt for National Pension Scheme",
-        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors. ", "The interest is announced every year and is compounded annually.", "If you are the parent of a girl child below the age of 18, it would be a great savings option for you as it offers tax benefits as well as gives a high return", "It is a EEE investment and is eligible for deduction under Section 80C. "],
+        highlighter: "Why",
+        question: "should we opt for NPS?",
+        answer_in_steps: ["Assured pension for life: Post-retirement, without a regular stream of income, handling daily expenses and dealing with inflation could be taxing. When you invest in NPS, you are ensuring that you keep getting a monthly income in the form of a pension for your entire retirement.As you turn 60, NPS matures, and 60 percent of the corpus is automatically transferred to your bank account. And you earn a monthly pension from the 40 percent of the corpus.", "In the unfortunate event of loss of life, NPS gives you the option of picking a pension plan that continues paying the pension amount to your spouse after your death. The pension will continue till they are alive.", "Automated risk reduction with age : NPS shields you against market volatility. Through this auto choice of asset allocation, the equity-debt allocation is adjusted to lessen risk. Then, as you cross, 35, every year, a part of your investments are moved from stocks to FD-like instruments.", "No commitment in investing: The minimum requirement is just Rs 1,000 per year. The best thing about NPS is flexibility. You can gradually increase the amount as it , this also acts as an advantage for the self-employed who don’t have steady income. They can put money in NPS whenever they have the extra money in hand."]
     },
     {
-        highlighter: "How",
-        question: "can you create a SSY?",
-        description: "SSY accounts can be created with any bank. It can be created online or at a bank. ",
+        highlighter: "Documents",
+        question: "required to open NPS bank account?",
+        answer_in_steps: ["Identity proof – PAN card mandatory", "Proof of residence – Aadhaar card/Passport/Voter ID/Ration card/Driving licence/Telephone bills", "Passport size photograph"],
+    },
+    {
+        highlighter: "Tax Implications",
+        question: "on NPS",
+        answer_in_steps: ["Tax savings beyond Section 80C: Most taxpayers use the avenues available under Section 80C to save taxes. NPS provides an option to save tax over and above Section 80c.You can claim tax deductions for your NPS investments of up to Rs 50,000 under Section 80CCD (1B). This is over and above the deduction that you can claim under Section 80C for investing Rs 1.5 lakh. So you can save up to  Rs 15,600 additional tax every year. All of this is valid only for Tier 1 accounts.", "Tax benefits on the maturity amount:As a EEE investment, The three exemptions you get are – no tax on the amount invested, no tax on the returns generated and no tax on the maturity amount.In India, only a handful of products give you this EEE tax benefit and NPS is one of them", "Example : After 60 years of age if the total corpus created through National Pension System amounts to Rs. 20 Lakh, a lump sum withdrawal of 40%, i.e., Rs.8 lakh will not attract any tax. Further, if you utilise the remaining 60% of funds for annuity purchase, the entire corpus will be tax-free. Only that, income generated from the annuity will be taxable."],
     },
     {
         highlighter: "Quick Overview",
         question: "section",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'What is the risk involved?',
-                    details: 'No risk as it is a government backed scheme.',
+                    details: 'Zero as it is regulated by the government',
                 },
                 {
                     info: 'What returns can I expect?',
-                    details: 'The interest rate on the savings deposit is 7.6% and is compounded annually. The returns are good. ',
+                    details: 'The returns are moderate',
                 },
                 {
-                    info: 'What are the tax exemptions applicable on ELSS?',
-                    details: 'Tax benefits under Section 80 C as EEE investment',
+                    info: 'What are the tax exemptions applicable on NPS?',
+                    details: 'EEE Investment, tax-free on maturity',
                 },
                 {
                     info: 'Time limit for investment?',
-                    details: 'Lock-in period till 21 years or wedding; whichever is earlier.',
+                    details: 'Up till retirement',
                 },
                 {
                     info: 'How much can I invest?',
-                    details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
+                    details: 'Investment upto Rs. 1,50,000 is possible',
                 },
-            ],   
+            ],
     },
 ];
+//done 
 
-// 404
+export const nps_featfact = [{
+    features:
+        [
+
+            {
+                f_highlighter: 'Provides Liquidity ',
+                f_details: 'Account opening for NPS requires you to obtain a Permanent Retirement Account Number.There are two types of accounts: Tier-I account & Tier-II account ,As for Tier-II accounts, they are voluntary accounts providing liquidity of funds via investments and withdrawals. The minimum deposit one needs to make for a Tier II account is Rs. 250. However, investments in Tier-II accounts are allowed only when an active Tier I account in the subscriber’s name exists.Thus, as per the National Pension System architecture, individuals can subscribe to the National Pensions Scheme with PFRDA-appointed intermediaries via the two accounts mentioned above.',
+            },
+            {
+                f_highlighter: 'Flexibility of investment via two different options',
+                f_details: 'There are two modes that we invest in NPS: Auto choice , This is the default option for subscribers as per the system. Fund investments under this option are managed automatically by an appointed fund manager as per an investor’s age profile. Active choice , Under this option individuals are free to decide among available asset classes in which to invest their funds,  they can allocate different percentages of contributed funds to be invested in with a maximum cap of 50% for Asset Class E or Equities. Other Asset Classes include Class C, i.e., Corporate Debt Securities and Class G or Government Securities',
+            },
+            {
+                f_highlighter: 'Option to make a partial withdrawal',
+                f_details: 'Another of NPS scheme benefits includes an option to withdraw or access their contributions partially for emergencies. As per the rules regarding partial withdrawal, a subscriber can make withdrawals of their Tier I scheme contribution up to a maximum limit of 25%.Contributions up to a minimum of 10 years must be made for the partial withdrawal facility to apply. Also, there should be a minimum gap of 5 years between two consecutive withdrawals.',
+            },
+            {
+                f_highlighter: 'Tax benefits',
+                f_details: 'Up to 25% of Tier I contributions withdrawn by a subscriber are exempt from tax.Annuity purchase from National Pension Scheme corpus is tax-exempt. However, income generated from such annuity in the following years is taxable.Lump-sum withdrawal of up to 40% of an NPS corpus after a subscriber turns 60 is exempt from tax',
+            },
+
+        ],
+},
+{
+    factors:
+        [
+            {
+                ff_highlighter: 'Maturity period',
+                ff_details: 'NPS is a long term investment instrument which means the maturity period is long. If an individual starts NPS contributions from age 30, they will have to keep contributing for another 30 years till age 60 which is a long-term commitment. ',
+            },
+            {
+                ff_highlighter: 'Corpus only partially tax-free',
+                ff_details: 'Under NPS, the maturity proceeds are only partially tax-free which means that it does not fall under EEE category. What you invest in NPS along with the interest earned on the amount, the corpus gets accumulated on maturity at the age of 60. As per recent changes, while a maximum of 60 per cent is allowed to be withdrawn tax-free on maturity, one has to pay tax on the balance compulsory pension.',
+            },
+            {
+                ff_highlighter: 'Compulsory pension',
+                ff_details: 'Since NPS is an investment scheme designed keeping retirement in focus, its rules do not allow full withdrawal of the corpus on maturity. Only 60 per cent can be withdrawn at the time of maturity and the rest 40 per cent of the corpus has to be invested in an Immediate Annuity scheme of a life insurance company. This pension will be paid by the life insurer depending on which pension option is chosen by the subscriber.',
+            },
+            {
+                ff_highlighter: 'Equity allocation limit',
+                ff_details: 'As per the existing guidelines, the maximum that NPS allows subscribers to invest in equities is 75 per cent of one’s contribution. This is also only till the age of 50. As one ages, the allocation to equities tapers off. If you are someone who wishes to allocate a higher percentage of your savings into equities for good but risky returns, you need to also consider the fact that the equity allocation is only allowed till the age of 50.',
+            },
+            {
+                ff_highlighter: 'Passive investment',
+                ff_details: 'In NPS, there is more of passive investment approach and the pension fund managers are to replicate the index in fund management. While this is not risky and does offer decent return, it does not have the potential to outperform the index, unlike active fund management which has the potential to outperform the index (it also carries an element of risk to underperform)',
+            },
+        ],
+}
+];
+//done
+
+// verified
 export const scss_about = [
     {
         highlighter: "What",
         question: "is a Senior Citizen Savings Scheme(SCSS)?",
-        answer_in_steps: ["Senior Citizens Savings Scheme is a government scheme for senior citizens.","This scheme has been introduced to provide a steady stream of income post-retirement."]
+        answer_in_steps: ["Senior Citizens Savings Scheme is a government scheme for senior citizens , this scheme has been introduced to provide a steady stream of income post-retirement.","It is a government-sponsored savings instrument for individuals above the age of 60. The Government of India introduced this scheme in 2004 intending to provide senior citizens with a steady and secure source of income for their post-retirement phase.","It is one of the most lucrative savings schemes in India and offers comparatively substantial returns to its subscribers. The SCSS interest rate for April to June 2020 will be provided at 7.4%" ]
     },
     {
-        highlighter: "Why ",
+        highlighter: "Why",
         question: "should we opt for Senior Citizen Savings Scheme",
-        answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors. ", "The interest is announced every year and is compounded annually.", "If you are the parent of a girl child below the age of 18, it would be a great savings option for you as it offers tax benefits as well as gives a high return", "It is a EEE investment and is eligible for deduction under Section 80C. "],
+        answer_in_steps: ["Investing in SCSS is a good opportunity for senior citizens above 60 years to make money. This is an effective and long-term saving option which offers security and added features that are usually associated with any government-sponsored savings or investment scheme."],
     },
     {
         highlighter: "How",
-        question: "can you create a SSY?",
-        description: "SSY accounts can be created with any bank. It can be created online or at a bank. ",
+        question: "can you create a SCSS?",
+        description: "SCSS accounts can be created with any bank. It can be created online or at a bank. ",
+    },
+    {
+        highlighter: "Eligibility criteria",
+        question: "to opt for SCSS?",
+        description: "The following people/groups are eligible to opt for SCSS,",
+        answer_in_steps: ["Senior citizens of India aged 60 years or above.","Retirees who have opted for the Voluntary Retirement Scheme (VRS) or Superannuation in the age bracket 55-60. Here the investment has to be done within a month of receiving the retirement benefits.","Retired defense personnel with a minimum age of 50 years.","HUFs and NRIs are not allowed to invest in this scheme."]
+    },
+    {
+        highlighter: "How",
+        question: "can you open a SCSS account?",
+        description: "To create a SCSS account, visit the nearest bank or post office with following documents.",
+        answer_in_steps: ["Form A  has to be filled for opening an SCSS Account.", "Identity proof like PAN card, Passport to be presented.", "Address proof such as Telephone bill, Aadhar card is mandatory.", "Document for proof of age is required. This could be in the form of a Passport, Senior Citizen Card, a Birth certificate issued by the Corporation or Registrar of Births and Deaths, Voter ID card, PAN card etc.", "Passport size photographs", "All the above documents must be self-attested."]
     },
     {
         highlighter: "Quick Overview",
         question: "section",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'What is the risk involved?',
                     details: 'No risk as it is a government backed scheme.',
                 },
                 {
                     info: 'What returns can I expect?',
-                    details: 'The interest rate on the savings deposit is 7.6% and is compounded annually. The returns are good. ',
+                    details: 'The returns are high and stable ',
                 },
                 {
                     info: 'What are the tax exemptions applicable on ELSS?',
-                    details: 'Tax benefits under Section 80 C as EEE investment',
+                    details: 'EEE investment and under Section 80C, tax benefits are available',
                 },
                 {
                     info: 'Time limit for investment?',
-                    details: 'Lock-in period till 21 years or wedding; whichever is earlier.',
+                    details: 'Lock-in period or maturity period is for 15 years and block for 5 years',
                 },
                 {
                     info: 'How much can I invest?',
-                    details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
+                    details: 'A minimum of Rs. 500 and a maximum of Rs. 1.5 Lakhs can be invested per annum in lump sum or installments ',
                 },
-            ],   
+            ],
     },
 ];
+
+export const scss_featfact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Safe and Reliable',
+                f_details: 'This is an Indian government-sponsored investment scheme and hence is safe. Minimum and maximum investment: You can invest a minimum of Rs. 1,000 and in multiples thereof. The maximum amount that can be invested is Rs. 15 lakh.',
+            },
+            {
+                f_highlighter: 'Simple and easy process',
+                f_details: 'The process to open an SCSS account is simple and can be opened at any authorized bank or any post office in India. It is also transferable across India.',
+            },
+            {
+                f_highlighter: 'Good returns',
+                f_details: 'At 7.4% the return rate is very good as compared to a savings or FD account',
+            },
+            {
+                f_highlighter: 'Nomination',
+                f_details: 'Nomination facility is available at the time of opening an SCSS account by means of submitting an application as part of Form C. This submission is also accompanied by the passbook to the Branch.',
+            },
+{
+                f_highlighter: 'Good returns',
+                f_details: 'At 7.4% the return rate is very good as compared to a savings or FD account',
+            },
+{
+                f_highlighter: 'Tax benefits',
+                f_details: 'Tax deduction of up to Rs.1.5 lakh can be claimed under Section 80C of the Indian Tax Act, 1961.',
+            },
+
+{
+                f_highlighter: 'Flexible',
+                f_details: 'The tenure of this investment scheme is flexible with an average tenure of 5 years which can be extended up to 3 additional years.',
+            },
+{
+                f_highlighter: 'Tenure',
+                f_details: 'The tenure of SCSS is five years, comparable to NSC and five-year bank fixed deposits. It can be extended by another three years.',
+            },
+{
+                f_highlighter: 'Premature withdrawal',
+                f_details: 'You can withdraw the amount prematurely after a period of one year, on which you will have to pay a charge of 1.5 per cent of the deposit. If the withdrawal is done after two years, you will have to pay 1 per cent. Please note that you will forfeit your tax benefit if you close the account prematurely. The amount withdrawn will be added to your taxable income, and you will pay tax according to your income slab.',
+            },
+        ],
+},
+{
+    factors:
+        [
+            
+{
+ff_details: 'The term of the scheme is 5 years and an extension of 3 years is allowed.',
+},
+
+{
+ff_details: 'Minimum age required is 55 years for those retiring on VRS or 60 years.',
+},
+{
+                ff_highlighter: 'Offers Regular income',
+                ff_details: 'The scheme pays interest quarterly at the rate of 8.3 percent. Assured pay-out at the end of each quarter is the biggest attraction of the scheme.the interest paid by the scheme is taxable in the hands of the investor based on the income tax slab. If the individual receives pension or some other annuity from his employer or an insurer and interest on other bonds and fixed deposits, he will see a rise in income if he opts for this scheme. This is especially true for government servants who receive pension.',
+},
+{
+                ff_highlighter: 'Tax benefits and laddering',
+                ff_details: 'Investments up to Rs 1.5 lakh is eligible for deduction under section 80C of the Income Tax Act. ',
+},
+{
+                ff_highlighter: 'Tax deductible at source',
+                ff_details: 'Since the interest income is taxable, an investor must take reasonable care about the tax deducted at source (TDS). If the total income is within the prescribed limit, one may choose to provide a 15H declaration to avoid TDS.'
+},
+{
+                ff_highlighter: 'Penalty for premature withdrawal',
+                ff_details: 'Since the deposit tenure is for five years, investors have to take a long term view. However, the same is not possible in old age. There are situations such as planned treatments, expenses on relocation or house renovation.In such a situation, if one decides to withdraw the proceeds, he/she will face penal charges. Withdrawals are allowed only after a year. After a year but before two years, if one decides to withdraw, the retiree will have to forgo 1.5 percent of the withdrawn amount. In case of withdrawal after two years, the penal charges are a percent of the amount withdrawn. If one decides to follow the staggered investment approach as mentioned above, the retiree sees an amount maturing every year.'
+},
+        ],
+}
+];
+//done
+
 
 // 404
 export const ppf_about = [
@@ -723,9 +870,9 @@ export const ppf_about = [
     {
         highlighter: "Quick Overview",
         question: "section",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'What is the risk involved?',
                     details: 'No risk as it is a government backed scheme.',
                 },
@@ -745,7 +892,7 @@ export const ppf_about = [
                     info: 'How much can I invest?',
                     details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
                 },
-            ],   
+            ],
     },
 ];
 
@@ -764,9 +911,9 @@ export const epf_about = [
     {
         highlighter: "Quick Overview",
         question: "section",
-        advantages: 
+        advantages:
             [
-                {   
+                {
                     info: 'What is the risk involved?',
                     details: 'Due to 80% equity exposure, they come with moderate to high risk. ',
                 },
@@ -786,31 +933,31 @@ export const epf_about = [
                     info: 'How much can I invest?',
                     details: 'Investment upto Rs. 1,50,000 is possible',
                 },
-            ],   
+            ],
     },
 ];
 
-export const tfd_about=[];
+export const tfd_about = [];
 
-export const nsc_about=[];
+export const nsc_about = [];
 
-export const pord_about=[];
+export const pord_about = [];
 
-export const pomis_about=[];
+export const pomis_about = [];
 
-export const htoba_about=[];
+export const htoba_about = [];
 
-export const fd_about=[];
+export const fd_about = [];
 
-export const healthi_about=[];
+export const healthi_about = [];
 
-export const mobilei_about=[];
+export const mobilei_about = [];
 
-export const lifei_about=[];
+export const lifei_about = [];
 
-export const motori_about=[];
+export const motori_about = [];
 
-export const traveli_about=[];
+export const traveli_about = [];
 
 export const stocks_prosncons = [
     {

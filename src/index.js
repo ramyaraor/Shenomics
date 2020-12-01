@@ -64,6 +64,7 @@ import PageNotFound from './components/main/pages/404';
 import AboutTwo from './components/main/pages/about-2';
 
 // A
+import MultiTab_Test from './components/main/pages/0_MultiTab_Test';
 import MultiTab_EPF from './components/main/pages/A_MultiTab_EPF';
 import MultiTab_PPF from './components/main/pages/A_MultiTab_PPF';
 import MultiTab_NPS from './components/main/pages/A_MultiTab_NPS';
@@ -231,17 +232,17 @@ export class Root extends Component {
                                 {/* <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds}/> */}
                                 {/* Tax Saving Schemes */}
+                                
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/test`} component={ MultiTab_Test }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/ppf`} component={ MultiTab_PPF}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/epf`} component={ MultiTab_EPF}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/elss`} component={ MultiTab_ELSS }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/ulip`} component={ MultiTab_ULIP}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/ssy`} component={ MultiTab_SSY }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/nps`} component={ MultiTab_NPS }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/potd`} component={ MultiTab_POTD }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/pord`} component={ MultiTab_PORD}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/pomis`} component={ MultiTab_POMIS }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/nps`} component={ MultiTab_NPS }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
 
 

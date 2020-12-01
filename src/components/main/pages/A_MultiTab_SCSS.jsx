@@ -3,7 +3,7 @@ import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
 import { Box } from 'grommet-v2';
 import WWWH from './components/0_WWWHAccordian';
 import PageHeader from '../../common/page-header';
-import { scss_about } from '../../../mock_data/data.jsx';
+import { scss_about, scss_featfact } from '../../../mock_data/data.jsx';
 
 const switch_panel = ["About", "Features & Factors", "Calculator"];
 
@@ -25,10 +25,12 @@ export default function MultiTab_PPF() {
                     </TabList>
 
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={scss_about} />
                     </TabPanel>
                     <TabPanel>
+                        <FF featfact_data={scss_featfact}
+                            name="Senior Citizens Savings Scheme(SCSS)" />
                     </TabPanel>
                 </Tabs>
             </Box>

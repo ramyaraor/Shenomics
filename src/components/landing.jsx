@@ -16,6 +16,15 @@ import { outerLoading } from '../actions';
 import _data from '../mock_data/data';
 import style from './style.scss';
 
+const resizeWidth = window.innerWidth || document.body.clientWidth
+// const resizeHeight = window.innerHeight || document.body.clientHeight;
+var resizer;
+if (resizeWidth > 1000) {
+    resizer = "370px";
+} else {
+    resizer = "0px";
+}
+
 class Landing extends Component {
     componentDidMount() {
         mobileMenu();
@@ -84,82 +93,83 @@ class Landing extends Component {
                                 <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Demos</Link></p>
                             </div>
                         </section>
-                        <section className="section section-demos text-center container-lg"  >
-                            <h2>Here goes our very first Module on Learning</h2>
-                            <p>In this Section , you will learn about most populat saving and investment options avalable</p>
-                            <div className="demo-filter menu">
-                                <Link to="#taxexemption" className="active" data-filter=".taxexemption">Tax Exemption Schemes</Link>
-                                <Link to="#popularinvests" data-filter=".popularinvests">Popular Investment Options</Link>
-                                <Link to="#govtschemes" data-filter=".govtschemes">Government Schemes</Link>
-                                <Link to="#others" data-filter=".others">Others</Link>
-                            </div>
-
-                            <div className="row demos" id="scroll-to-content">
-                                {/* Section - A */}
-                                <div className="row">
-                                    {_data.taxExemp.map(item => (
-                                        <div className="demo-elem col-sm-6 col-md-3 taxexemption" key={item.name}>
-                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                <div className="img-box all">
-                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
-                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </Box>
-                                                </div>
-                                            </Link>
-                                        </div>
-                                    ))}
+                        <Box border pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
+                            <section className="section section-demos text-center container-lg"  >
+                                <h2>Here goes our very first Module on Learning</h2>
+                                <p>In this Section , you will learn about most populat saving and investment options avalable</p>
+                                <div className="demo-filter menu">
+                                    <Link to="#taxexemption" className="active" data-filter=".taxexemption">Tax Exemption Schemes</Link>
+                                    <Link to="#popularinvests" data-filter=".popularinvests">Popular Investment Options</Link>
+                                    <Link to="#govtschemes" data-filter=".govtschemes">Government Schemes</Link>
+                                    <Link to="#others" data-filter=".others">Others</Link>
                                 </div>
 
-                                {/* Section - B */}
-                                <div className="row">
-                                    {_data.popInvest.map(item => (
-                                        <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 popularinvests" key={item.name}>
-                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                <div className="img-box all">
-                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
-                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </Box>
-                                                </div>
-                                            </Link>
-                                        </div>
-                                    ))}
-                                </div>
+                                <div className="row demos" id="scroll-to-content">
+                                    {/* Section - A */}
+                                    <div className="row">
+                                        {_data.taxExemp.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 taxexemption" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                        <Box pad={{ top: "25px", bottom: "25px" }} elevation="small">
+                                                            <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                        </Box>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
 
-                                {/* Section - C */}
-                                <div className="row">
-                                    {_data.govtSchemes.map(item => (
-                                        <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 govtschemes" key={item.name}>
-                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                <div className="img-box all">
-                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
-                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </Box>
-                                                </div>
-                                            </Link>
-                                        </div>
-                                    ))}
-                                </div>
-                                {/* </section> */}
+                                    {/* Section - B */}
+                                    <div className="row">
+                                        {_data.popInvest.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 popularinvests" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                        <Box pad={{ top: "25px", bottom: "25px" }} elevation="small">
+                                                            <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                        </Box>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
 
-                                {/* Section - D */}
-                                <div className="row">
-                                    {_data.others.map(item => (
-                                        <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 others" key={item.name}>
-                                            <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                                <div className="img-box all">
-                                                    <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
-                                                        <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
-                                                    </Box>
-                                                </div>
-                                            </Link>
-                                        </div>
-                                    ))}
-                                </div>
-                                {/* </section> */}
-                            </div>
-                            <h5 className="text-load-more">More New Demos Coming Soon ...</h5>
-                        </section>
+                                    {/* Section - C */}
+                                    <div className="row">
+                                        {_data.govtSchemes.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 govtschemes" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                        <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
+                                                            <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                        </Box>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
+                                    {/* </section> */}
 
+                                    {/* Section - D */}
+                                    <div className="row">
+                                        {_data.others.map(item => (
+                                            <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 others" key={item.name}>
+                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                    <div className="img-box all">
+                                                        <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
+                                                            <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                        </Box>
+                                                    </div>
+                                                </Link>
+                                            </div>
+                                        ))}
+                                    </div>
+                                    {/* </section> */}
+                                </div>
+                                <h5 className="text-load-more">More New Demos Coming Soon ...</h5>
+                            </section>
+                        </Box>
                         <section className="section section-features">
                             <h2 className="text-center">Our Core Features</h2>
                             <p className="text-center">Powerful features and inclusions, which makes Molla standout,<br />easily customizable and scalable.</p>
@@ -270,25 +280,6 @@ class Landing extends Component {
                                 </div>
                             </div>
                         </section>
-
-                        {/* <section className="section section-elements container">
-                            <h2 className="text-center">Elements For Everything</h2>
-                            <p className="text-center">Use your creativity and the power of Molla elements to create your pages,<br />check out some of them.</p>
-                            <br />
-                            <div className="row">
-                                {_data.elementsUrl.map(item => (
-                                    <div className="col-sm-6 col-md-3 col-lg-1-5" key={item.name}>
-                                        <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
-                                            <div className="img-box">
-                                                <i className={item.class}></i>
-                                                <h5>{item.name}</h5>
-                                            </div>
-                                        </Link>
-                                    </div>
-
-                                ))}
-                            </div>
-                        </section> */}
 
                         <section className="section section-support section-dark">
                             <div className="container molla-lz text-center" style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/assets/images/demos-img/support_bg.jpg)` }}>

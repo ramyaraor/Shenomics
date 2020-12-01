@@ -4,7 +4,8 @@ import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { ssy_about  } from '../../../mock_data/data.jsx';
+import FF from './components/0_FeaturesFactors';
+import { ssy_about, ssy_feafac } from '../../../mock_data/data.jsx';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -25,10 +26,12 @@ export default function MultiTab_SSY() {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={ssy_about} />
                     </TabPanel>
                     <TabPanel>
+                        <FF featfact={ssy_feafac}
+                            name="Sukanya Samriddhi Yojana(SSY)" />
                     </TabPanel>
                 </Tabs>
             </Box>

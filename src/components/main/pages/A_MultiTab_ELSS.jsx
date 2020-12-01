@@ -4,7 +4,9 @@ import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { elss_about  } from '../../../mock_data/data.jsx';
+import FF from './components/0_FeaturesFactors';
+import { elss_about, elss_feafac } from '../../../mock_data/data.jsx';
+
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -25,10 +27,12 @@ export default function MultiTab_ELSS() {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={elss_about} />
                     </TabPanel>
                     <TabPanel>
+                        <FF featfact={elss_feafac}
+                            name="Equity Linked Savings Scheme(ELSS)" />
                     </TabPanel>
                 </Tabs>
             </Box>

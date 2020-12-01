@@ -632,7 +632,7 @@ section.banner {
 @media (min-width: 1200px) {
   	.col-lg-1-5 { 
 		-ms-flex: 0 0 20%; 
-		max-width: 20%; 
+		max-width: 50%; // reduce here, it was 20
 	}
 }
 

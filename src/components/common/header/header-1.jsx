@@ -40,7 +40,7 @@ class HeaderOne extends Component {
                 <div className="header-top">
                     <div className={ container }>
                         <div className="header-left">
-                            <div className="header-dropdown">
+                            {/* <div className="header-dropdown">
                                 <Link to="#">USD</Link>
                                 <div className="header-menu">
                                     <ul>
@@ -48,8 +48,8 @@ class HeaderOne extends Component {
                                         <li><Link to="#">Usd</Link></li>
                                     </ul>
                                 </div>
-                            </div>
-                            <div className="header-dropdown">
+                            </div> */}
+                            {/* <div className="header-dropdown">
                                 <Link to="#">Eng</Link>
                                 <div className="header-menu">
                                     <ul>
@@ -58,9 +58,9 @@ class HeaderOne extends Component {
                                         <li><Link to="#">Spanish</Link></li>
                                     </ul>
                                 </div>
-                            </div>
+                            </div> */}
                         </div>
-                        <div className="header-right">
+                        {/* <div className="header-right">
                             <ul className="top-menu">
                                 <li>
                                     <Link to="#">Links</Link>
@@ -73,7 +73,7 @@ class HeaderOne extends Component {
                                     </ul>
                                 </li>
                             </ul>
-                        </div>
+                        </div> */}
                     </div>
                 </div>
                 <div className="header-middle sticky-header">
@@ -88,8 +88,8 @@ class HeaderOne extends Component {
                         </div>
                         <div className="header-right">
                             <SearchToggle />
-                            <CompareMenu />
-                            <CartMenu/>
+                            {/* <CompareMenu />
+                            <CartMenu/> */}
                         </div>
                     </div>
                 </div>

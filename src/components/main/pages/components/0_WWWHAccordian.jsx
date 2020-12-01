@@ -47,10 +47,19 @@ export default function WWWH({ about_data }) {
                                         }
                                         {
                                             item.advantages && item.advantages.length > 0 && item.advantages.map((item) => (
-                                                <Box direction="column" background="white" pad={{ bottom: "3px" }} elevation="small">
+                                                <Box direction="column" background="white" elevation="small">
                                                     <Text className="underline" size="18px" margin="xsmall" weight={600}><FormNext alignSelf="baseline" size="22px" color="#c96" /> {item.info}</Text>
-                                                    <Box margin={{ left: "60px" }}>
+                                                    <Box elevation="small" margin="small" pad="xsmall">
                                                         <Text size="16px" wordBreak="keep-all" margin="xsmall">{item.details}</Text>
+                                                    </Box>
+                                                </Box>
+                                            ))
+                                        }
+                                        {
+                                            item.examples && item.examples.length > 0 && item.examples.map((item) => (
+                                                <Box direction="column" background="white" pad={{ bottom: "3px", left: "5px" }} elevation="small" margin="small">
+                                                    <Box margin={{ left: "50px" }}>
+                                                        <Text size="17px" wordBreak="keep-all" margin="xsmall">{item}</Text>
                                                     </Box>
                                                 </Box>
                                             ))

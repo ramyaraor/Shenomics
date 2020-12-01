@@ -87,9 +87,9 @@ export default function PPFCalc() {
                 ClosingBalance: ClosingBalance[i]
             });
 
-            const money = document.querySelector(".bta-DVs:nth-child(3) .hUokoe").textContent;
-            const money1 = 
-            console.log("money **", money);
+            // const money = document.querySelector(".bta-DVs:nth-child(3) .hUokoe").textContent;
+            // const money1 = 
+            // console.log("money **", money);
         }
 
         // const formatter = new Intl.NumberFormat('en-IN', {

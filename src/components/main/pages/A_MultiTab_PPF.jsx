@@ -30,6 +30,7 @@ export default function MultiTab_PPF({about_ppf}) {
                             about_data={ppf_about} />
                     </TabPanel>
                     <TabPanel>
+                    <PPFCalc />
                     </TabPanel>
                 </Tabs>
             </Box>

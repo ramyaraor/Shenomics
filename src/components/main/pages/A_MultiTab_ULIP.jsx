@@ -4,11 +4,12 @@ import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { ulip_about } from '../../../mock_data/data.jsx';
+import FF from './components/0_FeaturesFactors';
+import { ulip_about, ulip_feafac } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About", "Calculator"];
+const switch_panel = ["About", "Features & Factors", "Calculator"];
 
-export default function MultiTab_ULIP() {
+export default function MultiTab_ULIP({ } ) {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
@@ -29,6 +30,8 @@ export default function MultiTab_ULIP() {
                             about_data={ulip_about} />
                     </TabPanel>
                     <TabPanel>
+                    <FF featfact={ulip_feafac}
+                            name="Unit Linked Insurance Plan(ULIP)" />
                     </TabPanel>
                 </Tabs>
             </Box>

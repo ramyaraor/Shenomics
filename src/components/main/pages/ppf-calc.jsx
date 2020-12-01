@@ -102,6 +102,20 @@ export default function PPFCalc() {
         //   console.log(formatter.format(10)); // "$10.00"
         //   console.log(formatter.format(123233000)); // "$123,233,000.00"
 
+
+        let totalInterestEarned = 0;
+        let totalClosingBalance=0;
+        let totalAmountDeposited=0;
+
+        DATA.forEach((data)=>{
+            totalInterestEarned += data["InterestEarned"];
+            totalAmountDeposited += data["AmountDeposited"];
+        });
+
+        totalClosingBalance = DATA[DATA.length - 1]["ClosingBalance"];
+        console.log(`Total interest earned is ${totalInterestEarned}`);
+        console.log(`Total amount deposited is ${totalAmountDeposited}`);
+        console.log(`Total closing balance is ${totalClosingBalance}`);
         ref.current.refreshData(DATA, columns);
     }
 

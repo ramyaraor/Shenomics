@@ -1277,7 +1277,7 @@ export const potd_about = [
     {
         highlighter: "Who",
         question: "should invest in POTD?",
-        answer_in_steps: ["Investors who are looking for alternatives to Bank Fixed Deposits may consider investing in Post Office Time Deposit Schemes as the latter offers higher interest rates than the ones offered in fixed deposits.","Additionally, if you are an ultra conservative investor with zero tolerance of risk and assured returns, you may choose to invest in these schemes."]
+        answer_in_steps: ["Investors who are looking for alternatives to Bank Fixed Deposits may consider investing in Post Office Time Deposit Schemes as the latter offers higher interest rates than the ones offered in fixed deposits.", "Additionally, if you are an ultra conservative investor with zero tolerance of risk and assured returns, you may choose to invest in these schemes."]
     },
     {
         highlighter: "Eligibility Criteria",
@@ -1299,7 +1299,7 @@ export const potd_about = [
         highlighter: "Premature Withdrawal",
         question: "of POTD Funds",
         description: "Post office time deposit account permits its account holders to withdraw funds even before its maturity. The only applicable condition is that a minimum of 6 months must have been passed from the date of first deposit in order to qualify for premature withdrawal. The following are key terms and conditions in case of premature withdrawal of a Time Deposit :",
-        answer_in_steps: ["If premature withdrawal of 1/2/3 or 5 year POTD is made after completion of 6 months but before completion of 1 year from date of time deposit account opening, simple interest is payable as per Post Office Savings Account interest rate","If premature withdrawal of 1/2/3 or 5 year TD account is done after 1 year from date of account opening, the applicable interest rate is 1% lower than the interest rate corresponding to the tenure the account was originally booked for"]
+        answer_in_steps: ["If premature withdrawal of 1/2/3 or 5 year POTD is made after completion of 6 months but before completion of 1 year from date of time deposit account opening, simple interest is payable as per Post Office Savings Account interest rate", "If premature withdrawal of 1/2/3 or 5 year TD account is done after 1 year from date of account opening, the applicable interest rate is 1% lower than the interest rate corresponding to the tenure the account was originally booked for"]
     },
     {
         highlighter: "Quick Overview",
@@ -1370,11 +1370,253 @@ export const potd_FeatFact = [{
 },];
 // verified
 
+// verified
+export const pord_about = [
+    {
+        highlighter: "What",
+        question: "is Post Office Recurring Deposits(PORD)?",
+        description: "Post Office Recurring Deposits are deposits that allow you to save regularly on a monthly basis. ",
+        answer_in_steps: ["Typically, a post office RD is among the most popular savings alternative to traditional fixed deposits and other long-term schemes that are offered by post offices.", "Post Office RD Scheme is one among the 9 small savings schemes which are backed by the Government of India. The said scheme serves as mid-term investment options; wherein, investors are required to keep their deposits active for at least 5 years.", "Being risk-free, the scheme serves as an opportunity for both conservative and inexperienced investors to park a fixed sum of funds at regular intervals. Individuals accrue interest on their deposit which is compounded quarterly."]
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for Post Office RD?",
+        answer_in_steps: ["The 5 year Post Office Recurring Deposit (PORD) scheme allows you to save on a regular monthly basis for 5 years i.e. 60 monthly installments. These deposits earn interest as per applicable rate compounded on a quarterly basis. It is ideal for individuals with regular income who wish to stock up their savings through regular monthly deposits of a fixed amount for a certain period of time.", "The security that comes with investing in an RD account in post office and the opportunity to earn compounding interest on the same makes this scheme feasible.", "Individuals who earn a fixed income but want to generate wealth over time may consider the Post Office RD Scheme effective and suitable."]
+    },
+    {
+        highlighter: "Interest rate",
+        question: "offered for Post Office RD?",
+        answer_in_steps: ["The rate of interest offered on the RD scheme in post office in 2019 is 7.2% p.a. Such interest rate makes it one of the most preferred investment options available.", "Additionally, the compound interest extended at each quarter is a much-desired perk of the scheme. It ensures that individuals would have a strong corpus at their disposal by the time it matures.Such a feature would directly help in wealth creation and would ensure financial stability for later years."],
+        examples: ["Example, Mr. G invests Rs. 6,000 into his Post Office RD at the rate of 7.2% p.a. for 60 months. The sum accrued at maturity would stand at, A= P x (1+R/N) ^ (Nt)", "Here, A= Maturity Amount, P= Recurring deposit, N= Number of times the interest is compounded, R= Rate of interest, t= Tenure", "At the end of 60th month,  He would had earned A= P x (1+R/N) ^ (Nt) = Rs. 4,34,379."]
+    },
+    {
+        highlighter: "Taxation applicable",
+        question: "on Post Office RD account",
+        answer_in_steps: ["An RD account in the post office falls under the tax exemptions umbrella as per Section 80C.", "Individuals can claim up to Rs. 1.5 Lakh as per annum tax exemption under this section.", "However, the interest generated through the post office RD scheme is liable for taxation.", " Individuals need to pay a tax amount as per their income tax slab. Additionally, an interest that exceeds Rs. 10,000 would be liable for a TDS deduction. ", "Individuals who have an active PAN would pay TDS at the rate of 10%, while those without one would pay the same but at the rate of 20%."],
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to open a Post Office RD account",
+        description: "Individuals who want to open an RD account in Post Office must meet these criteria ",
+        answer_in_steps: ["Indian Nationals who are over the age of 18 years.", "Minors who are over the age of 10 years.", "Parents or guardians who wish to open and operate the account of a minor on their behalf.", "Indian nationals above the age of 18 years would be deemed eligible to operate an RD account in Post Office either singly or jointly.", "However, a minor above the age of 10 years would be able to operate their account jointly with their guardian."]
+    },
+    {
+        highlighter: "Things",
+        question: "to keep in mind before starting Post Office RD",
+        answer_in_steps: ["PORD is held individually or jointly.", "Nomination facility is available. ", "The minimum investment is Rs. 10 and higher deposits are in multiples of Rs. 5. "]
+    },
+    {
+        highlighter: "How",
+        question: "can you create a Post Office RD",
+        description: "To create a Post Office Recurring Deposit, either visit a Post office nearby or you may either try the website of the Indian Postal System. "
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages:
+            [
+                {
+                    info: 'What is the risk involved?',
+                    details: 'Being govt-backed, the risk is zero.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The returns are high and an added advantage is the tax benefits.',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on EPF?',
+                    details: 'Benefits under section 80C and interest is taxable',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period or maturity period is for 5 years',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Min of Rs. 10 per month and maximum is unlimited',
+                },
+            ],
+    },
+];
+// done
+
+// verified
+export const pord_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Negligible limitation on deposits',
+                f_details: 'Individuals need to deposit as little as Rs. 10 each month. There is no upper limit to the amount of investment which can be made. Individuals can open an RD scheme in post office with either cheque or cash.'
+            },
+            {
+                f_highlighter: 'Interest',
+                f_details: 'The scheme offers a higher rate of interest to the depositors. The sum of interest is compounded quarterly and enables individuals to generate better earnings.',
+            },
+            {
+                f_highlighter: 'Operation',
+                f_details: 'Individuals can operate their account either singly or jointly. In case of a joint account, two adults can jointly operate their RD account in Post Office. However, if one of the account holders is a minor above 10 years of age, they would be able to operate the account in joint association with their guardian.',
+            },
+            {
+                f_highlighter: 'Nomination facility',
+                f_details: 'The scheme offers the opportunity to avail a nomination facility. Individuals can opt for such a facility either at the time of opening an account of RD scheme in the post office. They can also decide to opt for the facility after opening their account under the said scheme.',
+            },
+            {
+                f_highlighter: 'Rebate facility',
+                f_details: 'Individuals can avail the rebate facility on their advance deposits. But such a facility is limited to only 6 instalments.',
+            },
+            {
+                f_highlighter: 'Ease of transfer',
+                f_details: 'Investors can transfer funds from their post office recurring deposit easily. They are also entitled to open any number accounts in several post offices.',
+            },
+            {
+                f_highlighter: 'Ease of withdrawal',
+                f_details: 'The said scheme allows individuals to withdraw their deposit without hassle. They can withdraw up to 50% of their deposit balance a year after opening the account.',
+            },
+        ],
+}
+];
+// done
+
+// editing now
+export const pomis_about = [
+    {
+        highlighter: "What",
+        question: "is Post Office Monthly Income Scheme(POMIS)?",
+        description: "The Post Office Monthly Income Scheme (POMIS) is a Government of India backed small savings scheme that allows the investor to set aside a specific amount every month.",
+        answer_in_steps: ["Subsequently, interest is added to this investment at the applicable rate and paid out to the depositor on a monthly basis.", "Post Office Monthly Income Scheme, amongst others such as Post Office Savings Account, Post Office Recurring Deposit, Post Office Time Deposit, is one of the highest-earning schemes with an interest rate of 7.6%. "]
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for POMIS?",
+        answer_in_steps: ["POMIS provides a safe avenue for people to invest their money periodically and also get a monthly income out of it. ", "The interest is payable monthly and is at a rate of 6.6% approximately. "]
+    },
+    {
+        highlighter: "Things",
+        question: "to keep in mind before starting POMIS",
+        answer_in_steps: ["It can be held individually or jointly.", " The tenure is 5 years. ", "The minimum amount that can be invested is Rs. 1500 and the maximum is Rs. 4.5 lakhs for individual accounts and Rs. 9 lakhs jointly."]
+    },
+    {
+        highlighter: "How",
+        question: "can you create a POMIS",
+        answer_in_steps: ["To create a Post Office Recurring Deposit, either visit a Post office nearby or you may either try the website of the Indian Postal System.", "To create it offline , Submit the account opening form along with the following documents – photocopy of ID proof, photocopy of address proof, 2 passport-sized photographs."]
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to open a Post Office RD account",
+        answer_in_steps: ["A resident of India. NRIs are not eligible to invest in this scheme", "Individual of or above the age of 10 years"]
+    },
+
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages:
+            [
+                {
+                    info: 'What is the risk involved?',
+                    details: 'Being govt-backed, the risk is zero.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The returns are moderate.',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on EPF?',
+                    details: 'Taxed as Income From Other Sources',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period or maturity period is for 5 years but withdrawals allowed after 1 year of opening ',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Rs 1500 and Max: Rs. 4.5 Lakh (individually) and Rs.9 L (jointly)',
+                },
+            ],
+    },
+];
+// done
+
+// editing now
+export const pomis_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Lock-in period',
+                f_details: 'When you open a Monthly Income Scheme account with a post office, you cannot withdraw the amount deposited in such account prior to 5 years.'
+            },
+            {
+                f_highlighter: 'Maximum limit',
+                f_details: 'You can make a maximum investment of Rs. 4.5 Lakh in the scheme. Even if you hold the scheme in multiple post offices, the aggregate of all your deposit cannot exceed Rs. 4.5 Lakh.',
+            },
+            {
+                f_highlighter: 'Transferrable',
+                f_details: 'In case, you are changing your residential status to a different city anywhere in India, you can transfer your POMIS account to a convenient post office. Your Post Office Monthly Income Scheme investment corpus and interest disbursal will be carried forward to such post office.',
+            },
+            {
+                f_highlighter: 'Joint account',
+                f_details: 'A maximum of 3 individuals can open a joint account for this scheme. In case of joint accounts, each investor possesses equal rights over the account. The maximum limit in case of joint accounts is Rs. 9 Lakh, and singular limit is Rs. 4.5 Lakh.',
+            },
+            {
+                f_highlighter: 'Minor account',
+                f_details: 'You can open a POMIS minor account in the name of your child. The Post Office Monthly Income Scheme age limit for minors is above 10 years. He/she can withdraw the amount after maturing to 18 years.',
+            },
+            {
+                f_highlighter: 'Eligible residential status',
+                f_details: 'Every Indian citizen is eligible to open a POMIS account; however, NRI individuals cannot.',
+            },
+            {
+                f_highlighter: 'Auto-withdrawal',
+                f_details: 'You can opt to withdraw the monthly interest amount on your investment through automatic transfer to your savings account through PDCs or ECS. If the POMIS account is with a CBS Post Office, then the interest amount can be directed towards any other CBS centric savings account.',
+            },
+            {
+                f_highlighter: 'Penalty',
+                f_details: 'In case you wish to withdraw your investment corpus before the lapse of the lock-in period, a penalty is charged on the withdrawal amount depending on the time of such redemption.If you redeem your investment within the 1st and 3rd year, a 2% penalty is charged. If you redeem within the 3rd and 5th year, a 1% penalty is charged.',
+            },
+        ],
+    factors:
+        [
+            {
+                ff_highlighter: 'Capital protection',
+                ff_details: 'Your money is safe until maturity as this is a government-backed scheme.'
+            }, {
+                ff_highlighter: 'Tenure',
+                ff_details: 'The lock-in period for Post Office MIS is 5 years. You can withdraw the invested amount when the scheme matures or reinvest it.'
+            },
+            {
+                ff_highlighter: 'Low-risk investment',
+                ff_details: 'As a fixed income scheme, the money you invested is not subject to market risks and is quite safe.'
+            },
+            {
+                ff_highlighter: 'Start small',
+                ff_details: 'You can start with a nominal initial investment of Rs.1,500. As per your affordability, you can invest in the multiples of this amount.'
+            },
+            {
+                ff_highlighter: 'Guaranteed returns',
+                ff_details: 'You earn income in the form of interest every month. The returns are not inflation-beating, but is higher compared to other fixed income investments like FD'
+            },
+            {
+                ff_highlighter: 'Tax-efficiency',
+                ff_details: 'Though your post office investment doesn’t fall under Section 80C and the income is subject to taxation. On the other hand, it has no TDS either.'
+            },
+            {
+                ff_highlighter: 'Eligibility',
+                ff_details: 'Though your post office investment doesn’t fall under Section 80C and the income is subject to taxation. On the other hand, it has no TDS either.'
+            },
+            {
+                ff_highlighter: 'Payout',
+                ff_details: 'You will receive the payout one month from making the first investment, and not the beginning of every month.'
+            },
+            {
+                ff_highlighter: 'Tax-efficiency',
+                ff_details: 'Though your post office investment doesn’t fall under Section 80C and the income is subject to taxation. On the other hand, it has no TDS either.'
+            },
+        ]
+},
+];
+
+
+
 export const tfd_about = [];
-
-export const pord_about = [];
-
-export const pomis_about = [];
 
 export const htoba_about = [];
 

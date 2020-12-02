@@ -32,7 +32,7 @@ export default function WWWH({ about_data }) {
                                 <AccordionPanel background="light-2" label={
                                     <Heading level={2} size="medium" margin="small">
                                         {item.highlighter}&nbsp;
-                                    <Text size="20px" weight={500} style={{ letterSpacing: "-0.03em" }} >
+                                    <Text size="20px" weight={500} style={{ letterSpacing: "-0.03em" }}>
                                             {item.question}
                                         </Text>
                                     </Heading>

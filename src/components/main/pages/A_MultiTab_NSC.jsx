@@ -1,19 +1,18 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import {  nsc_about } from '../../../mock_data/data.jsx';
+import { nsc_about, nsc_FeatFact } from '../../../mock_data/data.jsx';
+import FF from './components/0_FeaturesFactors';
 
-const switch_panel = ["About", "Calculator"];
+const switch_panel = ["About", "Features & Factors", "Calculate"];
 
-export default function MultiTab_PPF({nsc_about}) {
+export default function MultiTab_NSC() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
-                <PageHeader title="National Savings Certificate" subTitle="a Governement Scheme" />
+                <PageHeader title="National Pension Scheme" subTitle="a Government Scheme" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -25,10 +24,12 @@ export default function MultiTab_PPF({nsc_about}) {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={nsc_about} />
                     </TabPanel>
                     <TabPanel>
+                        <FF featfact_data={nsc_FeatFact}
+                            name="National Pension Scheme" />
                     </TabPanel>
                 </Tabs>
             </Box>

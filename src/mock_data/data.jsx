@@ -1071,6 +1071,7 @@ export const epf_about = [
     },
 ];
 
+
 export const epf_FeatFact = [{
     features:
         [
@@ -1094,13 +1095,282 @@ export const epf_FeatFact = [{
                 f_highlighter: 'Easy premature withdrawal',
                 f_details: 'Members of EPF India are entitled to avail benefits of partial withdrawal. Individuals can withdraw funds from their PF account to meet their specific requirements like pursuing higher education, constructing a house, bearing wedding expenses or for availing medical treatment',
             },
+            {
+                f_highlighter: 'Long-Term Financial Security',
+                f_details: 'Funds that are deposited in this kind of account cannot be easily withdrawn by the person, and therefore, it helps to ensure savings.',
+            },
+            {
+                f_highlighter: 'Resignation/ Quitting the Job',
+                f_details: 'The employee can withdraw 75 per cent of the EPF fund after resignation after a month of the date he/she quit the job. The remaining 25 per cent can be taken 2 months after being unemployed.',
+            },
+            {
+                f_highlighter: 'Death',
+                f_details: 'In case the employee passed away, the collected amount including the interest is given to the nominee of the employee. These epf benefits after death will help the family get through the difficult times.',
+            },
+            {
+                f_highlighter: 'Retirement Period',
+                f_details: 'The fund that is accumulated under the scheme can be used by the employee at the time of his retirement. In the form of monetary security, this scheme will provide relief to the employee that is retired. Almost everybody will find the epf retirement benefits very useful.',
+            },
+            {
+                f_highlighter: 'Pension Scheme',
+                f_details: 'The employer also makes necessary contributions towards the pension of the employee and contributes towards the PF fund which can be used by the employee after retirement. Epf pension benefits are very useful.',
+            },
+            {
+                f_highlighter: 'Accessibility',
+                f_details: 'When you have the Universal Account Number (UAN), the employees will be able to access their PF account easily via the EPF member portal. This way they will be able to transfer their accounts every time they want to shift their current jobs.',
+            },
+            {
+                f_highlighter: 'Insurance scheme',
+                f_details: 'This act provides for some provisions where the employer of the organization is required to contribute towards the life insurance of the employee, but the group insurance over will not be present. This scheme thus makes sure that all the employees are insured properly.',
+            },
+            {
+                f_highlighter: 'Special Occasions',
+                f_details: 'When you need money for special occasions like for a wedding, education for children, self, or sibling, then you can withdraw up to 50 per cent contributions from your account. The member is allowed these benefits for three times. To access these benefits, the member must have served for at least a time period of seven years. The members should also have the proper documents for the events and also members can choose from their account for maintenance of a house, house repair, or for the repayment of loans you might have taken to get the house.',
+            },
         ],
 },];
 
+// verified
+export const nsc_about = [
+    {
+        highlighter: "What",
+        question: "is National Savings Certificate(NSC)?",
+        description: "A Government of India initiative, the National Savings Certificate is a fixed income investment scheme that you can open easily with any post office. It is a savings bond scheme that encourages subscribers primarily small to mid-income investors to invest while saving on income tax under Section 80C.However, they cannot deliver inflation-beating returns like tax saving Mutual Funds and National Pension Systems. "
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for NSC?",
+        answer_in_steps: ["The interest rate is 7.9% per annum and compounded annually, accumulated and paid on maturity. ", "As a government-backed tax-saving scheme, the principal invested in NSC qualifies for tax savings under Section 80C of the Income Tax Act up to Rs. 1.5 lakhs annually."]
+    },
+    {
+        highlighter: "Who",
+        question: "should consider investing in NSC?",
+        description: "This investment scheme, with its stable return on NSC interest rates, is best for low and average income earners. Individuals who do not prefer their investments to be subjected to market fluctuations and yet generate substantial returns should opt for this scheme. With a low investment amount for savings, any disposable amount over Rs. 100 that an earner has can be invested in these certificates."
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to open for NSC?",
+        description: "While eligibility criteria for NSC simply require an investor to be resident Indian without any age limit, the necessary documents to save in NSC must be noted. Also, the scheme does not outline age requirement as eligibility, thus allowing individuals from all age groups to benefit from the plan.",
+    },
+    {
+        highlighter: "How",
+        question: "can you create NSC",
+        description: "Purchased from all Public Sector Banks and top three Private Banks (ICICI, HDFC & Axis)"
+    },
+    {
+        highlighter: "Documents",
+        question: "required to create NSC",
+        answer_in_steps: ["Filled NSC application form.", "Investors to provide an original identification proof such as Passport, Permanent Account Number (PAN) Card, Voter ID, Driving licence, Senior Citizen ID, or Government ID for verification,", " Photograph", "Address proof like electricity bill, Passport, telephone bill,, bank statement along with a cheque."]
+
+    },
+    {
+        highlighter: "Withdrawal",
+        question: "of NSC investments",
+        description: "According to the withdrawal rules, the NSC investments cannot be withdrawn before the maturity period. The maturity period can 5 years or 10 years as the case may be. If the amount invested is withdrawn within a year, interest will not be paid. Plus, a penalty will be also be charged to the certificate holder. However, premature withdrawal is allowed in the following cases:",
+        answer_in_steps: ["The certificate holder passes away", "On the forfeiture of the certificate, only if the pledgee is a Gazetted Government Officer.", "The entire amount invested can be withdrawn if ordered by the court of law"]
+
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages:
+            [
+                {
+                    info: 'What is the risk involved?',
+                    details: 'Being a government backed scheme, the risk is zero.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The returns are moderate but there is no hedge against inflation. ',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on EPF?',
+                    details: 'Investment eligible for deduction under 80C and interest is taxable. ',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period or maturity period is for 3 years',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Investment amount is Rs. 100, 500, 1000, 5000, 10000',
+                },
+            ],
+    },
+];
+
+export const nsc_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Interest Rates',
+                f_details: 'The certificates earn an annual fixed interest, which is currently at a rate of 7.9% per annum (revised every quarter by the government), thus guaranteeing a regular income for the investor.',
+            },
+            {
+                f_highlighter: 'Maturity period',
+                f_details: 'The scheme originally had two types of certificates – NSC VIII Issue (5 year tenure) and NSC IX Issue (10 year tenure). With the discontinuation of the latter one in December 2015, only the former issue is available for subscription.',
+            },
+            {
+                f_highlighter: 'Tax saver',
+                f_details: 'As a government-backed tax-saving scheme, the principal invested in NSC qualifies for tax savings under under Section 80C of the Income Tax Act up to Rs. 1.5 lakhs annually.'
+                ,
+            },
+            {
+                f_highlighter: 'Investment Flexibility',
+                f_details: 'You can invest as small as Rs. 100 as an initial investment with no maximum limit.',
+            },
+            {
+                f_highlighter: 'Accessible',
+                f_details: 'It can be easily bought from any post office on submission of required KYC documents. Also, it is easy to transfer the certificate from one PO to another as well as from one person to another without impacting interest accrual/maturity of the original certificate.',
+            },
+            {
+                f_highlighter: 'Loan collateral’s',
+                f_details: 'NSC certificates are accepted as collateral or security for secured loans in Banks and NBFCs. In such a case, a transfer stamp is put on the certificate and transferred to the bank while disbursing loans',
+            },
+            {
+                f_highlighter: 'Power of compounding',
+                f_details: 'Interest earned gets compounded annually and reinvested by default but will be payable only at maturity.',
+            },
+            {
+                f_highlighter: 'Nomination',
+                f_details: 'Investor can nominate any family member (even a minor) so that they can inherit it in the case of an unfortunate event of the investor’s demise.',
+            },
+            {
+                f_highlighter: 'Corpus on maturity',
+                f_details: 'The investor will receive the entire corpus value on maturity. As there is no TDS on NSC payouts, the subscriber should pay the applicable tax on it while filing his Income tax returns or paying his advance tax.',
+            },
+            {
+                f_highlighter: 'Premature withdrawal',
+                f_details: 'Generally, one cannot exit the scheme early except on the death of investor, or on a court order, or on forfeiture by a pledgee who is a Gazetted Government Officer for it.',
+            },
+        ],
+    factors:
+        [
+
+            {
+                ff_details: 'The NSC offers guaranteed interest and complete capital protection. However, they cannot deliver inflation-beating returns. Only Indian Individuals can invest in NSC. ',
+            },
+
+            {
+                ff_details: 'Amounts need to be invested in Rs. 100, 500, 1000, 5000, 10000. Premature withdrawal is not accepted unless in the event of death or order of court.  ',
+            },
+            {
+                ff_details: 'They are available for a maturity period of 5 years and 10 years'
+            }
+        ],
+},];
+// done
+
+// verified
+export const potd_about = [
+    {
+        highlighter: "What",
+        question: "is Post Office Term Deposits(POTD)?",
+        description: "India Post, the trade name of the Department of Posts, has been operational since 1854. With more than 1.55 lakh offices throughout India, it is the most widely distributed post network in the world.",
+        answer_in_steps: ["Apart from delivering mails, India Post offers the following – Small savings schemes, Life insurance , Instant money order, Electronic money order ,Mutual funds, Money transfer services", "Under small savings schemes, it offers the post office time deposit or National Savings Time Deposit Account. It is similar to a bank fixed deposit with a few elemental differences.", "Individuals can open a time deposit account by visiting the nearest post office or by using the official website or app of India Post.", "Indian Posts offer term deposits that are similar to bank deposits. Term deposit is a deposit with a fixed maturity and hence the word “term”. "]
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for POTD?",
+        answer_in_steps: ["POTD is a safe investment and the interest is payable annually although calculated quarterly.", "Under Section 80C, the investment has tax benefits. The interest is taxable.", "The term could be 1, 2, 3, or 5 years and hence the choice of the term lies in the hands of the investors."]
+    },
+    {
+        highlighter: "Who",
+        question: "should invest in POTD?",
+        answer_in_steps: ["Investors who are looking for alternatives to Bank Fixed Deposits may consider investing in Post Office Time Deposit Schemes as the latter offers higher interest rates than the ones offered in fixed deposits.","Additionally, if you are an ultra conservative investor with zero tolerance of risk and assured returns, you may choose to invest in these schemes."]
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to open a POTD account",
+        description: "POTD Account may be opened by",
+        answer_in_steps: ["A single adult", "Joint Account with a maximum of three adults.", "A minor aged 10 years or more."]
+    },
+    {
+        highlighter: "How",
+        question: "can you open POTD account",
+        answer_in_steps: ["To create a Post Office Term Deposit, either visit a Post office nearby or you may either try the website of the Indian Postal System.", "Post office savings account holders with internet banking facility can also open the term deposits online. "]
+    },
+    {
+        highlighter: "Documents",
+        question: "required to open an POTD account",
+        answer_in_steps: ["A deposit-opening form provided by the post office", "Address and identity proof such as the Aadhaar card; copy of the passport; PAN (permanent account number) card or declaration in the Form 60 or 61 as per the Income Tax Act, 1961; driving licence; voter's ID; or ration card", "Carry original identity proof for verification at the time of account opening", "Choose a nominee and get a witness signature to complete the formalities"]
+    },
+    {
+        highlighter: "Premature Withdrawal",
+        question: "of POTD Funds",
+        description: "Post office time deposit account permits its account holders to withdraw funds even before its maturity. The only applicable condition is that a minimum of 6 months must have been passed from the date of first deposit in order to qualify for premature withdrawal. The following are key terms and conditions in case of premature withdrawal of a Time Deposit :",
+        answer_in_steps: ["If premature withdrawal of 1/2/3 or 5 year POTD is made after completion of 6 months but before completion of 1 year from date of time deposit account opening, simple interest is payable as per Post Office Savings Account interest rate","If premature withdrawal of 1/2/3 or 5 year TD account is done after 1 year from date of account opening, the applicable interest rate is 1% lower than the interest rate corresponding to the tenure the account was originally booked for"]
+    },
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages:
+            [
+                {
+                    info: 'What is the risk involved?',
+                    details: 'Being govt-backed, the risk is zero.',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: 'The returns are moderate.',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on EPF?',
+                    details: 'Under Section 80C, tax benefits can be availed',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period or maturity period could be 1, 2,3 or 5 years',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'Minimum of Rs. 200 and maximum is unlimited',
+                },
+            ],
+    },
+];
+// done
+
+export const potd_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Eligibility and joint accounts',
+                f_details: ['Any individual above the age of 10 can open a time deposit account at any post office. Further, guardians can open an account on behalf of a minor. However, the minor has to apply for ownership of the account after he or she reaches the requisite age.', 'Accounts can also be held jointly by up to 3 individuals. Depositors can also nominate a person before or after opening an account.', 'One of the primary benefits of post office time deposits is that individuals can create multiple accounts without any restriction. Depositors also have the freedom to transfer their accounts from one post office to another.']
+            },
+            {
+                f_highlighter: 'Multiple lock-in periods',
+                f_details: 'Depositors get the option to open a time deposit account for 1, 2, 3, and 5 years. However, account tenure can be extended by giving a formal application to the post office.',
+            },
+            {
+                f_highlighter: 'Income tax benefits',
+                f_details: 'Income tax benefits are available only for a 5-year post office time deposit account. Depositors will be able to claim income tax exemptions of up to Rs.1.5 lakh under Section 80C of the Income Tax Act, 1961.',
+            },
+            {
+                f_highlighter: 'Transfer of rates to other accounts',
+                f_details: ['The interest can be transferred to the depositor’s post office savings account with the same post office.', 'It can also be transferred to the depositor’s National Savings Recurring Deposit Account or 5-year post office recurring deposit account as the entire year’s deposit. RD account holders will have to make a formal application every year before the time deposit interest is credited for this transfer to process.'],
+            },
+            {
+                f_highlighter: 'Payment of interest ',
+                f_details: 'The interest, along with the principal, will be paid either in cash or cheque. However, payments higher than Rs.20,000 will only be made with a cheque.',
+            },
+            {
+                f_highlighter: 'Applicability of interest post maturity ',
+                f_details: 'Those who do not withdraw the sum after the maturity of a time deposit account will not receive any additional interest. However, in the case of post offices with core banking solutions, the time deposit will get renewed for the same period it was originally created. The post office time deposit interest rate at the time of maturity will be applicable after renewal.',
+            },
+            {
+                f_highlighter: 'Low minimum deposit amount',
+                f_details: ['The minimum amount required to open a National Savings Time Deposit Account is Rs.1,000. Individuals can deposit in multiples of Rs.100 thereof. There is no limit for maximum investment', 'Individuals can make the initial deposit in cash or cheque. In case the payment is made by cheque, the date of encashment will be set as the account opening date.',]
+            },
+            {
+                f_highlighter: 'Premature withdrawal ',
+                f_details: 'A National Savings Time Deposit Account does not allow premature withdrawal within the first 6 months. The post office term deposit rate if the corpus is prematurely withdrawn between 6 months and 12 months will be in adherence to the rate prescribed for a savings account.',
+            },
+        ],
+},];
+// verified
 
 export const tfd_about = [];
-
-export const nsc_about = [];
 
 export const pord_about = [];
 

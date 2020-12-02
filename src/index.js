@@ -240,6 +240,7 @@ export class Root extends Component {
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/ulip`} component={ MultiTab_ULIP}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/ssy`} component={ MultiTab_SSY }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/nps`} component={ MultiTab_NPS }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/nsc`} component={ MultiTab_NSC }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/potd`} component={ MultiTab_POTD }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/pord`} component={ MultiTab_PORD}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/pomis`} component={ MultiTab_POMIS }/>

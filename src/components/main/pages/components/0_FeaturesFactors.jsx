@@ -47,7 +47,7 @@ export default function FF({ featfact_data, name }) {
                                 )
                             )))
                     }
-                    <Text size="34px" textAlign="center" margin="small" weight={550}> Factors and Benefits of {name} </Text>
+                    <Text size="34px" textAlign="center" margin="small" weight={550}> Factors to consider before investing in {name} </Text>
                     {
                         featfact_data.map((item) => (
                             item.factors && item.factors.map((it) => it.ff_highlighter && it.ff_highlighter.length > 0 ?

@@ -72,7 +72,7 @@ class MainTable extends React.Component {
                                     }]}
                                     type="circle"
                                     aria-label="meter"
-                                    size="medium"
+                                    size="xsmall"
                                     thickness="large"
                                 />
                             </Box>

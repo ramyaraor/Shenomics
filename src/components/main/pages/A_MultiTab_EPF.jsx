@@ -1,19 +1,19 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { epf_about } from '../../../mock_data/data.jsx';
+import FF from './components/0_FeaturesFactors';
+import PPFCalc from './ppf-calc';
+import { epf_about, epf_FeatFact } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About","Features & Factors", "Calculator"];
+const switch_panel = ["About", "Working of EPF", "Features & Factors", "Calculate", "Withdrawal"];
 
-export default function MultiTab_EPF({about_ppf}) {
+export default function MultiTab_EPF() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
-                <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" />
+                <PageHeader title="Employee Provident Fund" subTitle="a Governement Scheme" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -25,9 +25,21 @@ export default function MultiTab_EPF({about_ppf}) {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={epf_about} />
                     </TabPanel>
+
+                    <TabPanel>
+                    </TabPanel>
+
+                    <TabPanel>
+                        <FF featfact_data={epf_FeatFact}
+                            name="Employee Provident Fund(PPF)" />
+                    </TabPanel>
+                    <TabPanel>
+                        <PPFCalc />
+                    </TabPanel>
+
                     <TabPanel>
                     </TabPanel>
                 </Tabs>

@@ -1,13 +1,13 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
+import FF from './components/0_FeaturesFactors';
 import PPFCalc from './ppf-calc';
-import {  ppf_about } from '../../../mock_data/data.jsx';
+import {  ppf_about, ppf_FeatFact } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About", "Calculator"];
+const switch_panel = ["About", "Features & Factors", "Calculate"];
 
 export default function MultiTab_PPF({about_ppf}) {
     return (
@@ -28,6 +28,10 @@ export default function MultiTab_PPF({about_ppf}) {
                     <TabPanel>
                     <WWWH
                             about_data={ppf_about} />
+                    </TabPanel>
+                    <TabPanel>
+                    <FF featfact_data={ppf_FeatFact}
+                            name="Public Provident Fund(PPF)" />
                     </TabPanel>
                     <TabPanel>
                     <PPFCalc />

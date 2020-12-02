@@ -2,6 +2,7 @@ import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
 import { Box } from 'grommet-v2';
 import WWWH from './components/0_WWWHAccordian';
+import FF from './components/0_FeaturesFactors';
 import PageHeader from '../../common/page-header';
 import { scss_about, scss_featfact } from '../../../mock_data/data.jsx';
 
@@ -23,7 +24,6 @@ export default function MultiTab_PPF() {
                             )
                         }
                     </TabList>
-
                     <TabPanel>
                         <WWWH
                             about_data={scss_about} />

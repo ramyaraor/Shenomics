@@ -722,7 +722,7 @@ export const scss_about = [
     {
         highlighter: "What",
         question: "is a Senior Citizen Savings Scheme(SCSS)?",
-        answer_in_steps: ["Senior Citizens Savings Scheme is a government scheme for senior citizens , this scheme has been introduced to provide a steady stream of income post-retirement.","It is a government-sponsored savings instrument for individuals above the age of 60. The Government of India introduced this scheme in 2004 intending to provide senior citizens with a steady and secure source of income for their post-retirement phase.","It is one of the most lucrative savings schemes in India and offers comparatively substantial returns to its subscribers. The SCSS interest rate for April to June 2020 will be provided at 7.4%" ]
+        answer_in_steps: ["Senior Citizens Savings Scheme is a government scheme for senior citizens , this scheme has been introduced to provide a steady stream of income post-retirement.", "It is a government-sponsored savings instrument for individuals above the age of 60. The Government of India introduced this scheme in 2004 intending to provide senior citizens with a steady and secure source of income for their post-retirement phase.", "It is one of the most lucrative savings schemes in India and offers comparatively substantial returns to its subscribers. The SCSS interest rate for April to June 2020 will be provided at 7.4%"]
     },
     {
         highlighter: "Why",
@@ -738,7 +738,7 @@ export const scss_about = [
         highlighter: "Eligibility criteria",
         question: "to opt for SCSS?",
         description: "The following people/groups are eligible to opt for SCSS,",
-        answer_in_steps: ["Senior citizens of India aged 60 years or above.","Retirees who have opted for the Voluntary Retirement Scheme (VRS) or Superannuation in the age bracket 55-60. Here the investment has to be done within a month of receiving the retirement benefits.","Retired defense personnel with a minimum age of 50 years.","HUFs and NRIs are not allowed to invest in this scheme."]
+        answer_in_steps: ["Senior citizens of India aged 60 years or above.", "Retirees who have opted for the Voluntary Retirement Scheme (VRS) or Superannuation in the age bracket 55-60. Here the investment has to be done within a month of receiving the retirement benefits.", "Retired defense personnel with a minimum age of 50 years.", "HUFs and NRIs are not allowed to invest in this scheme."]
     },
     {
         highlighter: "How",
@@ -794,24 +794,24 @@ export const scss_featfact = [{
                 f_highlighter: 'Nomination',
                 f_details: 'Nomination facility is available at the time of opening an SCSS account by means of submitting an application as part of Form C. This submission is also accompanied by the passbook to the Branch.',
             },
-{
+            {
                 f_highlighter: 'Good returns',
                 f_details: 'At 7.4% the return rate is very good as compared to a savings or FD account',
             },
-{
+            {
                 f_highlighter: 'Tax benefits',
                 f_details: 'Tax deduction of up to Rs.1.5 lakh can be claimed under Section 80C of the Indian Tax Act, 1961.',
             },
 
-{
+            {
                 f_highlighter: 'Flexible',
                 f_details: 'The tenure of this investment scheme is flexible with an average tenure of 5 years which can be extended up to 3 additional years.',
             },
-{
+            {
                 f_highlighter: 'Tenure',
                 f_details: 'The tenure of SCSS is five years, comparable to NSC and five-year bank fixed deposits. It can be extended by another three years.',
             },
-{
+            {
                 f_highlighter: 'Premature withdrawal',
                 f_details: 'You can withdraw the amount prematurely after a period of one year, on which you will have to pay a charge of 1.5 per cent of the deposit. If the withdrawal is done after two years, you will have to pay 1 per cent. Please note that you will forfeit your tax benefit if you close the account prematurely. The amount withdrawn will be added to your taxable income, and you will pay tax according to your income slab.',
             },
@@ -820,42 +820,42 @@ export const scss_featfact = [{
 {
     factors:
         [
-            
-{
-ff_details: 'The term of the scheme is 5 years and an extension of 3 years is allowed.',
-},
 
-{
-ff_details: 'Minimum age required is 55 years for those retiring on VRS or 60 years.',
-},
-{
+            {
+                ff_details: 'The term of the scheme is 5 years and an extension of 3 years is allowed.',
+            },
+
+            {
+                ff_details: 'Minimum age required is 55 years for those retiring on VRS or 60 years.',
+            },
+            {
                 ff_highlighter: 'Offers Regular income',
                 ff_details: 'The scheme pays interest quarterly at the rate of 8.3 percent. Assured pay-out at the end of each quarter is the biggest attraction of the scheme.the interest paid by the scheme is taxable in the hands of the investor based on the income tax slab. If the individual receives pension or some other annuity from his employer or an insurer and interest on other bonds and fixed deposits, he will see a rise in income if he opts for this scheme. This is especially true for government servants who receive pension.',
-},
-{
+            },
+            {
                 ff_highlighter: 'Tax benefits and laddering',
                 ff_details: 'Investments up to Rs 1.5 lakh is eligible for deduction under section 80C of the Income Tax Act. ',
-},
-{
+            },
+            {
                 ff_highlighter: 'Tax deductible at source',
                 ff_details: 'Since the interest income is taxable, an investor must take reasonable care about the tax deducted at source (TDS). If the total income is within the prescribed limit, one may choose to provide a 15H declaration to avoid TDS.'
-},
-{
+            },
+            {
                 ff_highlighter: 'Penalty for premature withdrawal',
                 ff_details: 'Since the deposit tenure is for five years, investors have to take a long term view. However, the same is not possible in old age. There are situations such as planned treatments, expenses on relocation or house renovation.In such a situation, if one decides to withdraw the proceeds, he/she will face penal charges. Withdrawals are allowed only after a year. After a year but before two years, if one decides to withdraw, the retiree will have to forgo 1.5 percent of the withdrawn amount. In case of withdrawal after two years, the penal charges are a percent of the amount withdrawn. If one decides to follow the staggered investment approach as mentioned above, the retiree sees an amount maturing every year.'
-},
+            },
         ],
 }
 ];
 //done
 
 
-// 404
+// verified
 export const ppf_about = [
     {
         highlighter: "What",
         question: "is Public Provident Fund(PPF)?",
-        answer_in_steps: [""]
+        answer_in_steps: ["PPF is a long-term investment scheme for those who want to earn high but stable returns. It comes under the small savings instruments categories. ", "It was initiated by the National Savings Institute of the Ministry of Finance in 1968. The aim of the scheme is to mobilize small savings by offering an investment with reasonable returns combined with income tax benefits. ", "Public provident fund is a popular investment scheme among investors courtesy its multiple investor-friendly features and associated benefits. It is a long-term investment scheme popular among individuals who want to earn high but stable returns. Proper safekeeping of the principal amount is the prime target of individuals opening a PPF account."]
     },
     {
         highlighter: "Why",
@@ -863,9 +863,19 @@ export const ppf_about = [
         answer_in_steps: ["PPF is the best option for those with a low risk appetite. It is an EEE investment and has tax benefits under 80C. ", "Interest is announced every year and is compounded annually. The interest is tax free. The withdrawal is tax-free upto Rs. 1,50,000. ", "A minimum amount of Rs. 500 and a maximum of Rs. 1,50,000 every year is permitted either in lump sum or in installments. "],
     },
     {
+        highlighter: "Eligibility Criteria",
+        question: "to open a PPF account?",
+        answer_in_steps: ["Any Indian citizen can invest in PPF.", "One citizen can have only one PPF account unless the second account is in the name of a minor.", "NRIs and HUFs are not eligible to open a PPF account. But however can continue their PPF accounts. "],
+    },
+    {
         highlighter: "How",
-        question: "can you create a SSY?",
-        description: "SSY accounts can be created with any bank. It can be created online or at a bank. ",
+        question: "can you open a PPF account?",
+        description: "One can create a PPF account with any bank. ",
+    },
+    {
+        highlighter: "Documents",
+        question: "required to open a PPF account offline?",
+        answer_in_steps: ["An Identity proof (Voter ID/PAN Card/ Aadhar Card)", "A proof of residence.", "Passport size photographs.", "Pay-in-slip (available at the bank branch/post office)", "Nomination form."]
     },
     {
         highlighter: "Quick Overview",
@@ -878,35 +888,159 @@ export const ppf_about = [
                 },
                 {
                     info: 'What returns can I expect?',
-                    details: 'The interest rate on the savings deposit is 7.6% and is compounded annually. The returns are good. ',
+                    details: 'The returns are high and an added advantage is the tax benefits.',
                 },
                 {
-                    info: 'What are the tax exemptions applicable on ELSS?',
-                    details: 'Tax benefits under Section 80 C as EEE investment',
+                    info: 'What are the tax exemptions applicable on PPF?',
+                    details: 'Under Section 80C, upto 1.5 Lakh INR tax can be exempted.',
                 },
                 {
                     info: 'Time limit for investment?',
-                    details: 'Lock-in period till 21 years or wedding; whichever is earlier.',
+                    details: 'Lock-in period or maturity period is for 15 years minimum',
                 },
                 {
                     info: 'How much can I invest?',
-                    details: 'Rs. 1,000 to Rs. 1,50,000 per year(lump sum or SIPs)',
+                    details: 'Rs. 500 to Rs. 1,50,000 per year',
                 },
             ],
     },
 ];
 
+export const ppf_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Easy to open an account ',
+                f_details: 'You can open a PPF account at a bank branch or post office. The account can be transferred from post office to bank or vice versa. ',
+            },
+            {
+                f_highlighter: 'Easy to maintain an account ',
+                f_details: 'The PPF account can be maintained very easily. The minimum annual contribution is Rs. 500 and the maximum annual contribution is Rs. 1.5 lakh. ',
+            },
+            {
+                f_highlighter: 'Transfer of account',
+                f_details: 'The account can be transferred from one location to another location. You will be required to provide the necessary documentation to accomplish the change. If you have been transferred to another place by your employer, you should provide a copy of the transfer order and a written request to the bank branch to initiate the transfer.',
+            },
+            {
+                f_highlighter: 'Investment tenure',
+                f_details: 'A PPF account has a lock-in period of 15 years on investment, before which funds cannot be withdrawn completely. An investor can choose to extend this tenure by 5 years after lock-in period is over if required.',
+            },
+            {
+                f_highlighter: 'Principal amount',
+                f_details: 'A minimum of Rs. 500 and a maximum of Rs. 1.5 Lakh can be invested in a provident fund scheme annually. This investment can be undertaken in a lumpsum or installment basis. However, an individual is eligible for only 12 yearly instalment payments into a PPF account. Investment in a PPF account has to be made every year to ensure that the account remains active.',
+            },
+            {
+                f_highlighter: 'Loan against investment',
+                f_details: 'Public provident funds provide the benefit of availing loans against the investment amount. However, the loan will only be granted if it is taken at any time from the beginning of 3rd year till the end of the 6th year from the date of activation of account. The maximum tenure of such loans against PPF is 36 months. Only 25% or less of the total amount available in the account can be claimed for this purpose.',
+            },
 
+            {
+                f_highlighter: 'Opening Balance',
+                f_details: 'The account can be opened with just Rs 100. Annual investments above Rs 1.5 lakh will not earn interest and will not be eligible for tax saving.',
+            },
+            {
+                f_highlighter: 'Deposit Frequency',
+                f_details: 'Deposits into a PPF account has to be made at least once every year for 15 years.',
+            },
+            {
+                f_highlighter: 'Mode of deposit',
+                f_details: 'The deposit into a PPF account can be made either by way of cash, cheque, Demand Draft or through an online fund transfer.',
+            },
+
+            {
+                f_highlighter: 'Nomination',
+                f_details: 'A PPF account holder can designate a nominee for his account either at the time of opening the account or subsequently.',
+            },
+            {
+                f_highlighter: 'Joint accounts',
+                f_details: 'A PPF account can be held only in the name of one individual. Opening an account in joint names is not allowed.',
+            },
+            {
+                f_highlighter: 'Risk factor',
+                f_details: 'Since PPF is backed by the Indian government, it offers guaranteed, risk-free returns as well as complete capital protection. The element of risk involved in holding a PPF account is minimal.',
+            },
+        ],
+},
+{
+    factors:
+        [
+
+            {
+                ff_details: 'There is no joint account facility. ',
+            },
+
+            {
+                ff_details: 'The maturity of the PPF is 15 years. Withdrawal can happen once in a financial year from the 7th year onwards. ',
+            },
+            {
+                ff_details: ' PPF interest rates have been consistently on a downtrend. Although the rate has now been revised to 8% – effective from October 1 this year — from the earlier 7.6%, but this too is not very attractive currently. So, the Public Provident Fund is not the right product for people looking for higher returns. ',
+            },
+            {
+                ff_details: 'PPF is not a great idea if you are looking at liquidity. The PPF account has a tenure of 15 years and the first withdrawal is permitted only after 7 years with limitations. Even loans can be availed against PPF only at the end of 3 years and that too partially. Therefore, PPF may not be for you if you are looking for an investment for a shorter term, say 2 to 3 years.',
+            },
+            {
+                ff_details: 'PPF has limited utility as a family saving tool. PPF cannot be jointly owned. For example, you and your spouse cannot be joint owners of a PPF account. It has to be either in the name of the individual or it has to be held with minors for a joint account facility if at all. Two adults cannot be the joint holders of a PPF account. '
+            },
+            {
+                ff_details: 'unlike most of the other investment avenues like equities and mutual funds, PPF is not open to NRIs. Of course, if you had a PPF when you were a resident Indian, then you can continue to contribute to the PPF account even after you become an NRI. But NRIs are not permitted to open a fresh PPF account. Also, trusts and HUFs are not permitted to invest in the PPFs.'
+            },
+            {
+                ff_details: 'You cannot invest more than Rs 1.50 lakh in any financial year in the PPF account. Thus, if you want to invest more than Rs 150, 000 in any financial year in a single product, then PPF is not for you.'
+            },
+            {
+                ff_details: ' Last, but not the least, if you are working in an organization and are already contributing to an EPF account as per statutory requirements, then your tax benefit will be limited on your PPF investment, but can continue with the investment.'
+            },
+        ],
+}
+];
+//done
+
+//verified
 export const epf_about = [
     {
         highlighter: "What",
         question: "is Employee Provident Fund(EPF)?",
-        answer_in_steps: ["The Employee Provident Fund (EPF) is a scheme that helps people save up a sufficient corpus for retirement. The plan was introduced with the Employees' Provident Funds Act in 1952 and is today managed by the Employees' Provident Fund Organisation (EPFO).        "]
+        answer_in_steps: ["The Employee Provident Fund (EPF) is a scheme that helps people save up a sufficient corpus for retirement. ", "The plan was introduced with the Employees' Provident Funds Act in 1952 and is today managed by the Employees' Provident Fund Organisation (EPFO).", "EPF is a kind of provident fund, like PPF. It helps employees save up enough corpus for their retirement. ", "It is most usually provided by the employer, in most corporates as well as PSUs. However, one may opt for it independently as well. ", "It is a great investment option for those looking to accumulate enough wealth for enjoying a plush retirement.", "In this scheme, an employee has to contribute 12% of their basic income towards the fund every month. The employer matches this amount with an equal contribution. When you retire, you receive the total amount (personal as well as the employer's contribution) as a lump sum along with interest. The EPF is regarded as a low-risk investment as the Government of India manages it and assures a fixed rate of return."]
     },
     {
         highlighter: "Why",
         question: "should we opt for EPF?",
         answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors. ", "ELSS has many benefits over the traditional tax saving deposits like FD, NPS, etc. It has the lowest lock-in period for only 3 years. ", "Investments of up to 1.5 Lac done in ELSS Mutual Funds are eligible for tax deduction under section 80C of the Income Tax Act."],
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to open an EPF Account?",
+        answer_in_steps: ["The Employee Provident Fund is open for employees of both the Public and Private Sectors, which means all employees can apply to become a member of EPF India.", "Additionally, any organisation that employs at least 20 individuals is deemed liable to extend benefits of EPF to its employees.", "When an employee becomes an active member of the scheme, they are considered eligible to avail several benefits in the form of Employees Provident Fund benefits, insurance benefits and pension benefits."],
+    },
+    {
+        highlighter: "Voluntary Provident Fund (VPF)",
+        question: "and its significance",
+        description: "is a voluntary fund contribution you make towards your provident fund account. This contribution is beyond the 12% contribution you make towards your EPF. You can make a maximum contribution up to 100% of your Basic Salary and Dearness Allowance and earn interest at the same rate as that of the EPF. However, the employer does not have to match this voluntary contribution."
+    },
+    {
+        highlighter: "Calculating interest",
+        question: "on your EPF account",
+        description: "The interest extended on EPF schemes is calculated each month and is calculated by dividing the rate p.a. by 12,  Such a method helps to calculate the specific interest that is offered to member employees for a given month.",
+        examples: ["If the rate of interest is 8.55% p.a. the rate for each month would be (8.55/12) %, i.e. 0.7125%.", "Now, 12% of an individual’s salary is directed towards their EPF account.",
+            "Assuming that the salary of an individual is Rs. 15,000 per month-12% of Rs. 15,000 would accrue Rs. 18, 00 by month-end which would be transferred to the individual’s EPF account.",
+            "Now, employers contribute 3.67% towards their EPF account, while 8.33% is contributed towards their EPS account.", "The contribution towards EPF account would be –3.67% of Rs. 15,000 = Rs. 550.", "The total contribution towards the EPF account would stand at Rs. (1800+550) = Rs.2350", "The interest accrued in one month would be Rs. 2350 x 0.7125% = Rs. 16.75", "It is to be noted that the interest accrued in a given month would only be credited to the account at the end of a current financial year."],
+    },
+    {
+        highlighter: "Rate of Interest",
+        question: "offered in EPF Scheme",
+        description: "For the Financial year 2019-2020, the pre-fixed rate of interest offered by the EPF scheme is 8.55%. The interest amount accrued on the investments in a PF online account is tax-free."
+    },
+    {
+        highlighter: "How",
+        question: "can you open an EPF account",
+        answer_in_steps: ["It is usually created by the employer. A UAN is generated at the time of account creation. UAN stands for Universal Account Number to be allotted by EPFO. The UAN will act as an umbrella for the multiple Member Ids allotted to an individual by different establishments.", "When an employee changes his job, his EPF account number and member ID changes but UAN remains the same. In the event of allotment of two UANs, the member should inform his employer as well as EPFO instantly so that old UAN can be deactivated and the previous EPF corpus is transferred to the new PF account."]
+    },
+    {
+        highlighter: "Checking Balance ",
+        question: "of Employee Provident Fund",
+        description: "A member can check the EPF balance accumulated in the account online by following ways:",
+        answer_in_steps: ["Missed call - EPF balance can be checked through a missed call on the number- 011-22901406.", "Text Message - The member can also check his EPF balance by sending an SMS to 7738299899 in the format EPFOHO <UAN> ENG.", "Visit EPF’s website at www.epfindia.gov.in", "Go to “For Members” in the “Our Services” section", "Click on the - Member Passbook option", "Now enter your - UAN, password and captcha code and login to your EPF account", "Select the - Member ID to view your passbook", "Your passbook will be displayed with complete details in the document.", "or Login to https://passbook.epfindia.gov.in/MemberPassBook/Login , Enter the Login details and check the Balance"]
+
     },
     {
         highlighter: "Quick Overview",
@@ -936,6 +1070,33 @@ export const epf_about = [
             ],
     },
 ];
+
+export const epf_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Capital appreciation',
+                f_details: 'The PF online scheme offers a pre-fixed interest on the deposit held with the EPF India. Additionally, rewards extended at maturity further ensure growth in the employees’ funds and accelerate capital appreciation.',
+            },
+            {
+                f_highlighter: 'Corpus for Retirement',
+                f_details: 'Around 8.33% of an employer’s contribution is directed towards the Employee Pension Scheme. In the long run, the sum deposited towards the employee provident fund helps to build a healthy retirement corpus. Such a corpus would extend a sense of financial security and independence to them after retirement.',
+            },
+            {
+                f_highlighter: 'Emergency Corpus',
+                f_details: 'An EPF fund acts as an emergency corpus when an individual requires emergency funds during uncertainties.',
+            },
+            {
+                f_highlighter: 'Tax-saving',
+                f_details: 'Under Section 80C of the Indian Income Tax Act, en employee’s contribution towards their PF account is deemed eligible for tax exemption. Moreover, earnings generated through EPF scheme are exempted from taxes. Such exemption can be availed up to a limit of Rs. 1.5 Lakh.',
+            },
+            {
+                f_highlighter: 'Easy premature withdrawal',
+                f_details: 'Members of EPF India are entitled to avail benefits of partial withdrawal. Individuals can withdraw funds from their PF account to meet their specific requirements like pursuing higher education, constructing a house, bearing wedding expenses or for availing medical treatment',
+            },
+        ],
+},];
+
 
 export const tfd_about = [];
 

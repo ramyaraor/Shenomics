@@ -1755,7 +1755,6 @@ export const tfd_FeatFact = [{
         ]
 },
 ];
-//done
 
 export const tfd_types = [{
     types:
@@ -1802,6 +1801,133 @@ export const tfd_types = [{
         ],
 }
 ];
+//done
+
+//verified
+export const lifei_about = [
+    {
+        highlighter: "What",
+        question: "is a Life Insurance?",
+        description: "Life Insurance is a contract between an insurance policyholder and an insurance company, where the insurer promises to pay a sum of money in exchange for a premium after a set period or upon the death of an insured person.",
+        answer_in_steps:
+            ["In India, the death rate is estimated to be somewhere around 7-9/1000 which translates to over 25000 deaths every day.Well of this, many people die prematurely due to any disease, or accident or naturally. Also, many are the single bread earners of their family.", "Life comes to a standstill. Leave alone maintaining the standard of living; these people struggle even to lead a life with basic necessities. In order to avoid the devasting consequences of the loss of an earning member of a family, a life insurance policy comes to the rescue."]
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for a Life Insurance policy?",
+        description: "If an earning member of the family passes away due to mishap or any other causes, a life insurance ensures that the nominees of the insured are paid the sum of money in the event of loss of life. "
+    },
+
+    {
+        highlighter: "Things",
+        question: "to keep in mind before starting Life Insurance policy",
+        answer_in_steps: ["A person must keep in mind his premium paying ability, purpose of investment, term of insurance, risk covered by the policy, etc. before buying an insurance policy", "Premium - The premium should be easily payable considering ones regular liabilities such as EMI, rent, household expense etc.", "A term life insurance plan is renewed every year for a period of one year. The term can vary in case of an endowment plan, which offers the combined benefit of insurance and investment. Experts say one must be clear about the term before committing to a policy.", "Risk covered - One must also closely observe the sum assured, benefits provided, risks covered, flexibility offered, premium amount, etc.", "Additional benefits - Term insurance plans are suitable for individuals seeking complete risk cover against liabilities. Compared with term insurance plans, endowment and ULIP plans usually offer additional benefits at a higher premium at lower insurance cover , Hence consider all benefits offered and then consider purchasing a plan."]
+    },
+    {
+        highlighter: "How",
+        question: "can you create a Life Insurane",
+        description: "Either online on the website of an Insurance company or through an Insurance agent offline.",
+    },
+    {
+        highlighter: "Can",
+        question: "we avail Loan against Life Insurance Policy?",
+        answer_in_steps: ["You will have to check with the company on the amount of loan you are eligible for. The loan amount is a percentage of its surrender value. It can be upto 85-90% against traditional insurance plans with guaranteed returns. For ULIP plans, loan amount will depend on the current value of the corpus and the type of fund.", "However, this loan amount is not considered as an income and is very much taxable.", "Note : You will continue to pay premiums even after availing loan."]
+    },
+
+    {
+        highlighter: "Documents",
+        question: "Necessary to open a Life Insurance Policy",
+        description: "Offline Procedure: To buy a life insurance policy, the following documents would be required",
+        answer_in_steps: ["Life insurance proposal form, duly filled and signed by the proposer and/or the life insured", "Photograph of the proposer", "Photograph of the life insured (if different from the proposer)", "Age proof of the proposer and/or the life insured ", "Identity proof of the proposer and/or the life insured", "Address proof of the proposer", "Medical examination report of the life insured if required by the policy because of the age and/or the sum assured chosen ", "Income proof of the proposer if the sum assured and/or the premium of the policy is high", "PAN card of the proposer"]
+    },
+];
+
+export const lifei_types = [{
+    types:
+        [
+            {
+                t_title: 'Here goes types of life insurance',
+                t_highlighter: 'Term life insurance',
+                t_details: ["A term life insurance policy is one of the simplest and most affordable life insurance plans that you can buy. It provides coverage for death risk for a specified period. In the event of death of the policyholder, the sum assured amount is paid to the nominee in lump sum or as monthly pay-outs. This type of life insurance gives you maximum coverage with minimum premium. You can also widen up the coverage by buying additional riders.", "Some insurance companies have come up with innovative term insurance plans where they offer return of premiums to the insured at the end of the policy term. Future Generali Term Plan with Return of Premium is one such term life insurance policy that returns you back up to 115% of the premiums you have paid if you survive the end of the policy term (10-15 years)."]
+            },
+            {
+                t_highlighter: 'Unit linked insurance plans',
+                t_details: 'ULIPs give you the triple advantage of insurance, wealth creation and tax-saving investment. In ULIPs the money that you pay as premium is partly invested on funds and partly on risk cover. You can choose the funds to invest depending upon your risk appetite and investment horizon. '
+            },
+{
+                t_highlighter: 'Endowment plans',
+                t_details: 'Similar to a ULIP, endowment plans are types of life insurance that offers a mix of insurance coverage and investment opportunity. Sum assured is paid to the nominee or family in case of death or sum assured amount plus accumulated bonus in case the insured outlives the policy term.'
+            },
+{
+                t_highlighter: 'Money back policy',
+                t_details: 'As the term suggests, in this type of life insurance policy the insured receives a specified sum in intervals during the policy term as well as sum assured amount on death or on maturity. Investors also get accrued bonuses on maturity.'
+            },
+{
+                t_highlighter: 'Whole life insurance',
+                t_details: 'A whole life insurance covers the insured during the entire lifetime of the individual or in some cases up to 100 years. Sum assured is paid to nominee on death of the policy holder. In the rare event that the policyholder lives more than 100 years, the maturity amount is paid to the insured.'
+            },
+{
+                t_highlighter: 'Child plan',
+                t_details: 'A child insurance plan helps to build capital for important events in a child’s life such as higher education, overseas studies, marriage, etc. Most child plans provide one time pay-out or annual payments after the child reaches 18 years of age. In case the parent passes away during the policy term, payment is made to the child or family. Some insurance companies waive off the premiums in case of death of the policyholder and make the payment after maturity period.'
+            },
+{
+                t_highlighter: 'Retirement plan',
+                t_details: 'This type of insurance plan helps you build a substantial amount of capital to live a worry-free retirement life. You can opt for annual payments or a single pay-out after the age of 60 years. In case of the death of the insured, payment is made to the nominee either based on coverage, fund value or 105% of premiums paid. '
+            },
+,
+
+        ],
+}
+];
+// done
+
+export const lifei_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Waiver of premium',
+                f_details: 'This feature pays the premium of a policy if you become seriously ill or disabled.'
+            },
+            {
+                f_highlighter: 'Accelerated death benefit',
+                f_details: "This feature allows you to receive cash advances against the death benefit of your policy if you're diagnosed with a terminal illness.",
+            },
+            {
+                f_highlighter: 'Guaranteed purchase option',
+                f_details: "With this feature, you can purchase coverage at designated future dates or life events without proving you're in good health."
+            },
+            {
+                f_highlighter: 'Long-term care riders.',
+                f_details: 'Some life products include this option, which allows you to use the benefits of your policy to pay for long-term care in exchange for a reduced life benefit. '
+            },
+            {
+                f_highlighter: 'Spouse or child term riders',
+                f_details: 'Life policies with this feature allow you to purchase term life insurance for your spouse or dependent child, up to age 26. '
+            },
+            {
+                f_highlighter: 'Cash value plans',
+                f_details: 'This type of policy pays out upon your death and also accumulates value during your lifetime.  You can use the cash value as a tax-sheltered investment, as a fund from which you can borrow and use to pay the policy premiums later.'
+            },
+            {
+                f_highlighter: 'Mortgage protection',
+                f_details: 'This feature, typically found on term life policies, will pay your mortgage if you die.'
+            },
+            {
+                f_highlighter: 'Cash withdrawals and loans',
+                f_details: 'Many universal and whole life policies allow you to withdraw or borrow money, using the cash value of the policy as collateral. Interest rates tend to be relatively low.  You can also use the cash value of your life policy to pay your premiums if you need or want to stop paying premiums for a period of time.  '
+            },
+            {
+                f_highlighter: 'Survivor support services',
+                f_details: 'Some life policies offer services that provide objective financial and legal assistance to beneficiaries.'
+            },
+            {
+                f_highlighter: 'Employee assistance programs.',
+                f_details: 'This feature makes resources available to you for problems that can affect your personal and professional life.  Resources are usually free and help address issues such as substance abuse, stress, marital problems, legal concerns and major life events.'
+            },
+        ],
+},
+];
+
 
 
 export const htoba_about = [];
@@ -1811,8 +1937,6 @@ export const fd_about = [];
 export const healthi_about = [];
 
 export const mobilei_about = [];
-
-export const lifei_about = [];
 
 export const motori_about = [];
 

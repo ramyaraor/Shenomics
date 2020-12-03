@@ -86,11 +86,14 @@ import MultiTab_TFD from './components/main/pages/A_MultiTab_TFD';
 
 // E
 
+import MultiTab_Lifei from './components/main/pages/E_MultiTab_Lifei';
+import MultiTab_Healthi from './components/main/pages/E_MultiTab_Healthi';
+import MultiTab_Traveli from './components/main/pages/E_MultiTab_Traveli';
+import MultiTab_Motori from './components/main/pages/E_MultiTab_Motori';
+import MultiTab_Mobilei from './components/main/pages/E_MultiTab_Mobilei';
+
 // F
 import MultiTab_MutualFunds from './components/main/pages/B_MultiTab_MF';
-
-
-
 
 import FAQ from './components/main/pages/faq';
 import ComingSoon from './components/main/pages/coming-soon';
@@ -233,6 +236,7 @@ export class Root extends Component {
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds}/> */}
                                 {/* Tax Saving Schemes */}
                                 
+                                {/* Section */}
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/test`} component={ MultiTab_Test }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/ppf`} component={ MultiTab_PPF}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/epf`} component={ MultiTab_EPF}/>
@@ -246,6 +250,13 @@ export class Root extends Component {
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/pomis`} component={ MultiTab_POMIS }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/tfd`} component={ MultiTab_TFD }/>
+
+                                {/* Section E */}
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/lifei`} component={ MultiTab_Lifei }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/healthi`} component={ MultiTab_Healthi}/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/traveli`} component={ MultiTab_Traveli }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/motori`} component={ MultiTab_Motori  }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/mobilei`} component={ MultiTab_Mobilei }/>
 
 
                                 {/* Product Pages */}

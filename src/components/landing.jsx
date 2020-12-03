@@ -109,7 +109,7 @@ class Landing extends Component {
                                     <div className="row">
                                         {_data.taxExemp.map(item => (
                                             <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 taxexemption" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "25px", bottom: "25px" }} elevation="small">
                                                             <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
@@ -124,7 +124,7 @@ class Landing extends Component {
                                     <div className="row">
                                         {_data.popInvest.map(item => (
                                             <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 popularinvests" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "25px", bottom: "25px" }} elevation="small">
                                                             <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
@@ -139,7 +139,7 @@ class Landing extends Component {
                                     <div className="row">
                                         {_data.govtSchemes.map(item => (
                                             <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 govtschemes" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
                                                             <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
@@ -155,7 +155,7 @@ class Landing extends Component {
                                     <div className="row">
                                         {_data.others.map(item => (
                                             <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 others" key={item.name}>
-                                                <Link to={process.env.PUBLIC_URL + item.url} target="_blank">
+                                                <Link to={process.env.PUBLIC_URL + item.url} >
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "35px", bottom: "35px" }} elevation="small">
                                                             <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
@@ -319,5 +319,7 @@ class Landing extends Component {
         )
     }
 }
+
+// target="_blank" in Link will open the link in new tab
 
 export default Landing;

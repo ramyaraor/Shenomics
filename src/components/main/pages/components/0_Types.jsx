@@ -25,47 +25,10 @@ if (resizeWidth > 1000) {
 
 export default function Types({ types_data, name }) {
     console.log("<> yooooooo", types_data)
-    // console.log("<> yooooooo", types_data.features)
     return (
         <React.Fragment>
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
                 <Box background="light-1" round="05px" margin="small" elevation="medium" gap="medium" border={{ color: "#33FFFF", size: "5px" }} pad="small" >
-                    {/* <Text size="34px" textAlign="center" margin="small" weight={550}> Features and Benefits of {name} </Text>
-                    {
-                        types_data.map((item) => (
-                            item.features && item.features.map((it) => it.f_highlighter && it.f_highlighter.length > 0 ?
-                                (
-                                    <Box elevation="small" margin="small" pad="xsmall" background="white">
-                                        <Text size="16px" wordBreak="keep-all" margin="xsmall" weight={550}><FormNext size="medium" color="#c96" />{it.f_highlighter}</Text>
-                                        <Text size="16px" wordBreak="keep-all" margin={{ left: "30px" }}>{it.f_details}</Text>
-                                    </Box>
-                                )
-                                :
-                                (
-                                    <Box elevation="small" margin="small" pad="xsmall" background="white">
-                                        <Text size="16px" wordBreak="keep-all" margin={{ left: "30px" }}><FormNext size="medium" color="#c96" />{it.f_details}</Text>
-                                    </Box>
-                                )
-                            )))
-                    } */}
-                    {/* <Text size="34px" textAlign="center" margin="small" weight={550}> Factors to consider before investing in {name} </Text>
-                    {
-                        types_data.map((item) => (
-                            item.factors && item.factors.map((it) => it.ff_highlighter && it.ff_highlighter.length > 0 ?
-                                (
-                                    <Box elevation="small" margin="small" pad="xsmall" background="white">
-                                        <Text size="16px" wordBreak="keep-all" margin="xsmall" weight={550}><FormNext size="medium" color="#c96" />{it.ff_highlighter}</Text>
-                                        <Text size="16px" wordBreak="keep-all" margin={{ left: "30px" }}>{it.ff_details}</Text>
-                                    </Box>
-                                )
-                                :
-                                (
-                                    <Box elevation="small" margin="small" pad="xsmall" background="white">
-                                        <Text size="16px" wordBreak="keep-all" margin={{ left: "30px" }}><FormNext size="medium" color="#c96" />{it.ff_details}</Text>
-                                    </Box>
-                                )
-                            )))
-                    } */}
                      <Text size="34px" textAlign="center" margin="small" weight={550}> Types in {name} </Text>
                     {
                         types_data.map((item) => (

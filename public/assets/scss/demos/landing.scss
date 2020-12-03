@@ -151,17 +151,17 @@ label {
 
 	> li > a, a {
 		font-weight: 600;
-		font-size: 24px;
+		font-size: 26px;
 		padding: 1rem 0;
 		margin: 0 5rem;
-		color: white;
-		border-bottom: 1px solid transparent;
+		color: #cd9967;
 		transition: border-bottom-color .25s;
 	}
 
 	> li.active > a, >li>a:hover {
 		border-bottom-color: #cd9967;
-		color: #cd9967;
+		color: white;
+		border-bottom: 2px solid;
 		text-decoration: none;
 	}
 }

@@ -54,32 +54,29 @@ class Landing extends Component {
                     <header id="header">
                         <div className="container-lg">
                             <div className="header-left">
-                                <div className="logo">
-                                    <Link to="#"><img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/logo.png`} alt="Molla Logo" /></Link>
-                                </div>
+                                <Box direction="column" align="baseline">
+                                    <Link to="#"><img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/logo.png`} alt="She Finances" /></Link>
+                                    <Text size="20px" color="white">S F</Text>
+                                </Box>
                             </div>
+
+                            {/* 3 main modules */}
                             <div className="header-main">
                                 <ul className="menu">
                                     <li>
-                                        <Link to="#" className="goto-demos" data-target=".section-demos" onClick={scrollToElement}>Demos</Link>
+                                        <Link to="#" className="goto-demos" data-target=".section-demos" onClick={scrollToElement}>Learn</Link>
                                     </li>
                                     <li>
-                                        <Link to="#" className="goto-features" data-target=".section-features" onClick={scrollToElement}>Features</Link>
+                                        <Link to="#" className="goto-features" data-target=".section-features" onClick={scrollToElement}>Calculate</Link>
                                     </li>
                                     <li>
-                                        <Link to="#" className="goto-elements" data-target=".section-elements" onClick={scrollToElement}>Elements</Link>
-                                    </li>
-                                    <li>
-                                        <Link to="#" className="goto-support" data-target=".section-support" onClick={scrollToElement}>Support</Link>
-                                    </li>
-                                    <li>
-                                        <Link to={`${process.env.PUBLIC_URL}/documentation`} target="_blank" >Documentation</Link>
+                                        <Link to="#" className="goto-elements" data-target=".section-elements" onClick={scrollToElement}>Invest</Link>
                                     </li>
                                 </ul>
                             </div>
                             <div className="header-right">
                                 <Link to="#" className="mobile-menu-toggler mr-0 mr-sm-5"><i className="icon-bars"></i></Link>
-                                <Link to="#buymolla" className="btn btn-primary btn-outline"><i className="icon-shopping-cart"></i>Buy Molla</Link>
+                                <Link to="#buymolla" className="btn btn-primary btn-outline">Checkout Latest Finance Blogs</Link>
                             </div>
                         </div>
                     </header>
@@ -88,8 +85,8 @@ class Landing extends Component {
                         <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
                             <div className="banner-text text-center">
-                                <h1>Learning Module</h1>
-                                <h5 className="mb-3">In this Section , you will learn about most populat saving and investment options avalable</h5>
+                                <h1>Lets get started</h1>
+                                <h5 className="mb-3"><strong>In this Section , you will learn about most populat saving and investment options avalable</strong></h5>
                                 <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Demos</Link></p>
                             </div>
                         </section>
@@ -167,7 +164,7 @@ class Landing extends Component {
                                     </div>
                                     {/* </section> */}
                                 </div>
-                                <h5 className="text-load-more">More New Demos Coming Soon ...</h5>
+                                <h5 className="text-load-more">More New Learning Modules are Coming Soon ...</h5>
                             </section>
                         </Box>
                         <section className="section section-features">

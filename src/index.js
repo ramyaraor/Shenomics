@@ -245,6 +245,7 @@ export class Root extends Component {
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/pord`} component={ MultiTab_PORD}/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/pomis`} component={ MultiTab_POMIS }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/tfd`} component={ MultiTab_TFD }/>
 
 
                                 {/* Product Pages */}

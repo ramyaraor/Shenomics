@@ -1477,7 +1477,7 @@ export const pord_FeatFact = [{
 ];
 // done
 
-// editing now
+// verified
 export const pomis_about = [
     {
         highlighter: "What",
@@ -1536,7 +1536,7 @@ export const pomis_about = [
 ];
 // done
 
-// editing now
+// verified
 export const pomis_FeatFact = [{
     features:
         [
@@ -1614,9 +1614,195 @@ export const pomis_FeatFact = [{
 },
 ];
 
+// verified
+export const tfd_about = [
+    {
+        highlighter: "What",
+        question: "is a Fixed Deposit(F.D)?",
+        description: "Fixed Deposits are financial instruments offered by NBFCs or Banks which provide investors higher interest rates than a regular savings account until the given date of maturity. ",
+        answer_in_steps:
+            ["A fixed deposit refers to an investment scheme that banks and non-banking financing companies provide. FDs offer greater returns on the principal invested when compared to the returns generated from a regular savings account.", "Fixed deposits have a fixed tenure, hence the name. Depending on a consumer’s investment portfolio, the FD investment period can either be short-term or long-term. The interest rates on fixed deposits vary from one company or bank to another.", "Fixed deposit investors need to remember, however, that they cannot withdraw money before maturity without financial repercussions. In emergencies, early withdrawal is possible after the payment of penalties."],
+    },
 
+    {
+        highlighter: "Who",
+        question: "all offers F.D to Indian Citizens?",
+        answer_in_steps: ["As stated previously, fixed deposit investments are offered by banks, post-offices, and other non-banking financial companies. In India, investors have countless options to open fixed deposit accounts. However, they must compare the interest rates, the reputation of the company, and other factors before depositing their funds.", "You can approach any of the banks or NBFCs in the country to open a fixed deposit account. Individuals lacking bank accounts can also avail of fixed deposit investments through post office accounts."]
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for F.D?",
+        answer_in_steps: ["The returns on your deposit are assured and remain unaffected by market fluctuations", "FD interest rates offered by NBFCs are higher than FD rates offered by banks", "Fixed Deposit can be easily renewed, and you can also reap additional rate benefits on renewing your deposits", "Fixed Deposit is one of the safest investment instruments, which offers highest stability", "Returns on Fixed Deposit are assured, and there is no risk of loss of principal", "You can opt for periodic interest payouts, to help you manage your monthly expenses", "There is no effect of market fluctuations on your Fixed Deposit, which ensures greater safety of your investment capital", "Some financiers also offer higher FD interest rates for senior citizens"],
+    },
+    {
+        highlighter: "Things",
+        question: "to keep in mind before starting F.D",
+        answer_in_steps:
+            ["Tax is deducted at source, from interest on Fixed Deposit as applicable, as per the Income Tax Act, 1961.", "Compare rate of interests (Fixed deposit rates)", "Type of interest offered & applicable(Fixed rate or floating rate)", "Frequency of compounding", "Mode of interest payout", "Withdrawal facility", "Sweep facility", "Know other attached benefits."],
+    },
+    {
+        highlighter: "How",
+        question: "can you create a F.D",
+        description: "You can go to the branch or you can do the same online. Any and every bank or NBFC offers an FD. ",
+    },
+    {
+        highlighter: "Can",
+        question: "we avail Loan against F.D?",
+        answer_in_steps: ["Fixed deposit investors can avail of a loan against their fixed deposit investment.", "The maximum loan in such a case can vary between one bank FD and another. The loan quantum, in this case, is up to a certain percentage of the fixed deposit amount.", "The interest rate on such loans is generally lower when compared to unsecured credits. An investor availing such loans must mandatorily check interest rates on loan.", "The repayment tenure for the loan is limited to the maturity period of the fixed deposit in question."]
+    },
+    {
+        highlighter: "Is F.D",
+        question: "a good investment for you?",
+        answer_in_steps: ["Fixed deposits are perfect investment instruments for inexperienced investors. Further, risk-averse individuals can benefit greatly from such schemes. Since FDs offer assured returns, there is almost no risk of principal loss.", "However, investors should remember that the rate of return from such an investment is limited when compared to other high-risk options."]
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "for F.D Investment?",
+        description: "The following list of individuals is eligible to open a fixed deposit account in India",
+        answer_in_steps: ["Indian resident", "NRI", "Individuals or joint investors (2 or more individuals)", "Senior citizens", "Minors", "Sole proprietorship", "Societies or clubs", "Companies", "Partnership firms"]
+    },
+    {
+        highlighter: "Documents",
+        question: "Necessary to open a F.D",
+        description: "For Offline Procedure : Investors need to submit certain papers regarding their identity and residential address to invest in FD schemes successfully.",
+        answer_in_steps: ["Identity Proof (Any One)", "Passport", "Voter ID card", "PAN card", "Aadhaar card", "Driving license", "Address Proof (Any One)", "Electricity bill", "Telephone bill", "Post Office issued ID"]
+    },
 
-export const tfd_about = [];
+    {
+        highlighter: "Quick Overview",
+        question: "section",
+        advantages:
+            [
+                {
+                    info: 'What is the risk involved?',
+                    details: 'Zero to low. Insured for up to Rs. 100000 ',
+                },
+                {
+                    info: 'What returns can I expect?',
+                    details: '	The returns are better than just saving account',
+                },
+                {
+                    info: 'What are the tax exemptions applicable on EPF?',
+                    details: 'TDS - tax is deducted at source ',
+                },
+                {
+                    info: 'Time limit for investment?',
+                    details: 'Lock-in period or maturity period ranges from 1 week to 10 years',
+                },
+                {
+                    info: 'How much can I invest?',
+                    details: 'No limit on maximum investment',
+                },
+            ],
+    },
+];
+
+export const tfd_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Tenure',
+                f_details: 'Fixed deposits usually have a tenure range of 7 days to 10 years. Interest rates of fixed deposits also vary in accordance with different tenures and other factors. '
+            },
+            {
+                f_highlighter: 'One-time investment',
+                f_details: 'Fixed deposits are seen as single-time investment mode. For any customer who is willing to make extra deposits, there would be a requirement of opening separate deposit accounts. '
+            },
+            {
+                f_highlighter: 'Rate of Interest',
+                f_details: ["The rate of interest on Fixed Deposits depends upon the investment tenures, market rates & other important factors.", "The interest rates offered on FDs are generally lower than on other investment products. But at the same time they are less riskier than a number of other financial products.", "Corporate FDs usually offer higher interest rates than the Bank FDs as they carry a substantially higher risk than the latter. Investors could however consider choosing high rated corporate FDs over lower-rated ones to avoid the extra risks of defaults associated with them."]
+            },
+            {
+                f_highlighter: 'Easy planning',
+                f_details: 'Usually, Fixed Deposit offering institutions provide a Fixed Deposit Calculator which helps in planning out investment easily. Fixed Deposit Calculators can be used simply. Anyone who is willing to calculate their investment amount may put the desired investment amount and term and the Fixed Deposit calculator will help in providing maturity amount, payout amount, and interest which is earned. Other factors can also be ascertained by a fixed deposit calculator. '
+            },
+            {
+                f_highlighter: 'Assured returns',
+                f_details: 'Unlike most other investment schemes, FDs offer guaranteed returns on the deposited sum.'
+            },
+            {
+                f_highlighter: 'Offers great flexibility',
+                f_details: 'The best FD plans offer flexibility when it comes to the tenure of the plan. Depending on investor goals, they can either open short-term FD accounts or long-term FD accounts. For reference, most financial institutions offer maturity tenures ranging from 7 days to 10 years.'
+            },
+            {
+                f_highlighter: 'High capital appreciation',
+                f_details: 'Cumulative fixed deposit plans compound interest monthly or quarterly or half-yearly. Hence, the deposit amount is substantially appreciated by the end of tenure.'
+            },
+            {
+                f_highlighter: 'An additional source of income',
+                f_details: 'The investor can select the frequency of interest payout for non-cumulative fixed deposit plans. Therefore, they can act as an added source of income.'
+            },
+        ],
+
+    factors:
+        [
+            {
+                ff_highlighter: 'Interest rates remain fixed',
+                ff_details: 'Fixed deposit interest rates do not grow over time or comply with inflation. Therefore, they are not the appropriate choice for investment if an individual is trying to beat inflation.'
+            },
+            {
+                ff_highlighter: 'Deposit lock-in',
+                ff_details: 'A lump sum amount is locked-in for a specific period. You cannot use this money in case of emergencies if you want to ensure proper returns from the investment. Early withdrawals lead to penalties and additional charges.'
+            },
+            {
+                ff_highlighter: 'Early withdrawal charges ',
+                ff_details: 'If an investor decides to initiate a premature withdrawal from an FD, they will end up forfeiting a portion of their interest earnings from the scheme.'
+            },
+            {
+                ff_highlighter: 'Limited or no tax benefits',
+                ff_details: 'Unless an individual specifically opts for tax-saving FDs, investors are not eligible for any tax exemptions or rebates on the fixed deposit interest earnings.'
+            },
+        ]
+},
+];
+//done
+
+export const tfd_types = [{
+    types:
+        [
+            {
+                t_title: 'There are several fixed deposit types that investors need to know about before investing. Without such knowledge, you may end up picking up plans not suitable to your investment objectives. Listed below are some of the common options open to prospective investors.',
+                t_highlighter: 'Corporate fixed deposits',
+                t_details: 'These are fixed deposit schemes that are held by companies, other than banks. Also known as company FDs, investing in such instruments, may, in some cases, lead to higher returns.'
+            },
+            {
+                t_highlighter: 'Standard fixed deposits',
+                t_details: 'Standard plans are basic investment schemes where you invest a fixed amount with a financial institution. After the fixed maturity period expires, you are eligible to receive the principal amount, along with the interest earnings from the scheme.'
+            },
+
+            {
+                t_highlighter: 'Senior citizen fixed deposit',
+                t_details: 'Individuals aged over 60 years are also eligible to invest in fixed deposit instruments. However, most plans geared to this age group offer flexible tenure options. Additionally, senior citizen investors are eligible for higher interest rates on their investments compared to the standard schemes'
+            },
+            {
+                t_highlighter: 'Tax-saving fixed deposit',
+                t_details: 'If the primary goal of an investment is to save taxes, investors can take advantage of tax-saving FDs. However, the maximum deposit for such plans is limited to Rs. 1.5 Lakh per year. The lock-in period for this type of FD is 5 years.'
+            },
+            {
+                t_highlighter: 'Cumulative fixed deposit',
+                t_details: 'In these fixed deposit schemes, the interest is compounded quarterly, half-yearly, or yearly. However, the total interest earnings are paid at the time of maturity. Opting for this kind of FD allows you to build your corpus considerably.'
+            },
+            {
+                t_highlighter: 'Non-cumulative fixed deposit',
+                t_details: 'Interest earnings on fixed deposits are paid out monthly, quarterly, or half-yearly. This option is best for investors looking for a regular source of income. Hence, pensioners benefit prominently from such plans.'
+            },
+            {
+                t_highlighter: 'Flexi fixed deposit plans',
+                t_details: 'In this case, the deposit moves between a savings account and an FD account. Therefore, to initiate an investment using Flexi FDs, investors need to connect the fixed deposit account with their savings account. Investors can enjoy high-interest rates on their deposits along with liquidity with this category of FD plans.'
+            },
+            {
+                t_highlighter: 'NRO fixed deposit account',
+                t_details: 'Non-resident Indians can deposit their earnings generated from India in an NRO FD account. The interest earned from these FD accounts can be repatriated entirely by NRO account holders, and the principal amount can only be repatriated up to a certain limit.'
+            },
+            {
+                t_highlighter: 'NRE fixed deposit account',
+                t_details: 'NRIs can remit their income generated abroad and invest in an NRE fixed deposit account. Both the interest and principal are repatriable in this case.'
+            },
+
+        ],
+}
+];
+
 
 export const htoba_about = [];
 

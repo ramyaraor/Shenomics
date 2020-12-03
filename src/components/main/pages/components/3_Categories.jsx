@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Box, Drop, Grommet, Text, Grid, Heading, Avatar } from 'grommet-v2';
 import { FormNext } from 'grommet-icons';
 
-export default function Categories({ Categories_data }) {
+export default function Categories_Types({ types_data }) {
   const targetRef = useRef();
 
   const [, setShowDrop] = useState(false);
@@ -23,12 +23,12 @@ export default function Categories({ Categories_data }) {
         >
           <Box gridArea="col1" pad="small" background="white" />
           <Box gridArea="col2" background="light-1" pad={{ top: "20px", bottom: "20px" }}>
-            <Text size="36px" weight="bold" style={{ textDecoration: "underline" }}>{Categories_data[0].title}</Text>
+            <Text size="36px" weight="bold" style={{ textDecoration: "underline" }}>{types_data[0].title}</Text>
             <Box direction="row" pad={{ top: "15px", bottom: "20px", left: "20px" }} align="baseline">
-              <FormNext size="22px" color="#c96" /><Text size="22px" weight="500">{Categories_data[0].title}</Text>
+              <FormNext size="22px" color="#c96" /><Text size="22px" weight="500">{types_data[0].title}</Text>
             </Box>
             {/* one sub category */}
-            {Categories_data.map((item, index) => (
+            {types_data.map((item, index) => (
               <Box pad={{ bottom: "25px", left: "45px" }} gap="small">
                 <Box direction="row" align="center" gap="small">
                   {/* <Avatar round="30%" size="25px" background="dark-3"><strong>{index + 1}</strong></Avatar> */}
@@ -60,7 +60,7 @@ export default function Categories({ Categories_data }) {
   );
 };
 
-export const Simple = () => <Categories />;
+export const Simple = () => <Categories_Types />;
 Simple.story = {
   parameters: {
     chromatic: { disable: true },

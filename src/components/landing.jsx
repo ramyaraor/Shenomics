@@ -7,7 +7,7 @@ import store from '../store';
 
 import MobileMenu from './common/header/common/mobile-menus/menu-3';
 import OuterOverlay from './common/overlay/outer-overlay';
-import { Box, Text } from 'grommet-v2';
+import { Box, Text, Heading } from 'grommet-v2';
 
 // import Utils
 import { isotopeLoad, scrollToElement, mobileMenu } from '../utils/utils';
@@ -85,9 +85,10 @@ class Landing extends Component {
                         <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
                             <div className="banner-text text-center">
-                                <h1>Lets get started</h1>
-                                <h5 className="mb-3"><strong>In this Section , you will learn about most populat saving and investment options avalable</strong></h5>
-                                <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Demos</Link></p>
+                                {/* <h1>Lets get started</h1> */}
+                                <Heading level={1}>Lets get started</Heading>
+                               <Heading level={5}>In this Section , you will learn about most populat saving and investment options avalable</Heading>
+                                <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Our First Module</Link></p>
                             </div>
                         </section>
                         <Box border pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
@@ -168,7 +169,7 @@ class Landing extends Component {
                             </section>
                         </Box>
                         <section className="section section-features">
-                            <h2 className="text-center">Our Core Features</h2>
+                            <h2 className="text-center">Calculators for you</h2>
                             <p className="text-center">Powerful features and inclusions, which makes Molla standout,<br />easily customizable and scalable.</p>
                             <div className="divider-line">
                                 <div className="container-lg">

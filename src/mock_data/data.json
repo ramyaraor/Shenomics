@@ -269,14 +269,34 @@
 
     "others": [
         {
-            "url": "/learn/insurance",
-            "name": "Insurance Types",
-            "class": "img-tabs"
-        },
-        {
             "url": "/learn/stocks",
             "name": "All about Stocks",
             "class": "img-accordions"
+        },
+        {
+            "url": "/learn/healthi",
+            "name": "Health Insurance",
+            "class": "img-tabs"
+        },
+        {
+            "url": "/learn/lifei",
+            "name": "Life Insurance",
+            "class": "img-tabs"
+        },
+        {
+            "url": "/learn/mobilei",
+            "name": "Mobile Insurance",
+            "class": "img-tabs"
+        },
+        {
+            "url": "/learn/motori",
+            "name": "Motor Insurance",
+            "class": "img-tabs"
+        },
+        {
+            "url": "/learn/traveli",
+            "name": "Travel Insurance",
+            "class": "img-tabs"
         },
         {
             "url": "/learn/fixeddeposits",

@@ -2,6 +2,7 @@ import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
 import isotope from 'isotope-layout';
 import imagesLoaded from 'imagesloaded';
+import { Calculator } from 'grommet-icons';
 
 import store from '../store';
 
@@ -86,12 +87,13 @@ class Landing extends Component {
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
                             <div className="banner-text text-center">
                                 {/* <h1>Lets get started</h1> */}
-                                <Heading level={1}>Lets get started</Heading>
-                               <Heading level={5}>In this Section , you will learn about most populat saving and investment options avalable</Heading>
+                                <Heading level={2}>Getting started</Heading>
+                                <Heading level={5}>In this Section , you will learn about most populat saving and investment options avalable</Heading>
                                 <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Our First Module</Link></p>
                             </div>
                         </section>
-                        <Box border pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
+                        {/* Starting of - First Module margin={{ top: "25px", bottom: "25px" }} */}
+                        <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-demos text-center container-lg"  >
                                 <h2>Here goes our very first Module on Learning</h2>
                                 <p>In this Section , you will learn about most populat saving and investment options avalable</p>
@@ -168,116 +170,121 @@ class Landing extends Component {
                                 <h5 className="text-load-more">More New Learning Modules are Coming Soon ...</h5>
                             </section>
                         </Box>
-                        <section className="section section-features">
-                            <h2 className="text-center">Calculators for you</h2>
-                            <p className="text-center">Powerful features and inclusions, which makes Molla standout,<br />easily customizable and scalable.</p>
-                            <div className="divider-line">
-                                <div className="container-lg">
-                                    <div className="overflow-hidden">
-                                        <div className="row">
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-laptop"></i>
-                                                    <h4>Fully Responsive Design Layouts</h4>
-                                                    <p>The Template looks good and sharp with all kind of devices and screen sizes. which increase the layout flexibility.</p>
+                        {/* Staring of Second Module */}
+                        <Box pad={{ horizontal: resizer }} background="light-1">
+                            <section className="section section-features">
+                                <h2 className="text-center">Calculators for you</h2>
+                                <p className="text-center">We bring you some of the trending investmnets calculators to do your calculations . Lets start calculating and investing</p>
+                                <div className="divider-line">
+                                    <div className="container-lg">
+                                        <div className="overflow-hidden">
+                                            <div className="row">
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <Link to={process.env.PUBLIC_URL + '/learn/ppf'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-laptop"></i>
+                                                            <h4>Public Provident Fund(PPF) Calculator</h4>
+                                                            <p>Here's a Govt Scheme Calculator</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-code"></i>
-                                                    <h4>Clean And Professional Codes</h4>
-                                                    <p>The Template is ready with clean and well structured coding style by the Professional developers team.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-code"></i>
+                                                        <h4>Clean And Professional Codes</h4>
+                                                        <p>The Template is ready with clean and well structured coding style by the Professional developers team.</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-fill-drip"></i>
-                                                    <h4>Creative And Modern Design Layout</h4>
-                                                    <p>Every single section is created with the passion and years of experience in the website development.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-fill-drip"></i>
+                                                        <h4>Creative And Modern Design Layout</h4>
+                                                        <p>Every single section is created with the passion and years of experience in the website development.</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-align-left"></i>
-                                                    <h4>Perfect Documentations</h4>
-                                                    <p>There are lots of creative section for you. So we have create a documentation that will helpful to understand the flow.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-align-left"></i>
+                                                        <h4>Perfect Documentations</h4>
+                                                        <p>There are lots of creative section for you. So we have create a documentation that will helpful to understand the flow.</p>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                </div>
 
-                                <div className="container-lg">
-                                    <div className="overflow-hidden">
-                                        <div className="row">
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-th"></i>
-                                                    <h4>Build With Bootstrap</h4>
-                                                    <p>This Template is created with latest bootstrap version which used its new classes and tags.</p>
+                                    <div className="container-lg">
+                                        <div className="overflow-hidden">
+                                            <div className="row">
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-th"></i>
+                                                        <h4>Build With Bootstrap</h4>
+                                                        <p>This Template is created with latest bootstrap version which used its new classes and tags.</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-envelope-open-text"></i>
-                                                    <h4>Working Contact Form</h4>
-                                                    <p>There are different different styled form layouts that used to get in touch with you.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-envelope-open-text"></i>
+                                                        <h4>Working Contact Form</h4>
+                                                        <p>There are different different styled form layouts that used to get in touch with you.</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-cogs"></i>
-                                                    <h4>Easily Customizable</h4>
-                                                    <p>The design is fully customizable. Unlimited color styles, all 500+ Google fonts, and etc!</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-cogs"></i>
+                                                        <h4>Easily Customizable</h4>
+                                                        <p>The design is fully customizable. Unlimited color styles, all 500+ Google fonts, and etc!</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-html5" style={{ fontSize: "2.4rem" }}></i>
-                                                    <h4>Valid HTML 5 And CSS 3</h4>
-                                                    <p>We have used latest HTML and Css Coding style that makes the pages in well working state.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-html5" style={{ fontSize: "2.4rem" }}></i>
+                                                        <h4>Valid HTML 5 And CSS 3</h4>
+                                                        <p>We have used latest HTML and Css Coding style that makes the pages in well working state.</p>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                </div>
 
-                                <div className="container-lg">
-                                    <div className="overflow-hidden">
-                                        <div className="row">
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-react"></i>
-                                                    <h4>Build With React Libraries</h4>
-                                                    <p>We have used ReactJS to optimize performance, so Molla has very good performance.</p>
+                                    <div className="container-lg">
+                                        <div className="overflow-hidden">
+                                            <div className="row">
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-react"></i>
+                                                        <h4>Build With React Libraries</h4>
+                                                        <p>We have used ReactJS to optimize performance, so Molla has very good performance.</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-clone-1"></i>
-                                                    <h4>Quickview Integrated</h4>
-                                                    <p>You can see skeleton concept based quickview feature while browsing shop demos. It's very clean and nice compared to other template.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-clone-1"></i>
+                                                        <h4>Quickview Integrated</h4>
+                                                        <p>You can see skeleton concept based quickview feature while browsing shop demos. It's very clean and nice compared to other template.</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-delicious"></i>
-                                                    <h4>Unlimited Colors & Skins</h4>
-                                                    <p>You can configure any color you want, for entire site or certain sections through poewrful admin options.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-delicious"></i>
+                                                        <h4>Unlimited Colors & Skins</h4>
+                                                        <p>You can configure any color you want, for entire site or certain sections through poewrful admin options.</p>
+                                                    </div>
                                                 </div>
-                                            </div>
-                                            <div className="col-sm-6 col-lg-3">
-                                                <div className="icon-box">
-                                                    <i className="icon-searchengin" style={{ fontSize: "2.4rem" }}></i>
-                                                    <h4>SEO Friendly</h4>
-                                                    <p>SEO Friendly is one of our top priorities while working on Molla improvements, you can expect high seo performance while using Molla.</p>
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <div className="icon-box">
+                                                        <i className="icon-searchengin" style={{ fontSize: "2.4rem" }}></i>
+                                                        <h4>SEO Friendly</h4>
+                                                        <p>SEO Friendly is one of our top priorities while working on Molla improvements, you can expect high seo performance while using Molla.</p>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-                        </section>
+                            </section>
+                        </Box>
 
                         <section className="section section-support section-dark">
                             <div className="container molla-lz text-center" style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/assets/images/demos-img/support_bg.jpg)` }}>

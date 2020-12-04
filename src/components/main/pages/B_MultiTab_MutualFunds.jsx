@@ -10,7 +10,7 @@ import Abbreviation from './components/0_Abbreviations';
 import StockTypes from './components/1.0_StockTypes';
 import TradingTypes from './components/1.1_StockTradingTypes';
 import OrderTypes from './components/1.2_StockOrderTypes';
-import { stocks_about, stocks_prosncons, stocks_abbreviation, stocks_glossary, stocks_tradingtypes, stocks_ordertypes, stocks_types } from '../../../mock_data/data.jsx';
+import { stocks_about, stocks_prosncons, stocks_abbreviation, stocks__basic_glossary, stocks_tradingtypes, stocks_ordertypes, stocks_types } from '../../../mock_data/data.jsx';
 import { scrollToElement } from '../../../utils/utils';
 
 const switch_panel = ["About", "How does it work?", "Types and Classifications", "Abbreviations", "Basic Glossary", "Advanced Glossary"];
@@ -78,7 +78,7 @@ export default function MultiTab_Stocks() {
                     </TabPanel>
                     <TabPanel>
                         <Abbreviation
-                            stocks_abbreviation_data={stocks_glossary} />
+                            stocks_abbreviation_data={stocks__basic_glossary} />
                     </TabPanel>
                 </Tabs>
             </Box>

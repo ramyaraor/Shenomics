@@ -2305,8 +2305,6 @@ export const motori_FeatFact = [{
 },
 ];
 
-//editing
-
 export const mobilei_about = [
     {
         highlighter: "What",
@@ -2342,7 +2340,7 @@ export const mobilei_about = [
     },
     {
         highlighter: "Documents",
-        question: "required to buy a Motor Insurance",
+        question: "required to buy a Mobile Insurance",
         description: "To buy a mobile insurance plan, you would have to submit the following documents,",
         answer_in_steps: ["An application form seeking insurance cover","Invoice of the phone","IMEI number of the phone","Your identity proof"]
     },
@@ -2358,16 +2356,31 @@ export const mobilei_about = [
         description: "In case your mobile phone suffers any of the covered damages, you can make a claim under your mobile insurance policy. To make a claim, you should follow the below-mentioned steps,",
         answer_in_steps: ["One must immediately report any loss or damage to the mobile phone to the insurance company offering the coverage either on a toll-free number or any other suggested customer support channels mentioned by the company", "Customers must also submit the Claim Form as requested by the insurance company. This can be done either online or by visiting the nearest branch office of the insurance company", "In case of theft or robbery, the customer must file an FIR with the nearest police station or submit the complaint and obtain a copy of it. In case of loss or damage to the mobile phone due to household fire, a report from the fire station is also required by some insurance companies", "Some insurance companies may require the photographs of the damaged mobile phone to be sent to the claims assessor", "Based on the policy document issued by the insurance company to the individual for his/her mobile insurance and internal investigation process of the insurance company, the claims would be settled in either way i.e. replacement or repair of the insured mobile phone", "Some private insurance companies settle the claim bills by directly making a payment to third-party mobile repair centers authorized by the insurance company for repairs", "Some insurance companies only allow one claim settlement per policy term whereas some offer more than one claims in the policy term year. However, one must always check the terms of the mobile insurance policy he/she has purchased", "The policyholders may contact the insurance company representatives during the claim process for any support either by visiting the branch office or contacting them via online channels provided by the insurance company"]
     },
-
 ];
 
+export const mobilei_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Ease of replacing a lost phone',
+                f_details: 'When your mobile is stolen or if you lose your phone, which is quite common, you face a considerable financial loss. If your phone was a premium Smartphone, the costs are unimaginable. The insurance policy covers this loss and compensates you financially. This allows you to buy another phone without worrying about your finances.'
+            },
+            {
+                f_highlighter: 'Coverage for repair costs',
+                f_details: 'Repair costs can be quite expensive when you drop your phone and damage it or if liquid enters your phone’s internal parts. The costs can go up to tens of thousands which might prove unaffordable. Since a mobile insurance policy covers the repair costs, you don’t have to worry about the financial pinch in case of damages.'
+            },
+              {
+                f_highlighter: 'Is more comprehensive than warranty',
+                f_details: 'Mobile phone companies allow you extended warranty which covers damages to the phone. However, these warranties are not operational if you lose your phone or if the phone is stolen. This is where a mobile insurance policy proves beneficial.'
+            },
+        ],
+},
+];
+// done
 
-
-// Features pending
-
+// pending
 export const htoba_about = [];
 
-export const fd_about = [];
 
 
 export const stocks_prosncons = [

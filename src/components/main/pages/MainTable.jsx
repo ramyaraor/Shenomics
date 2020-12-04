@@ -42,18 +42,18 @@ class MainTable extends React.Component {
                 <Grommet theme={grommet}>
                     <Box background="light-1" align="center" pad="large">
                         {this.state.data.length > 0 &&
-                            <Box background="light-3" gap="large" margin="small" direction="row" align="center">
-                                <Box gap="small" direction="column">
+                            <Box background="light-1" gap="large" margin={{ bottom: 'medium' }} pad="small" direction="row" align="center" border={{ color: "rgba(204, 153, 102, 0.2)", size: "5px" }}>
+                                <Box gap="small" direction="column" width="400px">
                                     <Box direction="row" align="baseline">
-                                        <Text size="22px" weight={600}> Total Investment</Text>&nbsp;&nbsp;
+                                        <Text size="22px" weight={600} style={{ width: "170px"}}> Total Investment</Text>&nbsp;&nbsp;
                                         <Text size="22px" weight="bold" > {this.formatter(this.props.passed_data[0])}</Text>
                                     </Box>
                                     <Box direction="row" align="baseline">
-                                        <Text size="22px" weight={600}>Total Interest</Text>&nbsp;&nbsp;
+                                        <Text size="22px" weight={600} style={{ width: "170px"}}>Total Interest</Text>&nbsp;&nbsp;
                                         <Text size="22px" weight="bold"> {this.formatter(this.props.passed_data[1])} </Text>
                                     </Box>
                                     <Box direction="row" align="baseline">
-                                        <Text size="22px" weight={600}>Maturity Value</Text>&nbsp;&nbsp;
+                                        <Text size="22px" weight={600} style={{ width: "170px"}}>Maturity Value</Text>&nbsp;&nbsp;
                                     <Text size="22px" weight="bold"> {this.formatter(this.props.passed_data[2])} </Text>
                                     </Box>
                                 </Box>

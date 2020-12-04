@@ -55,10 +55,10 @@ class Landing extends Component {
                     <header id="header">
                         <div className="container-lg">
                             <div className="header-left">
-                                <Box direction="column" align="baseline">
+                                {/* <Box direction="column" align="baseline">
                                     <Link to="#"><img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/logo.png`} alt="She Finances" /></Link>
                                     <Text size="20px" color="white">S F</Text>
-                                </Box>
+                                </Box> */}
                             </div>
 
                             {/* 3 main modules */}
@@ -88,7 +88,7 @@ class Landing extends Component {
                             <div className="banner-text text-center">
                                 {/* <h1>Lets get started</h1> */}
                                 <Heading level={2}>Getting started</Heading>
-                                <Heading level={5}>In this Section , you will learn about most populat saving and investment options avalable</Heading>
+                                <Heading level={5}>In this Section , you will learn about most popular saving and investment options avalable</Heading>
                                 <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Our First Module</Link></p>
                             </div>
                         </section>
@@ -96,7 +96,7 @@ class Landing extends Component {
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-demos text-center container-lg"  >
                                 <h2>Here goes our very first Module on Learning</h2>
-                                <p>In this Section , you will learn about most populat saving and investment options avalable</p>
+                                <p>In this Section , you will learn about most popular saving and investment options avalable</p>
                                 <div className="demo-filter menu">
                                     <Link to="#taxexemption" className="active" data-filter=".taxexemption">Tax Exemption Schemes</Link>
                                     <Link to="#popularinvests" data-filter=".popularinvests">Popular Investment Options</Link>
@@ -180,7 +180,7 @@ class Landing extends Component {
                                         <div className="overflow-hidden">
                                             <div className="row">
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <Link to={process.env.PUBLIC_URL + '/learn/ppf'}>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/ppf'}>
                                                         <div className="icon-box">
                                                             <i className="icon-laptop"></i>
                                                             <h4>Public Provident Fund(PPF) Calculator</h4>
@@ -191,22 +191,22 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-code"></i>
-                                                        <h4>Clean And Professional Codes</h4>
-                                                        <p>The Template is ready with clean and well structured coding style by the Professional developers team.</p>
+                                                        <h4>Systematic Investment Plan(SIP) calculator</h4>
+                                                        <p>Here's a Govt Scheme Calculator</p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-fill-drip"></i>
-                                                        <h4>Creative And Modern Design Layout</h4>
-                                                        <p>Every single section is created with the passion and years of experience in the website development.</p>
+                                                        <h4>Systematic Investment Plan(SIP) Lumpsum calculator</h4>
+                                                        <p>Here's a Govt Scheme Calculator.</p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-align-left"></i>
-                                                        <h4>Perfect Documentations</h4>
-                                                        <p>There are lots of creative section for you. So we have create a documentation that will helpful to understand the flow.</p>
+                                                        <h4>Mutual Funds Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -219,29 +219,31 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-th"></i>
-                                                        <h4>Build With Bootstrap</h4>
-                                                        <p>This Template is created with latest bootstrap version which used its new classes and tags.</p>
+                                                        <h4>Fixed Deposit Calculator</h4>
+                                                        <p>
+                                                        <p>fillup</p>
+                                                        </p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-envelope-open-text"></i>
-                                                        <h4>Working Contact Form</h4>
-                                                        <p>There are different different styled form layouts that used to get in touch with you.</p>
+                                                        <h4>Recurring Deposit Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-cogs"></i>
-                                                        <h4>Easily Customizable</h4>
-                                                        <p>The design is fully customizable. Unlimited color styles, all 500+ Google fonts, and etc!</p>
+                                                        <h4>Employee Provident Fund Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-html5" style={{ fontSize: "2.4rem" }}></i>
-                                                        <h4>Valid HTML 5 And CSS 3</h4>
-                                                        <p>We have used latest HTML and Css Coding style that makes the pages in well working state.</p>
+                                                        <h4>Sukanya Samridhi Yojana Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -254,29 +256,29 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-react"></i>
-                                                        <h4>Build With React Libraries</h4>
-                                                        <p>We have used ReactJS to optimize performance, so Molla has very good performance.</p>
+                                                        <h4>income Tax Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-clone-1"></i>
-                                                        <h4>Quickview Integrated</h4>
-                                                        <p>You can see skeleton concept based quickview feature while browsing shop demos. It's very clean and nice compared to other template.</p>
+                                                        <h4>income Tax Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-delicious"></i>
-                                                        <h4>Unlimited Colors & Skins</h4>
-                                                        <p>You can configure any color you want, for entire site or certain sections through poewrful admin options.</p>
+                                                        <h4>income Tax Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                                 <div className="col-sm-6 col-lg-3">
                                                     <div className="icon-box">
                                                         <i className="icon-searchengin" style={{ fontSize: "2.4rem" }}></i>
-                                                        <h4>SEO Friendly</h4>
-                                                        <p>SEO Friendly is one of our top priorities while working on Molla improvements, you can expect high seo performance while using Molla.</p>
+                                                        <h4>income Tax Calculator</h4>
+                                                        <p>fillup</p>
                                                     </div>
                                                 </div>
                                             </div>

@@ -3,7 +3,7 @@ import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
 import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from './components/1_Header';
-import WWWH from './components/0_WhatWhyWhenHow';
+import WWWH from './components/0_WWWHAccordian';
 import Prosnsons from './components/0_ProsNCons';
 import Abbreviation from './components/0_Abbreviations';
 import StockTypes from './components/1.0_StockTypes';

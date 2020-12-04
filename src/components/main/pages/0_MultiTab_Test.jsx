@@ -29,8 +29,8 @@ export default function MultiTab_Test({ about_ppf }) {
                     </TabList>
                     <TabPanel>
                         <Example />
-                        <WWWH
-                            about_data={epf_about} />
+                        {/* <WWWH
+                            about_data={epf_about} /> */}
                     </TabPanel>
                     <TabPanel>
                         <Connections />

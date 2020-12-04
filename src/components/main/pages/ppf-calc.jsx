@@ -122,7 +122,7 @@ export default function PPFCalc() {
 
     return (
         <React.Fragment>
-            <Box align="center" responsive pad={{ horizontal: "200px" }} >
+            <Box align="center" responsive pad={{ horizontal: "200px" }} gap="large" pad="xlarge">
                 <Box align="center" responsive background="light-1" pad="small" margin={{ bottom: "15px" }}>
                     <Text size="18px" weight="normal" color="#c96" s>PPF Current Interest Rate is 7.1%</Text>
                 </Box>

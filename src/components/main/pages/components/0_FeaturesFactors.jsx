@@ -23,8 +23,6 @@ if (resizeWidth > 1000) {
 
 
 export default function FF({ featfact_data, name }) {
-    console.log("<> yooooooo", featfact_data)
-    console.log("<> yooooooo", featfact_data.features)
     return (
         <React.Fragment>
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">

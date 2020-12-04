@@ -4,7 +4,8 @@ import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { motori_about  } from '../../../mock_data/data.jsx';
+import { motori_about, motori_types } from '../../../mock_data/data.jsx';
+import Types from './components/0_Types';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -25,10 +26,12 @@ export default function MultiTab_HealthI() {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={motori_about} />
                     </TabPanel>
                     <TabPanel>
+                        {/* <Types featfact_data={motori_types}
+                            name="Motor Insurance Policy" /> */}
                     </TabPanel>
                 </Tabs>
             </Box>

@@ -29,6 +29,10 @@ export default function MultiTab_HealthI() {
                             about_data={mobilei_about} />
                     </TabPanel>
                     <TabPanel>
+                    <TabPanel>
+                        {/* <FF featfact_data={lifei_FeatFact}
+                            name="Life Insurance Policy" /> */}
+                    </TabPanel>
                     </TabPanel>
                 </Tabs>
             </Box>

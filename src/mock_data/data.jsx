@@ -1928,19 +1928,306 @@ export const lifei_FeatFact = [{
 },
 ];
 
+export const traveli_about = [
+    {
+        highlighter: "What",
+        question: "is a Travel Insurance?",
+        description: "Travel insurance is an insurance product for covering unforeseen losses incurred while travelling, either internationally or domestically.",
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for a Travel Insurance?",
+        description: "It not only acts as a safety net against the risk of incurring unforeseen medical expenses but also safeguards against other travel related emergencies that could spoil your trip; for example - losing a passport or checked-in baggage.",
+    },
+    {
+        highlighter: "Things",
+        question: "to keep in mind before starting Life Insurance policy",
+        description: "Tour agencies generally provide you with travel insurance policies, but a majority of people think it is advisable to research prices in advance to evaluate prices as well as insurance coverage. Indeed, these kinds of agreements could be lengthy, however, it’s crucial that you really know what is protected as well as things which are not. "
+    },
+    {
+        highlighter: "How",
+        question: "can you create a Life Insurane",
+        description: "Online through insurance companies websites or offline through agents. ",
+    },
+    {
+        highlighter: "Coverage",
+        question: "of travel insurance?",
+        description: "The coverage offered by insurer varies for different providers. Following are the most common inclusions under travel insurance policy",
+        answer_in_steps: ["Loss of baggage and personal documents","Loss of passport","Emergency medical expenses","Repatriation of human remains","Hospital cash allowance","Accidental death or permanent total disability","Hijack distress allowance","Compassionate visit of relatives","Personal liabilities"," in case of injury or damage to third party","Delayed trip and missed flight connection"]
+    },
+    {
+        highlighter: "Eligibility",
+        question: "Criteria for travel insurance?",
+        description: "Travel insurance has different types of plans under its umbrella, so eligibility criteria and age limit will also differ from policy to policy. Let’s understand this.",
+        answer_in_steps: ["For Family travel insurance plan - It covers two adults up to the age of 60 years of age and their two children up to 21 years of age.","For Student travel insurance plan - Students between the age of 16 and 40 can buy this plan who are studying abroad for their higher education.","Senior citizen travel insurance plan-This plan is for senior citizens up to 85 years of age.","Schengen travel insurance plan- To be eligible for Schengen travel insurance, adults should be up to the age of 70 years and infants must be older than 90 days.","International travel insurance - It offers coverage for two adults who should be up to the age of 60 and two children up to 21 years."]
+    },
+    {
+        highlighter: "Documents",
+        question: "required for Travel Insurance Claim:",
+        description: "you might require one or more document listed below depending on the claim type",
+        answer_in_steps: ["Identification - Some insurance companies might ask you to submit some kind of identification document such as your passport copy or Aadhaar copy.","Trip tickets -In case of international travel insurance, you might have to submit flight (other travel) tickets. Such kind of documentation comes in handy in case of claims related to trip delay, trip cancellation, etc.","Cancellation -If there’s a trip cancellation related to a medical issue, the insurance company might need a doctor’s statement stating the same."," Such type of documentation becomes crucial in case of baggage delay/loss. You need to get the appropriate correspondence from the airport authorities that verifies your claim. ","Airport correspondence - Such type of documentation becomes crucial in case of baggage delay/loss. You need to get the appropriate correspondence from the airport authorities that verifies your claim.","FIR -A First Information Report (FIR) is required for claims related to theft of baggage. A detailed report needs to be fetched from the appropriate police officials.","Loss of passport -If you lose your passport on your foreign trip, you need to submit a photocopy of the document along with the claim form.","Hospital bill -In case of an unfortunate event of an accident, you need to submit the relevant hospital bills. This is assuming you went for a reimbursement claim and not a cashless one.","Discharge card - In case you have a prolonged stay at a hospital, you need to submit a discharge card from the hospital where you were treated. Again, this is not applicable in case of cashless claims."]
+    },
+]; 
 
+export const traveli_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Hospitalization Expenses',
+                f_details: 'Medical emergencies including hospitalization expenses, accidents, etc can be covered with a travel insurance.'
+            },
+            {
+                f_highlighter: 'Cover for Belongings',
+                f_details: 'The best travel insurance plan will have a cover for your high-end personal belongings like smart phone, laptops, etc that may have your sensitive information as well as treasured memories. '
+            },
+            {
+                f_highlighter: 'Missed Flight Cover',
+                f_details: 'Travel insurance is meant to protect you financially in case you face any unforeseen situations while traveling. If you miss your flight because of major unforeseen events, the best traveling insurance will cover you.'
+            },
+            {
+                f_highlighter: 'Covers Cancellation',
+                f_details: 'The best traveling insurance plan will cover you for the prepaid expenses you made before the trip including flight tickets, hotel bookings, etc in case of cancellation. '
+            },
+            {
+                f_highlighter: 'Luggage Cover',
+                f_details: 'The best travel insurance plan should cover you in case you lose any luggage during the travel. '
+            },
+            {
+                f_highlighter: 'Cover for Legal Liabilities',
+                f_details: 'The best travel insurance plan should be able to provide legal help in unforseen conditions. It should cover you against any legal liabilities in the foreign land.'
+            },
+            {
+                f_highlighter: 'Hassle-free',
+                f_details: 'Lastly, the best travel insurance in India should be easy to purchase, simple to understand and helpful when in need. The inclusions and exclusions should be clearly defined and easy to understand.'
+            },
+
+        ],
+},
+];
+
+export const traveli_types = [{
+    types:
+        [
+            {
+                t_title: 'Travel insurance in India can be classified into the following 4 types,',
+                t_highlighter: 'Domestic Travel insurance',
+                t_details: "A domestic travel insurance plan provides insurance while traveling within the country. It covers medical emergencies, death, disability, loss of baggage, etc."
+            },
+            {
+                t_highlighter: 'International Travel Insurance',
+                t_details: 'An international travel insurance is a consolidated insurance plan for your trip to the foreign lands. It provides a cover for emergency medical expenses that you may need overseas, hijack, loss of important documents like visa or passport, etc.'
+            },
+{
+                t_highlighter: 'Student Travel Insurance',
+                t_details: 'These are the simple travel insurance plans that cover student who wishes to study abroad. These plans can be purchased with minimum paperwork or formalities. The coverage is similar to but not as wide as other types of travel insurance plans. For example – these plans include a cover for medical expenses, loss of important documents like visa or passport, etc.'
+            },
+{
+                t_highlighter: 'Group Travel Insurance Travel Insurance',
+                t_details: 'A group travel insurance plan can be bought especially when you travel along with your friends rather than with your family. A group travel insurance plan costs less as compared to individual plans.'
+            },
+{
+                t_highlighter: 'Senior citizen travel insurance',
+                t_details: 'Besides the usual advantages of purchasing travel insurance, a policy that is directed at senior citizens (generally belonging to the age group of 61-70 years) offers additional coverage against dental treatments/procedures as well as cashless hospitalization.'
+            },
+{
+                t_highlighter: 'Single and multi-trip travel insurance',
+                t_details: ['As the name suggests, a single-trip travel insurance policy retains its validity through the time you are on a trip. It covers both medical as well as non-medical expenses (such as baggage loss, delays in flights, etc.).Multi-trip travel insurance policy, on the other hand, provides extended coverage (lasting usually a year in most cases) so that frequent flyers don’t have to go through the entire process of availing insurance every time they prep for travel.','In conclusion, you should choose a type that best fits your requirements, only after having accounted for what you might need the most over the course of travel.'],
+            },
+
+        ],
+}
+];
+//done
+
+// verified
+export const healthi_about = [
+    {
+        highlighter: "What",
+        question: "is a Health Insurance?",
+        answer_in_steps: ["Health insurance is an insurance that covers the whole or a part of the risk of a person incurring medical expenses, spreading the risk over numerous persons.", "Health insurance can reimburse the insured for expenses incurred from illness or injury, or pay the care provider directly. It is often included in employer benefit packages as a means of enticing quality employees, with premiums partially covered by the employer but often also deducted from employee paychecks."],
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for a Medical Insurance?",
+        description: "The main purpose of Medical insurance is to receive the best medical care without any strain on your finances. Health insurance plans offer protection against high medical costs. It covers hospitalization expenses, day care procedures, domiciliary expenses, and ambulance charges, besides many others.",
+    },
+    {
+        highlighter: "Importance",
+        question: "of having a Health Insurance so Important",
+        description: "You should know the important aspects of having a health insurance policy as,",
+        answer_in_steps: ["It gives you peace of mind.","You get better health facilities because the cost will be covered by the insurance company.","If health insurance comes as a Group Insurance from your employer then you can improve your savings.","Some health insurance companies offer complementary annual health check-ups.","It acts as your saving for the time of distress. You will be paying a premium but the amount of financial help you receive is way more.","Tax Benefit: Buying a health insurance policy will offer you a tax benefit under Section 80D of the Income Tax."]
+    },
+    {
+        highlighter: "Things",
+        question: "to consider before investing in Medical Insurance",
+        answer_in_steps: ["Health insurance can be very costly even for those that have a health insurance plan through their employers. ", "Buying a health plan at an early age has its benefits as you get rid of the waiting period at an early stage of your life when the chances of attracting diseases are less, you earn a good amount of Cumulative Bonus, and you can increase the sum insured over the years. ","It is essential to compare the plans as well as the premium. There are many online aggregators that, help you compare the insurance policies in terms of benefits, features, premiums, maximum returns, etc.; picking a plan without weighing all the options available in the market is like inviting regret. By comparing the plans you can avail all the benefits at a comparatively cheaper premium rate."]
+    },
+    {
+        highlighter: "Coverage",
+        question: "of Critical Illness Health Cover - Medical Insurance",
+        answer_in_steps: ['Cancer','Stroke','Kidney Failure','Paralysis','Coronary Artery Bypass Surgery','First heart attack','Pulmonary Arterial Hypertension','Multiple Sclerosis','Aorta Graft Surgery']
+    },
+    {
+        highlighter: "How",
+        question: "can you create a Health Insurane",
+        description: "Online through insurance companies websites or offline through agents ",
+    },
+    {
+        highlighter: "Eligibility",
+        question: "Criteria for Health insurance?",
+        description: "If we consider the ideal situation there are as such no eligibility factors which are hard and fast but in reality the following two factors slightly affect eligibility. ",
+        answer_in_steps: 
+        ["Minimum Entry Age: The minimum age to avail of the benefits of health insurance for your child under a child plan is usually 16 days to 18 years. Entry age of a policy for adults ranges from 18 up to 65 years. It can also be 70 years and above based on the plan and insurer. ","Pre-Existing Medical Conditions: If you are purchasing health insurance after the age of 45, you may have to go through various medical tests before getting a health cover. If the policyholder is not asked for the medical tests, then he/she has to submit a declaration disclosing his/her pre-existing conditions.  These preconditions or revelations by medical tests determine whether a policy is accessible to a policyholder."]
+    },
+    {
+        highlighter: "Documents",
+        question: "required while making claim",
+        answer_in_steps: ["Duly filled the claim form","Medical Certificate","Patient’s Discharge summary or card (original)","Prescription and cash invoice from pharmacies/hospital","Investigation report","FIR or Medico Legal Certificate (MLC), in case of an accident"]
+    },
+]; 
+
+export const healthi_types = [{
+    types:
+        [
+            {
+                t_highlighter: 'Individual Health Insurance Plan',
+                t_details: ['Individual Health Insurance Plan is a type of health insurance that covers health expenses of an insured individual.',' These policies pay for surgical and hospitalisation expenses of an insured individual till the cover limit is reached.',' The premium for an individual plan is decided on the basis of medical history and the age of the individual buying the plan.']
+            },
+           {
+                t_highlighter: 'Family Floater Health Insurance Plan',
+                t_details: 'If a person wants to buy health insurance for his entire family (spouse, children and parents) in a single plan, then he should go for a Family Floater Policy. Any family member covered under the policy can claim in case of hospitalisation and surgical expenses. Like Individual Health Insurance Plan one has to pay a premium for family floater policy. The premium for family floater policy is determined based on the age of the eldest member under the coverage of the policy.'
+            },
+{
+                t_highlighter: 'Group Health Cover',
+                t_details: 'Group Health Insurance plans are bought by an employer for his employees. The premium in group insurance is lower than individual health insurance policy. Group health plans are usually standardised in nature and offer the same benefits to all employees.'
+            },
+{
+                t_highlighter: 'Senior Citizen Health Insurance',
+                t_details: 'At old age, health issues arise that involve expensive treatments. In order to meet such high medical cost, insurance companies have designed special health insurance plans for senior citizens. These plans provide cover to anyone from the age of 65 and above. Generally, the premium is higher in the case of senior citizen health insurance plan as compared to other policies.'
+            },
+{
+                t_highlighter: 'Critical Illness Health Cover',
+                t_details: 'ritical Illness Policy covers the expenses involved in treating the life-threatening diseases like a tumour, permanent paralysis etc. These policies usually pay a lump sum amount to insured person on the diagnosis of serious diseases covered in the policy document. Unlike other policies, Individual Health Insurance and Family Floater Policy, hospitalisation is not required, only the diagnosis of the disease is enough to claim the benefits.'
+            },
+{
+                t_highlighter: 'Super Top-Up Policy',
+                t_details: ['Super Top-Up Plans offer an additional coverage over the regular policy that can help to increase the amount of sum insured. The Super Top-Up Policy can be used only after the sum insured of one’s regular policy is exhausted.','For example, if a person has a regular health plan of Rs 3 lakh and a Top-Up plan of Rs 5 lakh. If there is a claim for Rs 5 lakh, then the existing medical policy will pay a claim of Rs 3 lakh and remaining claimed amount of Rs 2 lakh will be covered by the Super Top-Up policy.']
+            },
+        ],
+}
+];
+
+export const healthi_FeatFact = [{
+    factors:
+        [
+            {
+		f_title: 'Here is a quick checklist to consider before you finalize your insurance product.',
+                f_details: 'Be sure of the Sum Insured chosen. Think about whether it will be sufficient for you or your family members.'
+            },
+              {
+                f_details: 'Set the right Sum Insured limit for your dependent parents.'
+            },
+              {
+                f_details: 'Choose the plan with the minimum waiting period.'
+            },
+             {
+                f_details: 'Check for the maximum age-renewal.'
+            },
+{
+                f_details: 'Buy health insurance policy from the companies that have a fast claim settlement ratio.'
+            },
+{
+                f_details: 'Choose the insurance company that has the widest network of the hospital on their list.'
+            },
+
+        ],
+},
+];
+// Features Pending
+
+export const motori_about = [
+    {
+        highlighter: "What",
+        question: "is a Motor Insurance?",
+        description: "Motor or Vehicle insurance is the insurance for cars, trucks, motorcycles, and other road vehicles. Its primary use is to provide financial protection against physical damage or bodily injury resulting from traffic collisions and against liability that could also arise from incidents in a vehicle."
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for a Motor Insurance?",
+        description: "Be it damage or loss to insured vehicle or personal accident cover, the benefits are numerous. If you own a vehicle, car or bike, it's important to take motor insurance. ",
+    },
+    {
+        highlighter: "Things",
+        question: "to consider before investing in Motor Insurance",
+        answer_in_steps: ["Choose Comprehensive Cover over Third-party","Consider the Reputation of the Insurer","Consider Add-ons for Extra Coverage", "Consider the Premium Amount","The coverage may not be enough in case of serious accidents. Third party vehicle insurance won't be of help in case of theft or damage due to fire. "]
+    },
+    {
+        highlighter: "Coverage",
+        question: "of Motor Insurance",
+        answer_in_steps: ["Damage to the insured vehicle due to accident, riots, burglary, thefts, terrorism, natural calamities and man-made calamities like fire, explosion, flood, storm, earthquake","Third party legal liability will cover accidental death and injury to the third party, along with any damage done to third party property","Under personal accident coverage, the insurance company bears the cost of any medical treatment of the driver needed after any eventuality that occurred while driving"]
+    },
+    {
+        highlighter: "Exclusions",
+        question: "in Motor Insurance (Things which wont be covered)",
+        answer_in_steps: ["Normal wear and tear","Damage due to malicious activity","Damage by the person driving the vehicle without a license","Mechanical/electrical breakdown","Consequential loss","Damage occurred outside geographical boundaries"]
+    },
+
+    {
+        highlighter: "Types",
+        question: "of Insurance Insurance",
+        answer_in_steps: ["Third Party Insurance: This type of automobile insurance covers third-party liabilities. The expenses of any unintentional damage caused to a third party or their property due to your insured vehicle can be covered with third party insurance. According to law, it is mandatory to give compensation to the third- party in case of accidents causing serious injuries, disability or death of the person or damages to their property.","Comprehensive Insurance: Comprehensive motor insurance covers you and your vehicle against any unforeseen damage to your vehicle or a third-party and their property. It also covers death/disability of the driver, owner, and passengers due to an accident by the insured vehicle."]
+    },
+    {
+        highlighter: "How",
+        question: "can you create a Motor Insurane",
+        description: "Online through insurance companies websites or offline through agents. ",
+    },
+    {
+        highlighter: "Eligibility",
+        question: "Criteria for Motor insurance?",
+        description: "In India, a motor insurance can be bought for private cars, two wheelers and commercial vehicles. To be eligible to buy a motor insurance, you must own a car, can be old or new, should be above 18 years of age, should be a citizen of India and should possess the RC of the car.",
+    },
+    {
+        highlighter: "Documents",
+        question: "required to open a Motor Insurance",
+        description: "Offline Priocedure : These are the documents required to open a offline Motor Insurance Policy",
+        answer_in_steps: ["Passport size photograph","Driving license or PAN card","Proof of permanent residence","Registration certificate of the car"]
+    },
+    {
+        highlighter: "Documents",
+        question: "required while making claim",
+        answer_in_steps: ["Duly filled in claim form","Driving license","Registration certificate","Police report (in case of an accident)","Non traceable certificate issued by the police (in case of theft)","Original repair estimate bill (in case cashless service is not opted for)"]
+    },
+]; 
+
+export const motori_types = [{
+    types:
+        [
+            {
+                t_title: 'Motor insurance in India can be broadly classified into the following 3 types,',
+                t_highlighter: 'Private Car Motor Insurance Policy',
+                t_details: 'This is motor insurance that needs to be taken for any private car owned by an individual and is mandated by the Government of India. It covers the vehicle for damages against accidents, fire, natural disasters, theft among others and also covers for any injury to the owner. It also covers any damages and injuries caused to the third party.'
+            },
+            {
+                t_highlighter: 'Two-Wheeler Insurance Policy',
+                t_details: 'This insurance policy covers two-wheelers like a scooter or a bike and is mandated by the Government of India. The two-wheeler is covered against damages from accidents, disasters, fire, theft, etc. as well as any damages and injuries to the third-party. It also offers a mandatory personal accident cover for the owner rider and can be taken for passengers too.'
+            },
+  {
+                t_highlighter: 'Commercial Vehicle Insurance Policy',
+                t_details: 'This insurance covers all vehicles that are not used for personal use. his type of insurance covers all those vehicles which are not used for personal purpose. Trucks, buses, heavy commercial vehicles, light commercial vehicles, multi-utility vehicles, agricultural vehicles, taxi/cab, ambulances, auto-rickshaw etc. are some vehicles that are covered under this insurance.'
+            },
+        ],
+}
+];
+
+// Features pending
 
 export const htoba_about = [];
 
 export const fd_about = [];
 
-export const healthi_about = [];
-
 export const mobilei_about = [];
 
-export const motori_about = [];
-
-export const traveli_about = [];
 
 export const stocks_prosncons = [
     {

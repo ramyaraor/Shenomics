@@ -28,11 +28,11 @@ export default function MultiTab_Lifei() {
                             about_data={lifei_about} />
                     </TabPanel>
                     <TabPanel>
-                    <FF featfact_data={lifei_FeatFact}
+                        <FF featfact_data={lifei_FeatFact}
                             name="Life Insurance Policy" />
                     </TabPanel>
                     <TabPanel>
-                    <FF featfact_data={lifei_types}
+                        <FF featfact_data={lifei_types}
                             name="Life Insurance Policy" />
                     </TabPanel>
                 </Tabs>

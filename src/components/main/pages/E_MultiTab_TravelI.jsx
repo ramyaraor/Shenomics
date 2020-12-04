@@ -1,19 +1,19 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { traveli_about  } from '../../../mock_data/data.jsx';
+import FF from './components/0_FeaturesFactors';
+import Types from './components/0_Types';
+import { traveli_about, traveli_FeatFact, traveli_types } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About", "Features & Factors", "Calculate"];
+const switch_panel = ["About", "Features & Factors", "Types"];
 
 export default function MultiTab_HealthI() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
-                <PageHeader title="How to open a bank account" subTitle="Type: Saving" />
+                <PageHeader title="Travel Insurance" subTitle="your travel buddy" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -25,10 +25,16 @@ export default function MultiTab_HealthI() {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={traveli_about} />
                     </TabPanel>
                     <TabPanel>
+                        <FF featfact_data={traveli_FeatFact}
+                            name="Travel Insurance" />
+                    </TabPanel>
+                    <TabPanel>
+                        <Types featfact_data={traveli_types}
+                            name="Travel Insurance" />
                     </TabPanel>
                 </Tabs>
             </Box>

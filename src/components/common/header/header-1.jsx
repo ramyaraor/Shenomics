@@ -83,7 +83,7 @@ class HeaderOne extends Component {
                                 <span className="sr-only">Toggle mobile menu</span>
                                 <i className="icon-bars"></i>
                             </button>
-                            <Logo logo="logo.png"/>
+                            {/* <Logo logo="logo.png"/> */}
                             <MainMenu/>
                         </div>
                         <div className="header-right">

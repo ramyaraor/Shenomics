@@ -94,9 +94,11 @@ import MultiTab_Mobilei from './components/main/pages/E_MultiTab_Mobilei';
 
 // F
 import MultiTab_MutualFunds from './components/main/pages/B_MultiTab_MF';
+import MultiTab_Stocks from './components/main/pages/F_MultiTab_Stocks';
 
 import FAQ from './components/main/pages/faq';
 import ComingSoon from './components/main/pages/coming-soon';
+import PPFCalc from './components/main/pages/ppf-calc'
 
 // Blogs
 import classic from './components/main/blog/classic';
@@ -257,6 +259,11 @@ export class Root extends Component {
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/traveli`} component={ MultiTab_Traveli }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/motori`} component={ MultiTab_Motori  }/>
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/mobilei`} component={ MultiTab_Mobilei }/>
+
+                                <Route exact path={ `${process.env.PUBLIC_URL}/calculate/ppf`} component={ PPFCalc }/>
+
+                                {/* <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds }/> */}
+                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks }/>
 
 
                                 {/* Product Pages */}

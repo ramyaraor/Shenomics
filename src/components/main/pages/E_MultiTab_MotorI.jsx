@@ -13,8 +13,7 @@ export default function MultiTab_HealthI() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
-                <PageHeader title="How to open a bank account" subTitle="Type: Saving" />
+                <PageHeader title="Motor Insurance" subTitle="a must need vehicle insurance" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -28,6 +27,10 @@ export default function MultiTab_HealthI() {
                     <TabPanel>
                         <WWWH
                             about_data={motori_about} />
+                    </TabPanel>
+                    <TabPanel>
+                        {/* <Types featfact_data={motori_types}
+                            name="Motor Insurance Policy" /> */}
                     </TabPanel>
                     <TabPanel>
                         {/* <Types featfact_data={motori_types}

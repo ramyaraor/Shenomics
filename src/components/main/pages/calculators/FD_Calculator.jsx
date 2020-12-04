@@ -54,7 +54,6 @@ export default function Example() {
                     {/* <Text wordBreak="normal"> Monthly Invstment </Text> */}
                     <Heading level={5}> Time Period </Heading>
                     <TextInput
-                        plain
                         size="small"
                         placeholder="type here"
                         value={tpvalue}

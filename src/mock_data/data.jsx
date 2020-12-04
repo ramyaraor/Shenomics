@@ -1854,27 +1854,27 @@ export const lifei_types = [{
                 t_highlighter: 'Unit linked insurance plans',
                 t_details: 'ULIPs give you the triple advantage of insurance, wealth creation and tax-saving investment. In ULIPs the money that you pay as premium is partly invested on funds and partly on risk cover. You can choose the funds to invest depending upon your risk appetite and investment horizon. '
             },
-{
+            {
                 t_highlighter: 'Endowment plans',
                 t_details: 'Similar to a ULIP, endowment plans are types of life insurance that offers a mix of insurance coverage and investment opportunity. Sum assured is paid to the nominee or family in case of death or sum assured amount plus accumulated bonus in case the insured outlives the policy term.'
             },
-{
+            {
                 t_highlighter: 'Money back policy',
                 t_details: 'As the term suggests, in this type of life insurance policy the insured receives a specified sum in intervals during the policy term as well as sum assured amount on death or on maturity. Investors also get accrued bonuses on maturity.'
             },
-{
+            {
                 t_highlighter: 'Whole life insurance',
                 t_details: 'A whole life insurance covers the insured during the entire lifetime of the individual or in some cases up to 100 years. Sum assured is paid to nominee on death of the policy holder. In the rare event that the policyholder lives more than 100 years, the maturity amount is paid to the insured.'
             },
-{
+            {
                 t_highlighter: 'Child plan',
                 t_details: 'A child insurance plan helps to build capital for important events in a child’s life such as higher education, overseas studies, marriage, etc. Most child plans provide one time pay-out or annual payments after the child reaches 18 years of age. In case the parent passes away during the policy term, payment is made to the child or family. Some insurance companies waive off the premiums in case of death of the policyholder and make the payment after maturity period.'
             },
-{
+            {
                 t_highlighter: 'Retirement plan',
                 t_details: 'This type of insurance plan helps you build a substantial amount of capital to live a worry-free retirement life. You can opt for annual payments or a single pay-out after the age of 60 years. In case of the death of the insured, payment is made to the nominee either based on coverage, fund value or 105% of premiums paid. '
             },
-,
+            ,
 
         ],
 }
@@ -1953,21 +1953,21 @@ export const traveli_about = [
         highlighter: "Coverage",
         question: "of travel insurance?",
         description: "The coverage offered by insurer varies for different providers. Following are the most common inclusions under travel insurance policy",
-        answer_in_steps: ["Loss of baggage and personal documents","Loss of passport","Emergency medical expenses","Repatriation of human remains","Hospital cash allowance","Accidental death or permanent total disability","Hijack distress allowance","Compassionate visit of relatives","Personal liabilities"," in case of injury or damage to third party","Delayed trip and missed flight connection"]
+        answer_in_steps: ["Loss of baggage and personal documents", "Loss of passport", "Emergency medical expenses", "Repatriation of human remains", "Hospital cash allowance", "Accidental death or permanent total disability", "Hijack distress allowance", "Compassionate visit of relatives", "Personal liabilities", " in case of injury or damage to third party", "Delayed trip and missed flight connection"]
     },
     {
         highlighter: "Eligibility",
         question: "Criteria for travel insurance?",
         description: "Travel insurance has different types of plans under its umbrella, so eligibility criteria and age limit will also differ from policy to policy. Let’s understand this.",
-        answer_in_steps: ["For Family travel insurance plan - It covers two adults up to the age of 60 years of age and their two children up to 21 years of age.","For Student travel insurance plan - Students between the age of 16 and 40 can buy this plan who are studying abroad for their higher education.","Senior citizen travel insurance plan-This plan is for senior citizens up to 85 years of age.","Schengen travel insurance plan- To be eligible for Schengen travel insurance, adults should be up to the age of 70 years and infants must be older than 90 days.","International travel insurance - It offers coverage for two adults who should be up to the age of 60 and two children up to 21 years."]
+        answer_in_steps: ["For Family travel insurance plan - It covers two adults up to the age of 60 years of age and their two children up to 21 years of age.", "For Student travel insurance plan - Students between the age of 16 and 40 can buy this plan who are studying abroad for their higher education.", "Senior citizen travel insurance plan-This plan is for senior citizens up to 85 years of age.", "Schengen travel insurance plan- To be eligible for Schengen travel insurance, adults should be up to the age of 70 years and infants must be older than 90 days.", "International travel insurance - It offers coverage for two adults who should be up to the age of 60 and two children up to 21 years."]
     },
     {
         highlighter: "Documents",
         question: "required for Travel Insurance Claim:",
         description: "you might require one or more document listed below depending on the claim type",
-        answer_in_steps: ["Identification - Some insurance companies might ask you to submit some kind of identification document such as your passport copy or Aadhaar copy.","Trip tickets -In case of international travel insurance, you might have to submit flight (other travel) tickets. Such kind of documentation comes in handy in case of claims related to trip delay, trip cancellation, etc.","Cancellation -If there’s a trip cancellation related to a medical issue, the insurance company might need a doctor’s statement stating the same."," Such type of documentation becomes crucial in case of baggage delay/loss. You need to get the appropriate correspondence from the airport authorities that verifies your claim. ","Airport correspondence - Such type of documentation becomes crucial in case of baggage delay/loss. You need to get the appropriate correspondence from the airport authorities that verifies your claim.","FIR -A First Information Report (FIR) is required for claims related to theft of baggage. A detailed report needs to be fetched from the appropriate police officials.","Loss of passport -If you lose your passport on your foreign trip, you need to submit a photocopy of the document along with the claim form.","Hospital bill -In case of an unfortunate event of an accident, you need to submit the relevant hospital bills. This is assuming you went for a reimbursement claim and not a cashless one.","Discharge card - In case you have a prolonged stay at a hospital, you need to submit a discharge card from the hospital where you were treated. Again, this is not applicable in case of cashless claims."]
+        answer_in_steps: ["Identification - Some insurance companies might ask you to submit some kind of identification document such as your passport copy or Aadhaar copy.", "Trip tickets -In case of international travel insurance, you might have to submit flight (other travel) tickets. Such kind of documentation comes in handy in case of claims related to trip delay, trip cancellation, etc.", "Cancellation -If there’s a trip cancellation related to a medical issue, the insurance company might need a doctor’s statement stating the same.", " Such type of documentation becomes crucial in case of baggage delay/loss. You need to get the appropriate correspondence from the airport authorities that verifies your claim. ", "Airport correspondence - Such type of documentation becomes crucial in case of baggage delay/loss. You need to get the appropriate correspondence from the airport authorities that verifies your claim.", "FIR -A First Information Report (FIR) is required for claims related to theft of baggage. A detailed report needs to be fetched from the appropriate police officials.", "Loss of passport -If you lose your passport on your foreign trip, you need to submit a photocopy of the document along with the claim form.", "Hospital bill -In case of an unfortunate event of an accident, you need to submit the relevant hospital bills. This is assuming you went for a reimbursement claim and not a cashless one.", "Discharge card - In case you have a prolonged stay at a hospital, you need to submit a discharge card from the hospital where you were treated. Again, this is not applicable in case of cashless claims."]
     },
-]; 
+];
 
 export const traveli_FeatFact = [{
     features:
@@ -2017,21 +2017,21 @@ export const traveli_types = [{
                 t_highlighter: 'International Travel Insurance',
                 t_details: 'An international travel insurance is a consolidated insurance plan for your trip to the foreign lands. It provides a cover for emergency medical expenses that you may need overseas, hijack, loss of important documents like visa or passport, etc.'
             },
-{
+            {
                 t_highlighter: 'Student Travel Insurance',
                 t_details: 'These are the simple travel insurance plans that cover student who wishes to study abroad. These plans can be purchased with minimum paperwork or formalities. The coverage is similar to but not as wide as other types of travel insurance plans. For example – these plans include a cover for medical expenses, loss of important documents like visa or passport, etc.'
             },
-{
+            {
                 t_highlighter: 'Group Travel Insurance Travel Insurance',
                 t_details: 'A group travel insurance plan can be bought especially when you travel along with your friends rather than with your family. A group travel insurance plan costs less as compared to individual plans.'
             },
-{
+            {
                 t_highlighter: 'Senior citizen travel insurance',
                 t_details: 'Besides the usual advantages of purchasing travel insurance, a policy that is directed at senior citizens (generally belonging to the age group of 61-70 years) offers additional coverage against dental treatments/procedures as well as cashless hospitalization.'
             },
-{
+            {
                 t_highlighter: 'Single and multi-trip travel insurance',
-                t_details: ['As the name suggests, a single-trip travel insurance policy retains its validity through the time you are on a trip. It covers both medical as well as non-medical expenses (such as baggage loss, delays in flights, etc.).Multi-trip travel insurance policy, on the other hand, provides extended coverage (lasting usually a year in most cases) so that frequent flyers don’t have to go through the entire process of availing insurance every time they prep for travel.','In conclusion, you should choose a type that best fits your requirements, only after having accounted for what you might need the most over the course of travel.'],
+                t_details: ['As the name suggests, a single-trip travel insurance policy retains its validity through the time you are on a trip. It covers both medical as well as non-medical expenses (such as baggage loss, delays in flights, etc.).Multi-trip travel insurance policy, on the other hand, provides extended coverage (lasting usually a year in most cases) so that frequent flyers don’t have to go through the entire process of availing insurance every time they prep for travel.', 'In conclusion, you should choose a type that best fits your requirements, only after having accounted for what you might need the most over the course of travel.'],
             },
 
         ],
@@ -2055,17 +2055,17 @@ export const healthi_about = [
         highlighter: "Importance",
         question: "of having a Health Insurance so Important",
         description: "You should know the important aspects of having a health insurance policy as,",
-        answer_in_steps: ["It gives you peace of mind.","You get better health facilities because the cost will be covered by the insurance company.","If health insurance comes as a Group Insurance from your employer then you can improve your savings.","Some health insurance companies offer complementary annual health check-ups.","It acts as your saving for the time of distress. You will be paying a premium but the amount of financial help you receive is way more.","Tax Benefit: Buying a health insurance policy will offer you a tax benefit under Section 80D of the Income Tax."]
+        answer_in_steps: ["It gives you peace of mind.", "You get better health facilities because the cost will be covered by the insurance company.", "If health insurance comes as a Group Insurance from your employer then you can improve your savings.", "Some health insurance companies offer complementary annual health check-ups.", "It acts as your saving for the time of distress. You will be paying a premium but the amount of financial help you receive is way more.", "Tax Benefit: Buying a health insurance policy will offer you a tax benefit under Section 80D of the Income Tax."]
     },
     {
         highlighter: "Things",
         question: "to consider before investing in Medical Insurance",
-        answer_in_steps: ["Health insurance can be very costly even for those that have a health insurance plan through their employers. ", "Buying a health plan at an early age has its benefits as you get rid of the waiting period at an early stage of your life when the chances of attracting diseases are less, you earn a good amount of Cumulative Bonus, and you can increase the sum insured over the years. ","It is essential to compare the plans as well as the premium. There are many online aggregators that, help you compare the insurance policies in terms of benefits, features, premiums, maximum returns, etc.; picking a plan without weighing all the options available in the market is like inviting regret. By comparing the plans you can avail all the benefits at a comparatively cheaper premium rate."]
+        answer_in_steps: ["Health insurance can be very costly even for those that have a health insurance plan through their employers. ", "Buying a health plan at an early age has its benefits as you get rid of the waiting period at an early stage of your life when the chances of attracting diseases are less, you earn a good amount of Cumulative Bonus, and you can increase the sum insured over the years. ", "It is essential to compare the plans as well as the premium. There are many online aggregators that, help you compare the insurance policies in terms of benefits, features, premiums, maximum returns, etc.; picking a plan without weighing all the options available in the market is like inviting regret. By comparing the plans you can avail all the benefits at a comparatively cheaper premium rate."]
     },
     {
         highlighter: "Coverage",
         question: "of Critical Illness Health Cover - Medical Insurance",
-        answer_in_steps: ['Cancer','Stroke','Kidney Failure','Paralysis','Coronary Artery Bypass Surgery','First heart attack','Pulmonary Arterial Hypertension','Multiple Sclerosis','Aorta Graft Surgery']
+        answer_in_steps: ['Cancer', 'Stroke', 'Kidney Failure', 'Paralysis', 'Coronary Artery Bypass Surgery', 'First heart attack', 'Pulmonary Arterial Hypertension', 'Multiple Sclerosis', 'Aorta Graft Surgery']
     },
     {
         highlighter: "How",
@@ -2076,74 +2076,122 @@ export const healthi_about = [
         highlighter: "Eligibility",
         question: "Criteria for Health insurance?",
         description: "If we consider the ideal situation there are as such no eligibility factors which are hard and fast but in reality the following two factors slightly affect eligibility. ",
-        answer_in_steps: 
-        ["Minimum Entry Age: The minimum age to avail of the benefits of health insurance for your child under a child plan is usually 16 days to 18 years. Entry age of a policy for adults ranges from 18 up to 65 years. It can also be 70 years and above based on the plan and insurer. ","Pre-Existing Medical Conditions: If you are purchasing health insurance after the age of 45, you may have to go through various medical tests before getting a health cover. If the policyholder is not asked for the medical tests, then he/she has to submit a declaration disclosing his/her pre-existing conditions.  These preconditions or revelations by medical tests determine whether a policy is accessible to a policyholder."]
+        answer_in_steps:
+            ["Minimum Entry Age: The minimum age to avail of the benefits of health insurance for your child under a child plan is usually 16 days to 18 years. Entry age of a policy for adults ranges from 18 up to 65 years. It can also be 70 years and above based on the plan and insurer. ", "Pre-Existing Medical Conditions: If you are purchasing health insurance after the age of 45, you may have to go through various medical tests before getting a health cover. If the policyholder is not asked for the medical tests, then he/she has to submit a declaration disclosing his/her pre-existing conditions.  These preconditions or revelations by medical tests determine whether a policy is accessible to a policyholder."]
     },
     {
         highlighter: "Documents",
         question: "required while making claim",
-        answer_in_steps: ["Duly filled the claim form","Medical Certificate","Patient’s Discharge summary or card (original)","Prescription and cash invoice from pharmacies/hospital","Investigation report","FIR or Medico Legal Certificate (MLC), in case of an accident"]
+        answer_in_steps: ["Duly filled the claim form", "Medical Certificate", "Patient’s Discharge summary or card (original)", "Prescription and cash invoice from pharmacies/hospital", "Investigation report", "FIR or Medico Legal Certificate (MLC), in case of an accident"]
     },
-]; 
+];
 
 export const healthi_types = [{
     types:
         [
             {
                 t_highlighter: 'Individual Health Insurance Plan',
-                t_details: ['Individual Health Insurance Plan is a type of health insurance that covers health expenses of an insured individual.',' These policies pay for surgical and hospitalisation expenses of an insured individual till the cover limit is reached.',' The premium for an individual plan is decided on the basis of medical history and the age of the individual buying the plan.']
+                t_details: ['Individual Health Insurance Plan is a type of health insurance that covers health expenses of an insured individual.', ' These policies pay for surgical and hospitalisation expenses of an insured individual till the cover limit is reached.', ' The premium for an individual plan is decided on the basis of medical history and the age of the individual buying the plan.']
             },
-           {
+            {
                 t_highlighter: 'Family Floater Health Insurance Plan',
                 t_details: 'If a person wants to buy health insurance for his entire family (spouse, children and parents) in a single plan, then he should go for a Family Floater Policy. Any family member covered under the policy can claim in case of hospitalisation and surgical expenses. Like Individual Health Insurance Plan one has to pay a premium for family floater policy. The premium for family floater policy is determined based on the age of the eldest member under the coverage of the policy.'
             },
-{
+            {
                 t_highlighter: 'Group Health Cover',
                 t_details: 'Group Health Insurance plans are bought by an employer for his employees. The premium in group insurance is lower than individual health insurance policy. Group health plans are usually standardised in nature and offer the same benefits to all employees.'
             },
-{
+            {
                 t_highlighter: 'Senior Citizen Health Insurance',
                 t_details: 'At old age, health issues arise that involve expensive treatments. In order to meet such high medical cost, insurance companies have designed special health insurance plans for senior citizens. These plans provide cover to anyone from the age of 65 and above. Generally, the premium is higher in the case of senior citizen health insurance plan as compared to other policies.'
             },
-{
+            {
                 t_highlighter: 'Critical Illness Health Cover',
                 t_details: 'ritical Illness Policy covers the expenses involved in treating the life-threatening diseases like a tumour, permanent paralysis etc. These policies usually pay a lump sum amount to insured person on the diagnosis of serious diseases covered in the policy document. Unlike other policies, Individual Health Insurance and Family Floater Policy, hospitalisation is not required, only the diagnosis of the disease is enough to claim the benefits.'
             },
-{
+            {
                 t_highlighter: 'Super Top-Up Policy',
-                t_details: ['Super Top-Up Plans offer an additional coverage over the regular policy that can help to increase the amount of sum insured. The Super Top-Up Policy can be used only after the sum insured of one’s regular policy is exhausted.','For example, if a person has a regular health plan of Rs 3 lakh and a Top-Up plan of Rs 5 lakh. If there is a claim for Rs 5 lakh, then the existing medical policy will pay a claim of Rs 3 lakh and remaining claimed amount of Rs 2 lakh will be covered by the Super Top-Up policy.']
+                t_details: ['Super Top-Up Plans offer an additional coverage over the regular policy that can help to increase the amount of sum insured. The Super Top-Up Policy can be used only after the sum insured of one’s regular policy is exhausted.', 'For example, if a person has a regular health plan of Rs 3 lakh and a Top-Up plan of Rs 5 lakh. If there is a claim for Rs 5 lakh, then the existing medical policy will pay a claim of Rs 3 lakh and remaining claimed amount of Rs 2 lakh will be covered by the Super Top-Up policy.']
+            },
+            {
+                t_highlighter: 'Maternity Health Insurance ',
+                t_details: ['These policies cover medical expenses during pre-natal, post-natal and delivery stages. It covers both the mother as well as her newborn.']
             },
         ],
 }
 ];
 
 export const healthi_FeatFact = [{
+    features:
+        [
+            {
+                f_title: 'Features differ according to the type of policy you choose, some of the features commonly offered in a health insurance policy are listed below. ',
+                f_highlighter: 'Cashless treatment',
+                f_details: 'When you possess insurance, you become eligible for cashless treatments at one of the various hospital networks your insurer has collaborated with.',
+            },
+            {
+                f_highlighter: 'Pre & post hospitalization cost coverage',
+                f_details: 'Health insurance policies provide coverage for pre & post hospitalization expenses for a specific number of days. Learn that the number of days covered depends on the type of plan purchased. ​',
+            },
+            {
+                f_highlighter: 'Ambulance expenses',
+                f_details: 'One of the benefits of having health insurance by side is that it covers you for ambulance expenses incurred on the transportation of insured. Thus, the need for arranging a vehicle during an emergency situation gets eliminated.',
+            },
+            {
+                f_highlighter: 'No Claim Bonus',
+                f_details: 'No claim bonus or NCB is a health insurance element paid to the insurer if he or she does not file any claim for any treatment in a previous year. ',
+            },
+            {
+                f_highlighter: 'Medical Checkup',
+                f_details: 'When you choose health insurance, as per your plan type, you become eligible for health checkups. Note that free health checkups are also provided by some insurers on the basis of your previous NCBs.',
+            },
+            {
+                f_highlighter: 'Room rent',
+                f_details: 'Most insurance policies provide coverage for hospital room expenses based on the premium paid by the insured individual',
+            },
+            {
+                f_highlighter: 'Alternative treatment',
+                f_details: 'Many insurance companies provide coverage for alternative treatment such as Ayurveda, Homeopathic, Yoga and others. On buying a policy that covers this element, you will be able to make the most of the offered treatment without bearing expenses on your own.',
+            },
+            {
+                f_highlighter: 'Organ donor expenses',
+                f_details: 'A health insurance policy helps you secure from the worry of medical expenses that come with the procedure of undergoing organ transplant surgery. If not a regular part of your basic health insurance, this element may be offered to you as an add-on benefit. ',
+            },
+            {
+                f_highlighter: 'Domiciliary treatment',
+                f_details: 'If your policy provides domiciliary treatment, you would be covered for availing treatment at home under medical supervision. ',
+            },
+            {
+                f_highlighter: 'Daily hospital cash allowance',
+                f_details: 'This daily cash allowance feature is one of the hidden benefits of health insurance (if featured in the policy) that lets you take care of your additional expenses like food, travel and others during hospitalization.',
+            },
+        ],
     factors:
         [
             {
-		f_title: 'Here is a quick checklist to consider before you finalize your insurance product.',
+                f_title: 'Here is a quick checklist to consider before you finalize your insurance product.',
                 f_details: 'Be sure of the Sum Insured chosen. Think about whether it will be sufficient for you or your family members.'
             },
-              {
+            {
                 f_details: 'Set the right Sum Insured limit for your dependent parents.'
             },
-              {
+            {
                 f_details: 'Choose the plan with the minimum waiting period.'
             },
-             {
+            {
                 f_details: 'Check for the maximum age-renewal.'
             },
-{
+            {
                 f_details: 'Buy health insurance policy from the companies that have a fast claim settlement ratio.'
             },
-{
+            {
                 f_details: 'Choose the insurance company that has the widest network of the hospital on their list.'
             },
 
         ],
 },
 ];
-// Features Pending
+
 
 export const motori_about = [
     {
@@ -2159,23 +2207,23 @@ export const motori_about = [
     {
         highlighter: "Things",
         question: "to consider before investing in Motor Insurance",
-        answer_in_steps: ["Choose Comprehensive Cover over Third-party","Consider the Reputation of the Insurer","Consider Add-ons for Extra Coverage", "Consider the Premium Amount","The coverage may not be enough in case of serious accidents. Third party vehicle insurance won't be of help in case of theft or damage due to fire. "]
+        answer_in_steps: ["Choose Comprehensive Cover over Third-party", "Consider the Reputation of the Insurer", "Consider Add-ons for Extra Coverage", "Consider the Premium Amount", "The coverage may not be enough in case of serious accidents. Third party vehicle insurance won't be of help in case of theft or damage due to fire. "]
     },
     {
         highlighter: "Coverage",
         question: "of Motor Insurance",
-        answer_in_steps: ["Damage to the insured vehicle due to accident, riots, burglary, thefts, terrorism, natural calamities and man-made calamities like fire, explosion, flood, storm, earthquake","Third party legal liability will cover accidental death and injury to the third party, along with any damage done to third party property","Under personal accident coverage, the insurance company bears the cost of any medical treatment of the driver needed after any eventuality that occurred while driving"]
+        answer_in_steps: ["Damage to the insured vehicle due to accident, riots, burglary, thefts, terrorism, natural calamities and man-made calamities like fire, explosion, flood, storm, earthquake", "Third party legal liability will cover accidental death and injury to the third party, along with any damage done to third party property", "Under personal accident coverage, the insurance company bears the cost of any medical treatment of the driver needed after any eventuality that occurred while driving"]
     },
     {
         highlighter: "Exclusions",
-        question: "in Motor Insurance (Things which wont be covered)",
-        answer_in_steps: ["Normal wear and tear","Damage due to malicious activity","Damage by the person driving the vehicle without a license","Mechanical/electrical breakdown","Consequential loss","Damage occurred outside geographical boundaries"]
+        question: "under Motor Insurance (Things which wont be covered)",
+        answer_in_steps: ["Normal wear and tear", "Damage due to malicious activity", "Damage by the person driving the vehicle without a license", "Mechanical/electrical breakdown", "Consequential loss", "Damage occurred outside geographical boundaries"]
     },
 
     {
         highlighter: "Types",
-        question: "of Insurance Insurance",
-        answer_in_steps: ["Third Party Insurance: This type of automobile insurance covers third-party liabilities. The expenses of any unintentional damage caused to a third party or their property due to your insured vehicle can be covered with third party insurance. According to law, it is mandatory to give compensation to the third- party in case of accidents causing serious injuries, disability or death of the person or damages to their property.","Comprehensive Insurance: Comprehensive motor insurance covers you and your vehicle against any unforeseen damage to your vehicle or a third-party and their property. It also covers death/disability of the driver, owner, and passengers due to an accident by the insured vehicle."]
+        question: "of Insurance coverage",
+        answer_in_steps: ["Third Party Insurance: This type of automobile insurance covers third-party liabilities. The expenses of any unintentional damage caused to a third party or their property due to your insured vehicle can be covered with third party insurance. According to law, it is mandatory to give compensation to the third- party in case of accidents causing serious injuries, disability or death of the person or damages to their property.", "Comprehensive Insurance: Comprehensive motor insurance covers you and your vehicle against any unforeseen damage to your vehicle or a third-party and their property. It also covers death/disability of the driver, owner, and passengers due to an accident by the insured vehicle."]
     },
     {
         highlighter: "How",
@@ -2189,16 +2237,16 @@ export const motori_about = [
     },
     {
         highlighter: "Documents",
-        question: "required to open a Motor Insurance",
-        description: "Offline Priocedure : These are the documents required to open a offline Motor Insurance Policy",
-        answer_in_steps: ["Passport size photograph","Driving license or PAN card","Proof of permanent residence","Registration certificate of the car"]
+        question: "required to buy a Motor Insurance",
+        description: "Offline Procedure : These are the documents required to open a offline Motor Insurance Policy",
+        answer_in_steps: ["Passport size photograph", "Driving license or PAN card", "Proof of permanent residence", "Registration certificate of the car"]
     },
     {
         highlighter: "Documents",
         question: "required while making claim",
-        answer_in_steps: ["Duly filled in claim form","Driving license","Registration certificate","Police report (in case of an accident)","Non traceable certificate issued by the police (in case of theft)","Original repair estimate bill (in case cashless service is not opted for)"]
+        answer_in_steps: ["Duly filled in claim form", "Driving license", "Registration certificate", "Police report (in case of an accident)", "Non traceable certificate issued by the police (in case of theft)", "Original repair estimate bill (in case cashless service is not opted for)"]
     },
-]; 
+];
 
 export const motori_types = [{
     types:
@@ -2212,7 +2260,7 @@ export const motori_types = [{
                 t_highlighter: 'Two-Wheeler Insurance Policy',
                 t_details: 'This insurance policy covers two-wheelers like a scooter or a bike and is mandated by the Government of India. The two-wheeler is covered against damages from accidents, disasters, fire, theft, etc. as well as any damages and injuries to the third-party. It also offers a mandatory personal accident cover for the owner rider and can be taken for passengers too.'
             },
-  {
+            {
                 t_highlighter: 'Commercial Vehicle Insurance Policy',
                 t_details: 'This insurance covers all vehicles that are not used for personal use. his type of insurance covers all those vehicles which are not used for personal purpose. Trucks, buses, heavy commercial vehicles, light commercial vehicles, multi-utility vehicles, agricultural vehicles, taxi/cab, ambulances, auto-rickshaw etc. are some vehicles that are covered under this insurance.'
             },
@@ -2220,13 +2268,106 @@ export const motori_types = [{
 }
 ];
 
+export const motori_FeatFact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Coverage against accident',
+                f_details: 'A motor insurance can give you a coverage against damage happened to your vehicle due to some accidents. You can claim the expenses and save more money.'
+            },
+            {
+                f_highlighter: 'Coverage against natural disaster',
+                f_details: 'A sudden huge flood can damage your vehicle which will cause you to incur a huge expense. With the motor insurance, you can save few bucks on vehicle repairs.'
+            },
+            {
+                f_highlighter: 'Legal protection',
+                f_details: 'As having no motor insurance is a violation of traffic laws, it can lead to paying penalties. Hence, it’s important you renew your insurance once it gets expired and also Helps you to avoid any traffic fines and other legalities that you would otherwise need to bear.'
+            },
+            {
+                f_highlighter: 'Death Benefits',
+                f_details: 'As third-party insurance is mandatory, the motor insurance can benefit the survivors when an accident results in death.'
+            },
+            {
+                f_highlighter: 'No Claim Bonus',
+                f_details: 'If you have not made any claims during the policy term, you are eligible for No Claim Bonus upon renewal of the policy. However, you may need to fulfil certain terms and conditions.'
+            },
+            {
+                f_highlighter: 'Meets All Third-Party Liability',
+                f_details: 'If you injure a person or damage someone’s property during a vehicular accident, the insurance policy helps you meet the monetary losses, effectively.'
+            },
+
+            {
+                f_highlighter: 'Theft/loss cover',
+                f_details: 'If your vehicle is stolen, your insurance policy will help you reclaim a portion of the car/bike’s on-road price. You can expect similar assistance if your vehicle is damaged beyond repair due to accidents.'
+            },
+
+        ],
+},
+];
+
+//editing
+
+export const mobilei_about = [
+    {
+        highlighter: "What",
+        question: "is a Mobile Insurance?",
+        description: "Mobile phones are arguably our most important possession. When a costly phone is lost, the loss is huge. To overcome such issues, companies are now offering mobile insurance in India. These policies provide coverage against theft or accidental damage to all types of phones, including smartphones"
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for a Mobile Insurance?",
+        description: "You should consider buying mobile phone insurance if,",
+        answer_in_steps: ["You have a history of lost, stolen or broken phones.", "You have an expensive smartphone and/or you’re locked into a long-term contract.", "You couldn’t afford to replace the handset and you wouldn’t want to downgrade to a cheaper model.", "You rely on your mobile phone and would need an instant replacement if it was lost, stolen or damaged (bear in mind that you’d need to choose a policy offering a rapid replacement service – not all of them do)"]
+    },
+    {
+        highlighter: "Coverage",
+        question: "of Mobile Insurance",
+        description: "Below are the damages that are usually covered under mobile insurance policies,",
+        answer_in_steps: ["Internal part damage of the phone due to water spillage", "Damage to the exterior and interior components of the insured device", "Hardware failure including charging port problem, faulty earphone jack or touchscreen malfunction", "Phone screen cracks", "Loss of the insured phone due to house break-in, theft, and burglary", "The insured phone damaged due to fire, or due to strike, riot, terrorist activities. Some policies also cover damage due to malicious intent", "Loss of the insured phone from a securely locked vehicle or secured building"]
+    },
+    {
+        highlighter: "Exclusions",
+        question: "under Mobile Insurance (Things which wont be covered)",
+        answer_in_steps: ["Insured device damage due to routine wear and tear", "Insured device missing mysteriously", "The insured phone was stolen from an unattended building or vehicle", "The insured device has an electronic or mechanical breakdown", "Insured device experimented with under any abnormal conditions", "Insured device damaged due to wilful or malicious activity caused by the policyholder", "Damage to the phone or the device is lost when in possession of the third party will not be covered"]
+    },
+    {
+        highlighter: "Is a mobile phone",
+        question: "purchased outside India covered by the mobile insurance plan?",
+        description: "The Mobile Screen Insurance policy is restricted to domestic mobile manufacturers and models available in India and to Indian residents only.",
+    },
+    {
+        highlighter: "How",
+        question: "to buy a Mobile insurance",
+        description: "You can buy mobile insurance online through the website of insurance companies. The process is simple and quick. You just have to choose the insurer, fill up an online application form and pay the premiums online and the insurance policy would be issued. Alternatively, you can also visit the branch of a mobile insurance company and apply for the policy.",
+    },
+    {
+        highlighter: "Documents",
+        question: "required to buy a Motor Insurance",
+        description: "To buy a mobile insurance plan, you would have to submit the following documents,",
+        answer_in_steps: ["An application form seeking insurance cover","Invoice of the phone","IMEI number of the phone","Your identity proof"]
+    },
+    {
+        highlighter: "Documents",
+        question: "required for mobile insurance claims",
+        description: "To get your mobile insurance claims successfully settled, you would have to submit the following documents to the insurance company",
+        answer_in_steps: ["Filled and signed claim form", "Police FIR copy in case of theft or loss of the phone", "Invoice of the phone", "Policy bond"]
+    },
+    {
+        highlighter: "Making",
+        question: "a claim under mobile insurance",
+        description: "In case your mobile phone suffers any of the covered damages, you can make a claim under your mobile insurance policy. To make a claim, you should follow the below-mentioned steps,",
+        answer_in_steps: ["One must immediately report any loss or damage to the mobile phone to the insurance company offering the coverage either on a toll-free number or any other suggested customer support channels mentioned by the company", "Customers must also submit the Claim Form as requested by the insurance company. This can be done either online or by visiting the nearest branch office of the insurance company", "In case of theft or robbery, the customer must file an FIR with the nearest police station or submit the complaint and obtain a copy of it. In case of loss or damage to the mobile phone due to household fire, a report from the fire station is also required by some insurance companies", "Some insurance companies may require the photographs of the damaged mobile phone to be sent to the claims assessor", "Based on the policy document issued by the insurance company to the individual for his/her mobile insurance and internal investigation process of the insurance company, the claims would be settled in either way i.e. replacement or repair of the insured mobile phone", "Some private insurance companies settle the claim bills by directly making a payment to third-party mobile repair centers authorized by the insurance company for repairs", "Some insurance companies only allow one claim settlement per policy term whereas some offer more than one claims in the policy term year. However, one must always check the terms of the mobile insurance policy he/she has purchased", "The policyholders may contact the insurance company representatives during the claim process for any support either by visiting the branch office or contacting them via online channels provided by the insurance company"]
+    },
+
+];
+
+
+
 // Features pending
 
 export const htoba_about = [];
 
 export const fd_about = [];
-
-export const mobilei_about = [];
 
 
 export const stocks_prosncons = [

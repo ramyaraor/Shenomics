@@ -87,11 +87,11 @@ import MultiTab_TFD from './components/main/pages/A_MultiTab_TFD';
 
 // E
 
-import MultiTab_Lifei from './components/main/pages/E_MultiTab_LifeI';
-import MultiTab_Healthi from './components/main/pages/E_MultiTab_HealthI';
-import MultiTab_Traveli from './components/main/pages/E_MultiTab_TravelI';
-import MultiTab_Motori from './components/main/pages/E_MultiTab_MotorI';
-import MultiTab_Mobilei from './components/main/pages/E_MultiTab_MobileI';
+import MultiTab_Lifei from './components/main/pages/E_MultiTab_Lifei';
+import MultiTab_Healthi from './components/main/pages/E_MultiTab_Healthi';
+import MultiTab_Traveli from './components/main/pages/E_MultiTab_Traveli';
+import MultiTab_Motori from './components/main/pages/E_MultiTab_Motori';
+import MultiTab_Mobilei from './components/main/pages/E_MultiTab_Mobilei';
 
 // F
 import MultiTab_MutualFunds from './components/main/pages/B_MultiTab_MF';

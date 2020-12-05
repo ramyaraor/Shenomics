@@ -1,6 +1,7 @@
 import React, { Component } from 'react';
 import ReactDOM from 'react-dom';
 import { Provider } from 'react-redux';
+import { Grommet, grommet, ThemeContext } from 'grommet-v2';
 import { BrowserRouter, Route, Switch } from 'react-router-dom';
 import { ScrollContext } from 'react-router-scroll-4';
 import 'react-app-polyfill/ie11';
@@ -86,11 +87,11 @@ import MultiTab_TFD from './components/main/pages/A_MultiTab_TFD';
 
 // E
 
-import MultiTab_Lifei from './components/main/pages/E_MultiTab_Lifei';
-import MultiTab_Healthi from './components/main/pages/E_MultiTab_Healthi';
-import MultiTab_Traveli from './components/main/pages/E_MultiTab_Traveli';
-import MultiTab_Motori from './components/main/pages/E_MultiTab_Motori';
-import MultiTab_Mobilei from './components/main/pages/E_MultiTab_Mobilei';
+import MultiTab_Lifei from './components/main/pages/E_MultiTab_LifeI';
+import MultiTab_Healthi from './components/main/pages/E_MultiTab_HealthI';
+import MultiTab_Traveli from './components/main/pages/E_MultiTab_TravelI';
+import MultiTab_Motori from './components/main/pages/E_MultiTab_MotorI';
+import MultiTab_Mobilei from './components/main/pages/E_MultiTab_MobileI';
 
 // F
 import MultiTab_MutualFunds from './components/main/pages/B_MultiTab_MF';
@@ -163,102 +164,106 @@ export class Root extends Component {
             <Provider store={ store} >
                 <BrowserRouter basename={ '/'} >
                     <ScrollContext>
-                        <Switch>
-                            {/* Demoes and Individual Pages */}
-                            <Route exact path={ `${process.env.PUBLIC_URL}/`} component={ Landing}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/documentation`} component={ Documentation}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-1`} component={ Index1}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-2`} component={ Index2}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-3`} component={ Index3}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-4`} component={ Index4}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-5`} component={ Index5}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-6`} component={ Index6}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-7`} component={ Index7}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-8`} component={ Index8}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-9`} component={ Index9}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-10`} component={ Index10}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-11`} component={ Index11}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-12`} component={ Index12}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-13`} component={ Index13}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-14`} component={ Index14}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-15`} component={ Index15}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-16`} component={ Index16}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-17`} component={ Index17}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-18`} component={ Index18}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-19`} component={ Index19}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-20`} component={ Index20}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-21`} component={ Index21}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-22`} component={ Index22}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/learn`} component={ Index23}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/demo-24`} component={ Index24}/>
-            
-                            <Route exact path={ `${process.env.PUBLIC_URL}/pages/coming-soon`} component={ ComingSoon}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/product/fullwidth/:id`} component={ FullwidthProduct}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/shop/nosidebar/:type`} component={ NoSideBar}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/shop/market`} component={ ShopMarket}/>
-                            <Route exact path={ `${process.env.PUBLIC_URL}/shop/category/:type`} component={ ProductCategory}/>
-                            <Layout>
-                                {/* Element Pages */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/list`} component={ List}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/products`} component={ Products}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/categories`} component={ Categories}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/buttons`} component={ Buttons}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/banners`} component={ Banners}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/titles`} component={ Titles}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/tabs`} component={ Tabs}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/accordions`} component={ Accordions}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/portfolios`} component={ Portfolioes}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/testimonials`} component={ Testimonials}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/typography`} component={ Typography}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/cta`} component={ CTA}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/icon-boxes`} component={ IconBoxes}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/blog-posts`} component={ BlogPosts}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/elements/video-banners`} component={ VideoBanners}/>
+                        <Grommet theme="grommet">
+                            <ThemeContext.Extend
+                                value={{ global: { colors: { brand: '#c96', focus: '#c96' } } }}
+                            >
+                                <Switch>
+                                    {/* Demoes and Individual Pages */}
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/`} component={ Landing}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/documentation`} component={ Documentation}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-1`} component={ Index1}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-2`} component={ Index2}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-3`} component={ Index3}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-4`} component={ Index4}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-5`} component={ Index5}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-6`} component={ Index6}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-7`} component={ Index7}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-8`} component={ Index8}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-9`} component={ Index9}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-10`} component={ Index10}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-11`} component={ Index11}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-12`} component={ Index12}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-13`} component={ Index13}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-14`} component={ Index14}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-15`} component={ Index15}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-16`} component={ Index16}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-17`} component={ Index17}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-18`} component={ Index18}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-19`} component={ Index19}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-20`} component={ Index20}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-21`} component={ Index21}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-22`} component={ Index22}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/learn`} component={ Index23}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/demo-24`} component={ Index24}/>
+                    
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/pages/coming-soon`} component={ ComingSoon}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/product/fullwidth/:id`} component={ FullwidthProduct}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/shop/nosidebar/:type`} component={ NoSideBar}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/shop/market`} component={ ShopMarket}/>
+                                    <Route exact path={ `${process.env.PUBLIC_URL}/shop/category/:type`} component={ ProductCategory}/>
+                                    <Layout>
+                                        {/* Element Pages */}
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/list`} component={ List}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/products`} component={ Products}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/categories`} component={ Categories}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/buttons`} component={ Buttons}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/banners`} component={ Banners}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/titles`} component={ Titles}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/tabs`} component={ Tabs}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/accordions`} component={ Accordions}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/portfolios`} component={ Portfolioes}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/testimonials`} component={ Testimonials}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/typography`} component={ Typography}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/cta`} component={ CTA}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/icon-boxes`} component={ IconBoxes}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/blog-posts`} component={ BlogPosts}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/elements/video-banners`} component={ VideoBanners}/>
 
-                                {/* Blog Pages */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/listing`} component={ Listing}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/classic`} component={ classic}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/2cols`} component={ Grid2Cols}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/3cols`} component={ Grid3Cols}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/4cols`} component={ Grid4Cols}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/sidebar`} component={ GridSidebar}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/2cols`} component={ Masonry2Cols}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/3cols`} component={ Masonry3Cols}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/4cols`} component={ Masonry4Cols}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/sidebar`} component={ MasonrySidebar}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/mask/grid`} component={ MaskGrid}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/mask/masonry`} component={ MaskMasonry}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/single/:id`} component={ SingleDefaultPost}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/single-2/:id`} component={ SingleFullWidth}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/blog/single-3/:id`} component={ SingleFwSidebar}/>
+                                        {/* Blog Pages */}
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/listing`} component={ Listing}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/classic`} component={ classic}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/2cols`} component={ Grid2Cols}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/3cols`} component={ Grid3Cols}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/4cols`} component={ Grid4Cols}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/grid/sidebar`} component={ GridSidebar}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/2cols`} component={ Masonry2Cols}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/3cols`} component={ Masonry3Cols}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/4cols`} component={ Masonry4Cols}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/masonry/sidebar`} component={ MasonrySidebar}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/mask/grid`} component={ MaskGrid}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/mask/masonry`} component={ MaskMasonry}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/single/:id`} component={ SingleDefaultPost}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/single-2/:id`} component={ SingleFullWidth}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/blog/single-3/:id`} component={ SingleFwSidebar}/>
 
-                                {/* Pages belonged in Page */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/404`} component={ PageNotFound}/>
-                                {/* <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds}/> */}
-                                {/* Tax Saving Schemes */}
-                                
-                                {/* Section */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/test`} component={ MultiTab_Test }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/ppf`} component={ MultiTab_PPF}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/epf`} component={ MultiTab_EPF}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/elss`} component={ MultiTab_ELSS }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/ulip`} component={ MultiTab_ULIP}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/ssy`} component={ MultiTab_SSY }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/nps`} component={ MultiTab_NPS }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/nsc`} component={ MultiTab_NSC }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/potd`} component={ MultiTab_POTD }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/pord`} component={ MultiTab_PORD}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/pomis`} component={ MultiTab_POMIS }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/tfd`} component={ MultiTab_TFD }/>
+                                        {/* Pages belonged in Page */}
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/404`} component={ PageNotFound}/>
+                                        {/* <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds}/> */}
+                                        {/* Tax Saving Schemes */}
+                                        
+                                        {/* Section */}
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/test`} component={ MultiTab_Test }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/ppf`} component={ MultiTab_PPF}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/epf`} component={ MultiTab_EPF}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/elss`} component={ MultiTab_ELSS }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/ulip`} component={ MultiTab_ULIP}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/ssy`} component={ MultiTab_SSY }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/nps`} component={ MultiTab_NPS }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/nsc`} component={ MultiTab_NSC }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/potd`} component={ MultiTab_POTD }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/pord`} component={ MultiTab_PORD}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/pomis`} component={ MultiTab_POMIS }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/scss`} component={ MultiTab_SCSS }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/tfd`} component={ MultiTab_TFD }/>
 
-                                {/* Section E */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/lifei`} component={ MultiTab_Lifei }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/healthi`} component={ MultiTab_Healthi}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/traveli`} component={ MultiTab_Traveli }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/motori`} component={ MultiTab_Motori  }/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/learn/mobilei`} component={ MultiTab_Mobilei }/>
+                                        {/* Section E */}
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/lifei`} component={ MultiTab_Lifei }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/healthi`} component={ MultiTab_Healthi}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/traveli`} component={ MultiTab_Traveli }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/motori`} component={ MultiTab_Motori  }/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/learn/mobilei`} component={ MultiTab_Mobilei }/>
 
                                 <Route exact path={ `${process.env.PUBLIC_URL}/calculate/ppf`} component={ PPFCalc }/>
 
@@ -266,23 +271,25 @@ export class Root extends Component {
                                 <Route exact path={ `${process.env.PUBLIC_URL}/learn/stocks`} component={ MultiTab_Stocks }/>
 
 
-                                {/* Product Pages */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/product/default/:id`} component={ SingleProduct}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/product/centered/:id`} component={ CenteredProduct}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/product/gallery/:id`} component={ GalleryProduct}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/product/extended/:id`} component={ ExtendedProduct}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/product/sticky/:id`} component={ StickyInfo}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/product/sidebar/:id`} component={ SidebarProduct}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/product/masonry/:id`} component={ MasonryProduct}/>
+                                        {/* Product Pages */}
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/product/default/:id`} component={ SingleProduct}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/product/centered/:id`} component={ CenteredProduct}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/product/gallery/:id`} component={ GalleryProduct}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/product/extended/:id`} component={ ExtendedProduct}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/product/sticky/:id`} component={ StickyInfo}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/product/sidebar/:id`} component={ SidebarProduct}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/product/masonry/:id`} component={ MasonryProduct}/>
 
-                                {/* Shop Pages */}
-                                <Route exact path={ `${process.env.PUBLIC_URL}/shop/dashboard`} component={ MyAccount}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/shop/sidebar/:grid`} component={ ShopList}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/shop/wishlist`} component={ Wishlist}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/shop/cart`} component={ Cart}/>
-                                <Route exact path={ `${process.env.PUBLIC_URL}/shop/checkout`} component={ Checkout}/>
-                            </Layout>
-                        </Switch>
+                                        {/* Shop Pages */}
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/shop/dashboard`} component={ MyAccount}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/shop/sidebar/:grid`} component={ ShopList}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/shop/wishlist`} component={ Wishlist}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/shop/cart`} component={ Cart}/>
+                                        <Route exact path={ `${process.env.PUBLIC_URL}/shop/checkout`} component={ Checkout}/>
+                                    </Layout>
+                                </Switch>
+                            </ThemeContext.Extend>
+                        </Grommet>
                     </ScrollContext>
                 </BrowserRouter>
             </Provider>

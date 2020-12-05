@@ -21,7 +21,7 @@ const resizeWidth = window.innerWidth || document.body.clientWidth
 // const resizeHeight = window.innerHeight || document.body.clientHeight;
 var resizer;
 if (resizeWidth > 1000) {
-    resizer = "370px";
+    resizer = "200px";
 } else {
     resizer = "0px";
 }
@@ -96,12 +96,16 @@ class Landing extends Component {
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-demos text-center container-lg"  >
                                 <h2>Here goes our very first Module on Learning</h2>
-                                <p>In this Section , you will learn about most popular saving and investment options avalable</p>
-                                <div className="demo-filter menu">
-                                    <Link to="#taxexemption" className="active" data-filter=".taxexemption">Tax Exemption Schemes</Link>
-                                    <Link to="#popularinvests" data-filter=".popularinvests">Popular Investment Options</Link>
-                                    <Link to="#govtschemes" data-filter=".govtschemes">Government Schemes</Link>
-                                    <Link to="#others" data-filter=".others">Others</Link>
+                                <p>In this Section , you will learn about most populat saving and investment options avalable</p>
+                                <div className="demo-filter menu" style={{
+                                    display: 'flex',
+                                    flexDirection: 'row',
+                                    justifyContent: 'space-between',
+                                }}>
+                                    <Link to="#taxexemption" className="active" data-filter=".taxexemption" style={{ margin: '10px', fontSize: '20px' }}>Tax Exemption Schemes</Link>
+                                    <Link to="#popularinvests" data-filter=".popularinvests" style={{ margin: '10px', fontSize: '20px' }}>Popular Investment Options</Link>
+                                    <Link to="#govtschemes" data-filter=".govtschemes" style={{ margin: '10px', fontSize: '20px' }}>Government Schemes</Link>
+                                    <Link to="#others" data-filter=".others" style={{ margin: '10px', fontSize: '20px' }}>Others</Link>
                                 </div>
 
                                 <div className="row demos" id="scroll-to-content">

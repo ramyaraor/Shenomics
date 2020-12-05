@@ -122,7 +122,7 @@ export default function PPFCalc() {
 
     return (
         <React.Fragment>
-            <Box align="center" responsive pad={{ horizontal: "370px" }} gap="large" pad="xlarge">
+            <Box align="center" responsive pad={{ horizontal: "200px" }} gap="large" pad="xlarge">
                 <Box align="center" responsive background="light-1" pad="small" margin={{ bottom: "15px" }}>
                     <Text size="18px" weight="normal" color="#c96" s>PPF Current Interest Rate is 7.1%</Text>
                 </Box>
@@ -163,9 +163,9 @@ export default function PPFCalc() {
                             />
                         </FormField>
                     </Box>
-                    <Box direction="row" align="center" justify="center" gap="medium" margin={{ top: 'medium' }}>
-                        <Button primary label="Calculate" primary size="large" onClick={() => CalculateData(tenure, frequency, amount, interest)} />
-                        <Button label="Clear" type="reset" size="large" />
+                    <Box direction="row" align="center" justify="center" gap="medium" margin={{ top: 'medium', bottom: 'small' }}>
+                        <Button color="#c96" label="Calculate" style={{ color: '#fff' }} primary size="large" onClick={() => CalculateData(tenure, frequency, amount, interest)} />
+                        <Button color="#c96" label="Clear" type="reset" size="large" />
                     </Box>
                 </Form>
                 <Box gridArea="chart" background="light-2" responsive grow="flex" border />

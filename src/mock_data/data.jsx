@@ -2762,532 +2762,531 @@ export const stocks_adv_glossary = [
         long_form: "Accumulation/Distribution",
         description: "Investors see if traders are accumulating (buying) or distributing (selling) a particular stock by comparing its closing price to its high and low prices—then multiplying that by its volume.",
     },
-  {
+    {
         long_form: "After-Hours Trading",
         description: "Trading stocks after normal market hours through an electronic market, typically between 4:05 and 8:00 PM, is after-hours trading. With the advent of the internet and apps, many banks and brokerages now offer after-hours trading, and even pre-market trading, before the markets open. Some brokerages even offer trading 24/7, though executing trades can be more difficult, due to low trading activity.",
     },
-  {
+    {
         long_form: "Analyst Ratings",
         description: "These ratings from stock brokers and ratings agencies urge traders to “buy,” “sell,” or “hold,” and are determined by the projected performance of a stock and its current level of risk. Some serious investors often live and die (if only proverbially) by the words of their favorite analysts and will base their trading strategy on their expertise and insight—while others will only take their ratings with a grain of salt.",
     },
-  {
+    {
         long_form: "Analyst Ratings Trading",
         description: "Analysts may suggest additional actions with ratings like “underperform” and “outperform” to give more nuance to their projections beyond “buy,” “sell,” and “hold.”",
     },
-  {
+    {
         long_form: "Arbitrage",
         description: "When a particular security or commodity trades on two different markets, investors can create a profit by leveraging the temporary price differences in each venue. This strategy has become a particularly popular method of making money with cryptocurrency, since the individual currencies may be traded on multiple markets, and its price may be different. Investors with an eye on the markets or serious foresight can buy low in one market, and sell high in another.",
     },
-  {
+    {
         long_form: "Asset Allocation",
         description: "Balancing out the percentage of various asset classes (such as stocks, bonds, and cash) in your portfolio is called asset allocation; the goal is to minimize risk and maximize reward.",
     },
-  {
+    {
         long_form: "Average Daily Trade Volume",
         description: "The number of trades for a particular security, divided by a specific number of days, will yield its ADTV, or average daily trading volume.The number of trades for a particular security, divided by a specific number of days, will yield its ADTV, or average daily trading volume.",
     },
-  {
+    {
         long_form: "Backdoor Roth IRA",
         description: "This strategy (not to be confused with a similarly named product) allows high-income earners to place their retirement savings into a tax-deferred Roth IRA.",
     },
-  {
+    {
         long_form: "Back-End Load",
         description: "When investors sell their shares in a mutual fund, they pay this sales commission.",
     },
-  {
+    {
         long_form: "Balance Sheet",
         description: "An accounting of a company’s assets, liabilities (debt), and the capital it receives from shareholders.",
-    }, 
-{
+    },
+    {
         long_form: "Balanced Fund",
         description: "A mutual fund with a mixture of stocks, commodities, and/or bonds.",
     },
-{
+    {
         long_form: "Bar Chart",
         description: "This price evaluation tool gives a visual representation of a particular security’s change in price over time.",
     },
-{
+    {
         long_form: "Bear Market",
         description: " When prices in the market have declined by 20% or more during the last two months or beyond, this is called a Bear Market. It’s common for pessimism, fear, and other negative sentiments from investors to accompany a bear market, and even fuel its downward spiral. Cyclical bear markets can last from a few weeks to a few years, while secular bear markets can last 1-2 decades",
     },
-{
+    {
         long_form: "Beige Book",
         description: "Published 8 times annually, this index is a prominent indicator of the US Economy.",
     },
-{
+    {
         long_form: "Beta",
         description: "This measurement tracks the relative volatility of a given security in comparison to a particular standard.",
     },
-{
+    {
         long_form: "Bid-Ask Spread",
         description: "Market makers facilitate orderly trading with this tool, which helps them buy and sell securities.",
     },
-{
+    {
         long_form: "Black Swan",
         description: "Black swan is used to describe an extremely rare and unpredictable event that triggers a perfect storm of catastrophic consequences.",
-    }, 
-	{
+    },
+    {
         long_form: "Blockchain",
         description: "This decentralized, digital ledger provides a secure record of digital currency transactions. Though blockchain started out as a way to keep a record of digital currency, the premise of decentralized record-keeping carries huge implications for how information is stored. Companies in all types of industries from health to supply chain are exploring the possibilities offered by a secure, decentralized accounting system.",
-    },  
-{
+    },
+    {
         long_form: "Blue-Chip Stocks",
         description: "Known for the stability of the stock and the lasting quality of the company, blue-chip stocks tend to have market capitalizations of over $5 billion. These companies tend to be household brand names that have imprinted their name on the American conscious, such as Coca-Cola, Disney, and IBM. Many of these companies are also attractive to investors because they issue dividends.",
-    }, 
-{
+    },
+    {
         long_form: "Bollinger Bands",
         description: "A way to analyze the relative stability or volatility of a particular security by showing its price activity with bandwidths that represent the space between its highs and lows.",
-    }, 
-{
+    },
+    {
         long_form: "Bond",
         description: "An organization such as a government or company can issue loans, represented by fixed-income bonds that offer the investor a relatively more stable return. After a certain period of time, established at the outset of the bond, it can be redeemed for a particular price. Government bonds are regarded as one of the most secure investment vehicles, since it is extremely unlikely that the U.S. government will default on its obligation to repay the loan.",
-    }, 
-{
+    },
+    {
         long_form: "Book Value Per Share",
         description: "A ratio that compares common shareholder equity in a company to the volume of outstanding, unowned shares.",
-    }, 
-{
+    },
+    {
         long_form: "Bull Market",
         description: "Investors get buyers fever and continue to drive up prices, whenever a particular market or asset class rises in value; this is called a bull market. Though the term commonly relates to the stock market, it can also be applied to other asset classes such as bonds, currencies, commodities, and even real estate. Though stock prices always rise and fall, the upward trend indicated by the term “bull market” can last for months or years.",
-    }, 
-{
+    },
+    {
         long_form: "Buy Rating",
         description: "This rating from analysts predicts that the price of a particular security will probably move up over the next period of time.",
-    }, 
-{
+    },
+    {
         long_form: "Buyback ",
         description: "Companies can actually purchase back their shares of stock in what is called a share repurchase program or stock buyback.",
-    }, 
-{
+    },
+    {
         long_form: "Buy-Side Analysts",
         description: "Institutional investors such as hedge, mutual, and pension funds employ buy-side analysts to do equity research.",
-    }, 
-{
+    },
+    {
         long_form: "Call Option",
         description: "Investors buy the right to purchase a specific number of shares of stock at an agreed price, without locking themselves into the obligation.",
-    }, 
-{
+    },
+    {
         long_form: "Call Option Volume",
         description: "The amount of buying and selling of a certain security is called its volume. Stocks, currencies, and other types of asset classes all have a trading volume.",
-    }, 
-{
+    },
+    {
         long_form: "Candlestick",
         description: "This technical indicator shows investors the opening and closing prices of a particular security during a certain amount of time.",
-    }, 
-{
+    },
+    {
         long_form: "Capital Gains",
         description: "The positive difference in value between an asset’s selling price and what the investor first paid for that asset is its capital gain.",
-    }, 
-{
+    },
+    {
         long_form: "Capital Gains Distribution",
         description: "This is a payment distributed to shareholders of a mutual fund once certain stocks and securities have been liquidated and the dividends and interest earned have been calculated.",
-    }, 
-{
+    },
+    {
         long_form: "Cash Asset Ratio",
         description: "This measurement tool allows investors to compare short-term liabilities and highly liquid assets.",
-    }, 
-{
+    },
+    {
         long_form: "Cash Flow",
         description: "The amount of cash and/or equivalents a company brings in, obtained by calculating its income and subtracting its expenses. Cash flow also applies to individual investors as well, if they have income-generating assets such as stocks that pay dividends, rental properties, or ownership in a business. Investors often regard cash flow as the wellspring and fuel of their financial success and growth.",
-    }, 
-{
+    },
+    {
         long_form: "Catch-Up Contributions",
         description: "Deposits that are made in addition to allowable retirement plans sponsored by employers.",
-    }, 
-{
+    },
+    {
         long_form: "CBOE Russell 2000® Volatility Index",
         description: "his index helps indicate and predict volatility in the stock market in relation to option prices in the Russell 2000 Index.",
-    }, 
-{
+    },
+    {
         long_form: "CD Ladder",
         description: "This investing strategy divides a fixed amount of money equally between multiple CDs (certificates of deposit) even if they were purchased at different maturity dates.",
-    }, 
-{
+    },
+    {
         long_form: "Certificate of Deposit (CD)",
         description: "This financial product allows banks, credit unions, and brokerage firms to hold deposited funds until the mature at a fixed date; in return, they offer the depositor a fixed rate of return.",
-    }, 
-{
+    },
+    {
         long_form: "Channel Trading ",
         description: "This trading strategy relies on technical analysis on price movement patterns that create and inform defined trading channels.",
-    }, 
-{
+    },
+    {
         long_form: "Circuit Breakers",
         description: "Circuit breakers are a security measure that has been put in place by the Securities & Exchange Commission (SEC) as an effort to reduce panic-selling on U.S. stock exchanges.",
-    }, 
-{
+    },
+    {
         long_form: "Closed-End Mutual Funds",
         description: "These special mutual funds have their shares traded in the open market, much like stocks or EFTs.",
-    }, 
-{
+    },
+    {
         long_form: "Commodities",
         description: "Raw materials used every day by millions or billions of consumers, the prices of which are based on supply and demand.",
-    }, 
-{
+    },
+    {
         long_form: "Compound Annual Growth Rate (CAGR)",
         description: "This rate represents the mean average rate of growth of a particular security over a specific time period.",
-    }, 
-{
+    },
+    {
         long_form: "Compound Interest",
         description: "Interest accrued on both the principal and the interest from the previous period is called compound interest.",
-    }, 
-{
+    },
+    {
         long_form: "Consumer Price Index (CPI)",
         description: "This index examines the average cost of particular services and consumer goods ranging from food to tech to health.",
-    }, 
-{
+    },
+    {
         long_form: "Convertible Shares",
         description: "This class of preferred shares give shareholders an actual ownership stake in the company.",
-    }, 
-{
+    },
+    {
         long_form: "Correction",
         description: "A statistical even where security or assets prices decline at least 10% from a recent peak.",
-    }, 
-{
+    },
+    {
         long_form: "Cost of Capital",
         description: "This amount of money is what’s needed to make capital budgeting worthwhile.",
-    }, 
-{
+    },
+    {
         long_form: "Cost of Debt",
         description: "The effective interest rate, expressed as a percentage, that a company will pay on all of its outstanding debts",
-    }, 
-{
+    },
+    {
         long_form: "Cost of Equity",
         description: "The return a business can expect from received equity financing. For individual investors, this is the expected return in exchange for their investment through buying shares.",
-    }, 
-{
+    },
+    {
         long_form: "Cost of Goods Sold (COGS)",
         description: "Also referred to as the cost of sales, this business stat shows how much cost is associated with each sale the business makes.",
-    }, 
-{
+    },
+    {
         long_form: "Coverage Ratio",
         description: "A series of ratios used by investors to assess the ability of a company to meet their financial obligations.",
-    }, 
-{
+    },
+    {
         long_form: "Cryptocurrencies",
         description: "A digital currency formed from a series of coded transactions, the record of which is kept on a digital ledger called blockchain. The first digital currency was Bitcoin, which has since skyrocketed in price even as others such as Ethereum have come on the scene. Though cryptocurrency seems strange to most consumers, it’s becoming increasingly accepted as payment, even among online retailers.",
-    }, 
-{
+    },
+    {
         long_form: "Current Ratio",
         description: "Also called the working capital ratio, this metric allows investors to gauge a company’s liquidity.",
-    }, 
-{
+    },
+    {
         long_form: "Day Trading",
         description: "Buying and selling securities within a single day, even within several hours or minutes. Investors with either a serious understanding of the market or a high-risk tolerance track the market all day, buying low and selling high. Some investors use these profits as their primary source of income, though many amateurs who have not put in the requisite research have failed.",
-    }, 
-{
+    },
+    {
         long_form: "Dead Cat Bounce",
         description: "This type of event occurs as part of a long-lasting downtrend in price. When the price falls significantly from a previous high, it may appear to bounce back or suggest a reversal of the downtrend.",
-    }, 
-{
+    },
+    {
         long_form: "Death Cross",
         description: "A technical chart pattern indicating that a particular security could be exposed to major selling pressure.",
-    }, 
-{
+    },
+    {
         long_form: "Debt-To-Equity Ratio",
         description: "This metric shows how much debt a company has, in relation to the value of their stock.",
-    }, 
-{
+    },
+    {
         long_form: "Depreciation",
         description: "This accounting practice allows a company to record a portion of an asset’s cost over its lifespan as an operating expense.",
-    }, 
-{
-        long_form: "Derivative",
-        description: "A contract between two parties, the value of which is determined by underlying securities such as stocks, bonds, commodities, or precious metals.",
-    }, 
-{
-        long_form: "Depreciation",
-        description: "This accounting practice allows a company to record a portion of an asset’s cost over its lifespan as an operating expense.",
-    }, 
-{
+    },
+    {
         long_form: "Derivative",
         description: "A contract between two parties, the value of which is determined by underlying securities such as stocks, bonds, commodities, or precious metals.",
     },
-{
+    {
+        long_form: "Depreciation",
+        description: "This accounting practice allows a company to record a portion of an asset’s cost over its lifespan as an operating expense.",
+    },
+    {
+        long_form: "Derivative",
+        description: "A contract between two parties, the value of which is determined by underlying securities such as stocks, bonds, commodities, or precious metals.",
+    },
+    {
         long_form: "Diluted Earnings Per Share",
         description: "This metric helps analysts estimate the quality of earnings per share (EPS) offered by a particular stock.",
-    }, 
-{
+    },
+    {
         long_form: "Discount Rate",
         description: "The interest rate the Federal Reserve Banks charge to financial institutions borrowing money from their short-term (usually overnight) discount window. This is the most common definition.",
-    }, 
-{
+    },
+    {
         long_form: "Diversification",
         description: "Allocating capital in a way that reduces risk and volatility, by investing in a variety of asset classes is called diversification. For example, investors diversifying their investments might invest their capital in stocks, real estate, commodities, and angel investing. Even within a particular asset class, investors may diversify their holdings, for example purchasing stock in many different types of industries.",
-    }, 
-{
+    },
+    {
         long_form: "Dividend ",
         description: "An investing strategy that focuses on stocks that pay out higher dividend yields or have dividends that are growing quickly. These stocks are issued by companies who disburse a portion of their profit on a regular basis. A dividend payout for each stock might only be pennies, but if an investor owns many shares of that stock, their earnings can snowball into a massive amount. Some investors derive the majority of their income from dividends.",
-    }, 
-{
+    },
+    {
         long_form: "Dividend Achievers",
         description: "A company the common stock of which has posted increasingly larger dividend payouts at least annually over the last 10 years.",
-    }, 
-{
+    },
+    {
         long_form: "Dividend Aristocrat Index",
         description: "A group of blue-chip S&P 500 companies with a concrete history of increasing their dividend payouts for 25 consecutive years or more.",
-    }, 
-{
+    },
+    {
         long_form: "Dividend Kings",
         description: " Dividend kings are companies who have increased their dividend payout for at least 50 consecutive years.",
-    }, 
-{
+    },
+    {
         long_form: "Dividend Reinvestment Plan (DRIP)",
         description: "This plan is a program that allows investors to reinvest the profits disbursed by the securities they own which have paid dividends.",
-    }, 
-{
+    },
+    {
         long_form: "Dividend Yield",
         description: "This stat, also called a dividend-price ratio, shows a company’s dividend as a percentage of its stock price.",
-    }, 
-{
+    },
+    {
         long_form: "Dogs of the Dow",
         description: "This dividend-focused investing strategy focuses on beating the DJIA, or Dow Jones Industrial Average annually by loading a portfolio up with a higher proportion of high-yield dividend stocks.",
-    }, 
-{
+    },
+    {
         long_form: "Dollar Cost Averaging",
         description: "This investment strategy has investors buying fixed dollar amounts of a security at regular intervals, no matter the individual price of each security. Stock prices may rise and fall over the years, but investors who have practice this strategy will build a serious portfolio of stocks as the decades go by. Some investors such as Warren Buffet are strong promoters of this strategy.",
-    }, 
-{
+    },
+    {
         long_form: "Dow Jones Industrial Average (DJIA)",
         description: "One of the most-watched indices worldwide, these 30 blue chip stocks are tracked as an indicator of the market’s overall health.",
-    }, 
+    },
     {
         long_form: "Earnings Per Share",
         description: "EPS is a metric that divides company profit by the number of outstanding common shares to show how much earning power each individual share carries.",
-    }, 
-{
+    },
+    {
         long_form: "Earnings Reports ",
         description: "These reports are part and parcel of the legal obligation that publicly held companies have to reveal an accurate picture of their financial performance.",
     },
-{
+    {
         long_form: "Economic Bubble",
         description: "When an asset class rises in value based on investor sentiment rather than actual stat-driven analysis.",
     },
-{
+    {
         long_form: "Economic Reports",
         description: "These reports offer a variety of data about different sectors of the economy, both domestic and global; they are published regularly by several departments in the Federal Government.",
     },
-{
+    {
         long_form: "Elliott Wave Theory",
         description: "This theory, developed by Ralph Nelson Elliott in the 1930s, proposes that crowd psychology shifts between optimism and pessimism, in turn affecting market prices in a natural pattern.",
     },
-{
+    {
         long_form: "Equal Weight Rating",
         description: "This analyst rating indicates the performance of a particular security will match the average return of other stocks covered by the analyst.",
     },
-{
+    {
         long_form: "Equity Income ",
         description: "Income generated from stock dividends, which are cash earnings paid out to shareholders by the company.",
     },
-{
+    {
         long_form: "Exchange-Traded Funds (ETFs)",
         description: "These pooled investment products are securities in a specific type of index or industry. In this way, an ETF is like a cross between owning individual stocks and participating in a mutual fund.",
     },
-{
+    {
         long_form: "Ex-Dividend",
         description: "Once the issuing company announces a date of record for their dividend, the first day of trading after that date is ex-dividend for that security.",
     },
-{
+    {
         long_form: "FAANG Stocks",
         description: "These are stocks issued by Facebook, Amazon, Apple, Netflix, and Google (Alphabet).",
     },
-{
+    {
         long_form: "Federal Reserve",
         description: "The Fed plays a crucial role in guiding domestic monetary policy; it is the central bank of the United States. The centralized control of the monetary system was implemented in 1913 in order to alleviate and mitigate potential financial crises—further crises such as the Great Depression have led to an increase in its responsibilities and roles.",
     },
-{
+    {
         long_form: "Fibonacci Channel",
         description: "This indicator leverages Fibonacci numbers to predict price movement through support and resistance.",
     },
-{
+    {
         long_form: "Fiduciary",
         description: "One with an ethical and legal duty to put the needs of their client above their own interests, such as a broker or financial planner. A fiduciary figure is contractually bound to provide their client with well-intentioned financial advice. Deviating from this responsibility is regarded as unethical, and in many cases, could be a crime.",
     },
-{
+    {
         long_form: "FinTech",
         description: "FinTech is a culturally shortened derivation of the words Financial Technology. It refers to the use of technology that is used to automate and provide innovation to financial services.",
     },
-{
+    {
         long_form: "Float",
         description: "The number of shares issued by a company, which are traded without restriction on a secondary market.",
     },
-{
+    {
         long_form: "Forex",
         description: "The Foreign Exchange Market (FX) is the largest in the world, with the highest amount of liquidity.",
     },
-{
+    {
         long_form: "Front-End Load",
         description: "A sales charge paid by investors when they purchase into a mutual fund.",
     },
-{
+    {
         long_form: "Fundamental Analysis",
         description: "Analysis that seeks to assess which stocks are valuable, and which are not, through analyzing sales, P/E ratio, profits, EPS (earnings per share), and other factors.",
     },
-{
+    {
         long_form: "Futures Contract",
         description: "Trading futures involves buyers and sellers who agree to trade a specified asset in a particular amount at a particular date at a particular price.",
     },
-{
+    {
         long_form: "G-20",
         description: "This group of 20 finance ministers and central bank governors from 19 countries is the primary global economic council. The 20th member of the G-20 is the European Union. The G-20 includes the G-7, which is a group of the world’s most developed economies, including the United States, the United Kingdom, France, Germany, Italy, Japan, and Canada.",
     },
-{
+    {
         long_form: "Gap Down Stocks",
         description: "These stocks open at a significantly lower price level, due to after-hours trading that has negatively impacted the stock.",
     },
-{
+    {
         long_form: "Gap Up Stocks",
         description: "These stocks open at a significantly higher price level, due to after-hours trading that has positively impacted the stock.",
     },
-{
+    {
         long_form: "Golden Cross",
         description: "This technical indicator is formed on a candlestick chart when a short-term moving average and long-term moving average cross paths.",
     },
-{
+    {
         long_form: "Google Finance",
         description: "This search tab on Google.com gives investors the ability to track securities and filter stocks by specific requirements.",
     },
-{
+    {
         long_form: "Google Finance Portfolio",
         description: "This tool allows investors to create a watchlist to gauge and chart the daily performance of their current holdings.",
     },
-{
+    {
         long_form: "Green Investing ",
         description: "Investing in stocks, bonds, or mutual funds that focus on companies and/or projects dedicated to conserving natural resources, producing natural energy, and clean air and water is called Green Investing.",
     },
-{
+    {
         long_form: "Gross Domestic Product (GDP)",
-        description: "This measurement indicates the monetary value of all final services and goods produced by a specific country within a specific time frame.
- ",
+        description: "This measurement indicates the monetary value of all final services and goods produced by a specific country within a specific time frame.",
     },
-{
+    {
         long_form: "Growth and Income Funds",
         description: "This mutual fund or ETF attempts to grow in value through capital appreciation and provide income through dividends.",
     },
-{
+    {
         long_form: "Growth Stocks",
         description: "These are stocks issued by companies that increase in value, rather than producing higher dividends. Their rising prices optimally outperform the general trend of the greater market.",
     },
-{
+    {
         long_form: "Hedge Funds",
         description: "This alternative to traditional investing uses a pool of funds from contributing investors who meet particular criteria. A hedge fund has a goal to create an absolute guaranteed return for its investors. This is done through a complex and diverse market strategy. Hedge funds generally avoid regulation because they are not publicly accessible; only select and invited investors can participate.",
     },
-{
+    {
         long_form: "High-Yield Dividend Stocks",
         description: "Stocks that payout generous dividends are regarded as a proven way for investors to increase their assets. They are a solid choice for investors of all types, and not just those who are averse to risk.",
     },
-{
+    {
         long_form: "Hold Rating",
         description: "A hold rating indicates investors should neither buy nor sell a particular security since it will most likely stay at a relatively constant price.",
     },
-{
+    {
         long_form: "Holder of Record",
         description: "The registered owner of a security is the holder of record; it can be an individual investor or entity like a financial institution.",
     },
-{
+    {
         long_form: "Index Funds",
         description: "This mutual fund includes securities picked to match or track specific market indices like the S&P 500. They are regarded by some as the most stable form of investing for individuals saving for retirement.",
     },
-{
+    {
         long_form: "Inflation",
         description: "The general decline in a currency’s purchasing power, which is often accompanied by a price increase of goods and services.",
     },
-{
+    {
         long_form: "Initial Coin Offering (ICO)",
         description: "Also called a token offering, this crowdfunding tool allows an investor to provide a cryptocurrency startup with existing traditional currency or cryptocurrency in return for tokens of the new cryptocurrency.",
     },
-{
+    {
         long_form: "Initial Public Offering (IPO)",
         description: "This formal process involves a private company raising capital through the sale of stock to institutional investors on a major stock exchange, for the first time. On rare occasions, individual investors can purchase stock in the IPO.",
     },
-{
+    {
         long_form: "Insider Trading",
         description: "Buying or selling a security based on information that is not available to the public. Participants in insider trading are often leveraging information that should be or will soon be public. As a result, insider trading is regarded as an illegal activity.",
     },
-{
+    {
         long_form: "Institutional Investors",
         description: "These large companies or firms buy and sell securities along the lines of their investment strategy, along with facilitating trades for members and shareholders.",
     },
-{
+    {
         long_form: "Intrinsic Value",
         description: "This stat helps determine whether a particular security is overvalued or undervalued.",
     },
-{
+    {
         long_form: "Inverted Yield Curve",
         description: "This curve indicates market conditions in which short-term debt instruments (like 2-year bonds) have a higher yield than long-term debt instruments (like a 10-year bond). Both the short-term and long-term instruments of debt must be of the same quality, for example, U.S. Treasury Bonds.",
     },
-{
+    {
         long_form: "Leveraged Buyout (LBO)",
         description: "This financial transaction involves acquiring a company through borrowed money. The buying party does not have to put their own capital at risk, and instead has leveraged capital from other sources.",
     },
-{
+    {
         long_form: "LIBOR",
         description: "The standard rate international banks would most likely charge one another for inter-bank lending is referred to as The London Interbank Offered Rate. This rate estimation is formulated by leading London Banks submitting their estimate of what other banks would charge them. The LIBOR is a benchmark for short-term interest rates around the world, but it will be discontinued in 2021.",
     },
-{
+    {
         long_form: "Liquidity",
         description: "A measurement of how easily an asset such as stocks, cash, real estate, or valuables could be bought or sold without affecting the standard price.",
     },
-{
+    {
         long_form: "Lock-Up Period Expiration",
         description: "Also known as a lock-up agreement, investors are restricted from buying or redeeming shares for a period of time usually numbering 90-180 days. ",
     },
-{
+    {
         long_form: "Management Fee",
         description: "Compensation for an investment manager to manage the fund for the trader.",
     },
-{
+    {
         long_form: "Margin",
         description: "Collateral supplied by a trader to their broker in order to trade securities, futures, and currencies.",
     },
-{
+    {
         long_form: "Market Capitalization",
         description: "The value of outstanding shares from an issuing company, used by investors to rank company sizes, in distinction to sales or total assets.",
     },
-{
+    {
         long_form: "Market Indexes",
         description: "A theoretical portfolio of investments that represents a specific market segment.",
     },
-{
+    {
         long_form: "Market Perform",
         description: "This rating suggests a neutral outlook on a stock’s projected performance when compared to benchmark indexes; it’s also referred to as a hold rating.",
     },
-{
+    {
         long_form: "Market Timing",
         description: "A trading strategy that focuses on changing the ratio of different assets within a portfolio to take advantage of changing prices within each asset class.",
     },
-{
+    {
         long_form: "Momentum Indicators",
         description: "These technical indicators help traders confirm the veracity of a buy or sell rating.",
     },
-{
+    {
         long_form: "Momentum Investing",
         description: "This strategy involves identifying charted patterns to find stocks that exhibit specific trends.",
     },
-{
+    {
         long_form: "Monthly Dividend Stocks ",
         description: "These securities are issued by companies that pay dividends every month, which some investors rely on as a regular source of income.",
     },
-{
+    {
         long_form: "Most Active Stocks",
         description: "Also called a road map for day traders, this list of the most active stocks is a useful index for those investors poised to buy and sell for profit.",
     },
-{
+    {
         long_form: "Moving Average",
         description: "This lagging indicator, also called a moving average or rolling average, gives investors a projected view of how a security is trending, without committing to particular prices.",
     },
-{
+    {
         long_form: "Moving Average Convergence Divergence (MACD)",
         description: "This oscillating analysis tool indicates the momentum of a particular security and provides a visual depiction of trends with buying and selling.",
     },
-{
+    {
         long_form: "Moving Average Convergence Divergence (MACD)",
         description: "Also known as 'munis,' these government-issued certificates of debt fund daily operating expenses or larger public works projects.",
     },
-{
+    {
         long_form: "Municipal Bonds ",
         description: "Also known as 'munis,' these government-issued certificates of debt fund daily operating expenses or larger public works projects.",
     },
-{
+    {
         long_form: "Mutual Funds",
         description: "A mutual fund is a company that pools money from multiple investors and uses a proprietary investing strategy to place that capital into select securities. Many mutual funds are stocks in a particular index or industry, while others offer more diversification. Mutual funds are a safer way for the average retail investor to place money in stocks while mitigating risk.",
     },
@@ -3297,20 +3296,20 @@ export const stocks_adv_glossary = [
 
 
 
- 
-
- 
 
 
- 
-
- 
-
-    
 
 
- 
- 
- 
 
- 
+
+
+
+
+
+
+
+
+
+
+
+

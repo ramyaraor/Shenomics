@@ -5,7 +5,7 @@ import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import Connections from './components/Connections';
-import Example from './calculators/FD_Calculator'
+import Calculator from './calculators/FD_Calculator'
 import { epf_about } from '../../../mock_data/data.jsx';
 
 
@@ -28,12 +28,12 @@ export default function MultiTab_Test({ about_ppf }) {
                         }
                     </TabList>
                     <TabPanel>
-                        <Example />
-                        {/* <WWWH
-                            about_data={epf_about} /> */}
                     </TabPanel>
                     <TabPanel>
                         <Connections />
+                    </TabPanel>
+                    <TabPanel>
+                        <Calculator />
                     </TabPanel>
                 </Tabs>
             </Box>

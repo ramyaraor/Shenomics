@@ -171,7 +171,7 @@ class Landing extends Component {
                                     </div>
                                     {/* </section> */}
                                 </div>
-                                <h5 className="text-load-more">More New Learning Modules are Coming Soon ...</h5>
+                                <h5 className="text-load-more">Many more learning modules are coming Soon ...</h5>
                             </section>
                         </Box>
                         {/* Staring of Second Module */}
@@ -184,34 +184,90 @@ class Landing extends Component {
                                         <div className="overflow-hidden">
                                             <div className="row">
                                                 <div className="col-sm-6 col-lg-3">
+                                                    {/* 1st calc */}
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/ppf'}>
                                                         <div className="icon-box">
                                                             <i className="icon-laptop"></i>
-                                                            <h4>Public Provident Fund(PPF) Calculator</h4>
-                                                            <p>Here's a Govt Scheme Calculator</p>
+                                                            <h4>Public Provident Fund Calculator</h4>
+                                                            <p>About PPF</p>
                                                         </div>
                                                     </Link>
                                                 </div>
+                                                {/* 2nd calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-code"></i>
-                                                        <h4>Systematic Investment Plan(SIP) calculator</h4>
-                                                        <p>Here's a Govt Scheme Calculator</p>
-                                                    </div>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/epf'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-code"></i>
+                                                            <h4>Employee Provident Fund Calculator</h4>
+                                                            <p>About EPF</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
+                                                {/* 3rd calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-fill-drip"></i>
-                                                        <h4>Systematic Investment Plan(SIP) Lumpsum calculator</h4>
-                                                        <p>Here's a Govt Scheme Calculator.</p>
-                                                    </div>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/sip'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-fill-drip"></i>
+                                                            <h4>Systematic Investment Plan Calculator</h4>
+                                                            <p>About SIP</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
+                                                {/* 4th calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-align-left"></i>
-                                                        <h4>Mutual Funds Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/mf'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-align-left"></i>
+                                                            <h4>Mutual Funds Calculator</h4>
+                                                            <p>About MF</p>
+                                                        </div>
+                                                    </Link>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="container-lg">
+                                        <div className="overflow-hidden">
+                                            <div className="row">
+                                                {/* 5th calc */}
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/it'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-th"></i>
+                                                            <h4>Income Tax Calculator</h4>
+                                                            <p>About IT</p>
+                                                        </div>
+                                                    </Link>
+                                                </div>
+                                                {/* 6th calc */}
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/ssy'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-envelope-open-text"></i>
+                                                            <h4>Sukanya Samridhi Yojana Calculator</h4>
+                                                            <p>About SSY</p>
+                                                        </div>
+                                                    </Link>
+                                                </div>
+                                                {/* 7th calc */}
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/fd'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-cogs"></i>
+                                                            <h4>Fixed Deposit Calculator</h4>
+                                                            <p>ABout F.D</p>
+                                                        </div>
+                                                    </Link>
+                                                </div>
+                                                {/* 8th calc */}
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/rd'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-html5" style={{ fontSize: "2.4rem" }}></i>
+                                                            <h4>Recurring Deposit Calculator</h4>
+                                                            <p>About R.D</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
                                             </div>
                                         </div>
@@ -220,70 +276,46 @@ class Landing extends Component {
                                     <div className="container-lg">
                                         <div className="overflow-hidden">
                                             <div className="row">
+                                                {/* 9th Calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-th"></i>
-                                                        <h4>Fixed Deposit Calculator</h4>
-                                                        <p>
-                                                        <p>fillup</p>
-                                                        </p>
-                                                    </div>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/potd'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-react"></i>
+                                                            <h4>Post Office Term Deposit Calculator</h4>
+                                                            <p>About POTD</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
-                                                <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-envelope-open-text"></i>
-                                                        <h4>Recurring Deposit Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
-                                                </div>
-                                                <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-cogs"></i>
-                                                        <h4>Employee Provident Fund Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
-                                                </div>
-                                                <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-html5" style={{ fontSize: "2.4rem" }}></i>
-                                                        <h4>Sukanya Samridhi Yojana Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
 
-                                    <div className="container-lg">
-                                        <div className="overflow-hidden">
-                                            <div className="row">
+                                                {/* 10th Calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-react"></i>
-                                                        <h4>income Tax Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/potd'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-delicious"></i>
+                                                            <h4>Post Office Fixed Deposit Calculator</h4>
+                                                            <p>About POFD</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
+                                                {/* 11th Calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-clone-1"></i>
-                                                        <h4>income Tax Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/pord'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-clone-1"></i>
+                                                            <h4>Post Office Recurring Deposit Calculator</h4>
+                                                            <p>About PORD</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
+                                                {/* 12th Calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-delicious"></i>
-                                                        <h4>income Tax Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
-                                                </div>
-                                                <div className="col-sm-6 col-lg-3">
-                                                    <div className="icon-box">
-                                                        <i className="icon-searchengin" style={{ fontSize: "2.4rem" }}></i>
-                                                        <h4>income Tax Calculator</h4>
-                                                        <p>fillup</p>
-                                                    </div>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/pomis'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-searchengin" style={{ fontSize: "2.4rem" }}></i>
+                                                            <h4>Post Office Monthly Investment Calculator</h4>
+                                                            <p>About POMIS</p>
+                                                        </div>
+                                                    </Link>
                                                 </div>
                                             </div>
                                         </div>

@@ -7,7 +7,7 @@ import { fd_about  } from '../../../mock_data/data.jsx';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
-export default function MultiTab_FD() {
+export default function Calculator() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">

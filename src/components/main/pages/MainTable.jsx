@@ -46,7 +46,7 @@ class MainTable extends React.Component {
                                 <Box gap="small" direction="column" width="400px">
                                     <Box direction="row" align="baseline">
                                         <Text size="22px" weight={600} style={{ width: "170px"}}> Total Investment</Text>&nbsp;&nbsp;
-                                        <Text size="22px" weight="bold" > {this.formatter(this.props.passed_data[0])}</Text>
+                                        <Text size="22px" weight="bold" > {this.formatter(this.props.passed_data[0])} </Text>
                                     </Box>
                                     <Box direction="row" align="baseline">
                                         <Text size="22px" weight={600} style={{ width: "170px"}}>Total Interest</Text>&nbsp;&nbsp;

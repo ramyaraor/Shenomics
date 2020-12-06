@@ -54,13 +54,6 @@ class Landing extends Component {
                 <div className="page-wrapper">
                     <header id="header">
                         <div className="container-lg">
-                            <div className="header-left">
-                                {/* <Box direction="column" align="baseline">
-                                    <Link to="#"><img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/logo.png`} alt="She Finances" /></Link>
-                                    <Text size="20px" color="white">S F</Text>
-                                </Box> */}
-                            </div>
-
                             {/* 3 main modules */}
                             <div className="header-main">
                                 <ul className="menu">
@@ -86,7 +79,6 @@ class Landing extends Component {
                         <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
                             <div className="banner-text text-center">
-                                {/* <h1>Lets get started</h1> */}
                                 <Heading level={2}>Getting started</Heading>
                                 <Heading level={5}>In this Section , you will learn about most popular saving and investment options avalable</Heading>
                                 <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Our First Module</Link></p>
@@ -188,18 +180,18 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/ppf'}>
                                                         <div className="icon-box">
                                                             <i className="icon-laptop"></i>
-                                                            <h4>Public Provident Fund Calculator</h4>
-                                                            <p>About PPF</p>
+                                                            <h4>Public Provident Fund Calc</h4>
+                                                            <p>PPF is a long-term investment scheme for those who want to earn high but stable returns. It comes under the small savings instruments categories.</p>
                                                         </div>
                                                     </Link>
                                                 </div>
                                                 {/* 2nd calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <Link to={process.env.PUBLIC_URL + '/calculate/epf'}>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/nps'}>
                                                         <div className="icon-box">
                                                             <i className="icon-code"></i>
-                                                            <h4>Employee Provident Fund Calculator</h4>
-                                                            <p>About EPF</p>
+                                                            <h4>National Pension Scheme Calc</h4>
+                                                            <p>NPS is a voluntary contribution pension system of India.It's the go-to way to create a corpus for retirement as an important part of financial planning.</p>
                                                         </div>
                                                     </Link>
                                                 </div>
@@ -208,8 +200,8 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/sip'}>
                                                         <div className="icon-box">
                                                             <i className="icon-fill-drip"></i>
-                                                            <h4>Systematic Investment Plan Calculator</h4>
-                                                            <p>About SIP</p>
+                                                            <h4>Systematic Investment Plan Calc</h4>
+                                                            <p>SIP is a facility offered by mutual funds to the investors to invest in a disciplined manner. SIP facility allows an investor to invest a fixed amount of money at pre-defined intervals in the selected mutual fund scheme.</p>
                                                         </div>
                                                     </Link>
                                                 </div>
@@ -218,8 +210,8 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/mf'}>
                                                         <div className="icon-box">
                                                             <i className="icon-align-left"></i>
-                                                            <h4>Mutual Funds Calculator</h4>
-                                                            <p>About MF</p>
+                                                            <h4>Mutual Funds Calc</h4>
+                                                            <p>Mutual Fund is a vehicle to mobilize funds to invest in various securities.it's a pool of funds collected from investors like you and me. This money is invested in various securities to earn profits and those profits are distributed to the investors. </p>
                                                         </div>
                                                     </Link>
                                                 </div>
@@ -231,11 +223,11 @@ class Landing extends Component {
                                             <div className="row">
                                                 {/* 5th calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <Link to={process.env.PUBLIC_URL + '/calculate/it'}>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/emi'}>
                                                         <div className="icon-box">
                                                             <i className="icon-th"></i>
-                                                            <h4>Income Tax Calculator</h4>
-                                                            <p>About IT</p>
+                                                            <h4>EMI Calc</h4>
+                                                            <p>Loan repayments include EMIs and borrower should consider the EMI amount to accurately plan their current and future finances.</p>
                                                         </div>
                                                     </Link>
                                                 </div>
@@ -244,8 +236,8 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/ssy'}>
                                                         <div className="icon-box">
                                                             <i className="icon-envelope-open-text"></i>
-                                                            <h4>Sukanya Samridhi Yojana Calculator</h4>
-                                                            <p>About SSY</p>
+                                                            <h4>Sukanya Samridhi Yojana Calc</h4>
+                                                            <p>SSY is a government backed scheme targeted at the parents of a young girl.It is a small deposit scheme launched under the “Beti Bachao Beti Padhao” scheme. </p>
                                                         </div>
                                                     </Link>
                                                 </div>
@@ -254,8 +246,8 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/fd'}>
                                                         <div className="icon-box">
                                                             <i className="icon-cogs"></i>
-                                                            <h4>Fixed Deposit Calculator</h4>
-                                                            <p>ABout F.D</p>
+                                                            <h4>Fixed Deposit Calc</h4>
+                                                            <p>Fixed Deposits are financial instruments offered by NBFCs or Banks which provide investors higher interest rates than a regular savings account until the given date of maturity</p>
                                                         </div>
                                                     </Link>
                                                 </div>
@@ -264,8 +256,8 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/rd'}>
                                                         <div className="icon-box">
                                                             <i className="icon-html5" style={{ fontSize: "2.4rem" }}></i>
-                                                            <h4>Recurring Deposit Calculator</h4>
-                                                            <p>About R.D</p>
+                                                            <h4>Recurring Deposit Calc</h4>
+                                                            <p>RDs create a habit of regular investment among earning individuals ie., you have to make fixed monthly deposits in RDs.</p>
                                                         </div>
                                                     </Link>
                                                 </div>
@@ -281,39 +273,39 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/potd'}>
                                                         <div className="icon-box">
                                                             <i className="icon-react"></i>
-                                                            <h4>Post Office Term Deposit Calculator</h4>
-                                                            <p>About POTD</p>
+                                                            <h4>Post Office Term Deposit Calc</h4>
+                                                            <p> POFD or POTD is the oldest and preferred form of investment offered by the Indian Postal Services. They are considered as safe as the Government of India backs them. Hence it was a famous investment avenue for the previous generations.</p>
                                                         </div>
                                                     </Link>
                                                 </div>
 
                                                 {/* 10th Calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <Link to={process.env.PUBLIC_URL + '/calculate/potd'}>
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/pord'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-delicious"></i>
-                                                            <h4>Post Office Fixed Deposit Calculator</h4>
-                                                            <p>About POFD</p>
+                                                            <i className="icon-clone-1"></i>
+                                                            <h4>Post Office Recurring Deposit Cal</h4>
+                                                            <p>Post Office Recurring Deposits are deposits that allow you to save regularly on a monthly basis.</p>
                                                         </div>
                                                     </Link>
                                                 </div>
                                                 {/* 11th Calc */}
                                                 <div className="col-sm-6 col-lg-3">
-                                                    <Link to={process.env.PUBLIC_URL + '/calculate/pord'}>
-                                                        <div className="icon-box">
-                                                            <i className="icon-clone-1"></i>
-                                                            <h4>Post Office Recurring Deposit Calculator</h4>
-                                                            <p>About PORD</p>
-                                                        </div>
-                                                    </Link>
-                                                </div>
-                                                {/* 12th Calc */}
-                                                <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/pomis'}>
                                                         <div className="icon-box">
                                                             <i className="icon-searchengin" style={{ fontSize: "2.4rem" }}></i>
-                                                            <h4>Post Office Monthly Investment Calculator</h4>
-                                                            <p>About POMIS</p>
+                                                            <h4>Post Office Monthly Investment Calc</h4>
+                                                            <p>The Post Office Monthly Income Scheme (POMIS) is a Government of India backed small savings scheme that allows the investor to set aside a specific amount every month</p>
+                                                        </div>
+                                                    </Link>
+                                                </div>
+                                                    {/* 12th Calc */}
+                                                <div className="col-sm-6 col-lg-3">
+                                                    <Link to={process.env.PUBLIC_URL + '/calculate/nsc'}>
+                                                        <div className="icon-box">
+                                                            <i className="icon-delicious"></i>
+                                                            <h4>National Saving Certificate Calc</h4>
+                                                            <p>NSC is one of best savings bond provided by Indian Government Savings Bond. As NSC is proving tax benefit up to 150000 rupees it is mainly used for income tax saving.</p>
                                                         </div>
                                                     </Link>
                                                 </div>

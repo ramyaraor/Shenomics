@@ -12,7 +12,6 @@ export default function MultiTab_FD() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
                 <PageHeader title="How to open a bank account" subTitle="Type: Saving" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">

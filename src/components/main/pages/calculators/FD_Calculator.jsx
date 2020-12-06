@@ -1,21 +1,20 @@
 import React from 'react';
 import { Box, Grid, RangeInput, RadioButton, TextInput, Heading, Text, Meter } from 'grommet-v2';
+import PageHeader from '../../../common/page-header';
 
-
-export default function Example() {
-    const [investvalue, setinvestvalue] = React.useState(100000);
+export default function MF_Calculator() {
+    const [investvalue, setinvestvalue] = React.useState(1000);
     const [interest, setinterest] = React.useState(7);
     const [time, settime] = React.useState(2);
-    const [selected, setselected] = React.useState('option 1');
 
     var totalInterest = null;
     var maturityValue = null;
-    if (selected === 'option 1') {
+    if (investvalue !== 0) {
         totalInterest = (investvalue * ((interest) / 100)) * time;
         maturityValue = totalInterest + investvalue;
     }
     else {
-            // Get the formula code
+        // Get the formula code
     }
 
     const resizeWidth = window.innerWidth || document.body.clientWidth;
@@ -39,25 +38,7 @@ export default function Example() {
     };
 
     const grid1 = (<Box pad="small" background="light-1">
-        <Box pad="small">
-            <Box align="center" pad="medium" gap="large" direction="row">
-                <RadioButton
-                    color="c#96"
-                    label="Simple Interest"
-                    name="name"
-                    value="option 1"
-                    checked={selected === 'option 1'}
-                    onChange={event => setselected(event.target.value)}
-                />
-                <RadioButton
-                    label="Compound Interest"
-                    name="name"
-                    value="option 2"
-                    checked={selected === 'option 2'}
-                    onChange={event => setselected(event.target.value)}
-                />
-            </Box>
-
+        <Box pad="large" gap="large">
             <Box direction="row" align="baseline" gap="medium">
                 <Heading level={5}> Total Investment </Heading>
                 <TextInput
@@ -70,15 +51,16 @@ export default function Example() {
             <RangeInput
                 style={{ width: "400px" }}
                 min={0}
-                max={100000}
+                max={1000000}
                 step={1}
                 value={investvalue}
                 onChange={event => setinvestvalue(event.target.value)}
             />
             <Box direction="column" align="baseline" gap="small">
+
                 <Box direction="row" align="baseline" gap="medium">
                     {/* <Text wordBreak="normal"> Monthly Invstment </Text> */}
-                    <Heading level={5}> Rate of Interest </Heading>
+                    <Heading level={5}> Rate of Interest (P.A) </Heading>
                     <TextInput
                         size="small"
                         placeholder="type here"
@@ -130,7 +112,6 @@ export default function Example() {
                                 value: totalInterest,
                                 label: 'totalInterest',
                                 "color": "grey",
-                                // onHover: "(true) => {<Text> Total</Text>}"
                             },
                             {
                                 value: maturityValue,
@@ -149,33 +130,35 @@ export default function Example() {
                     )
             }
         </Box>)
-
-
     return (
-        <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" gap="medium">
-            { bigScreen === true ?
-                <Grid
-                    columns={{
-                        count: 2,
-                        size: 'auto',
-                    }}
-                    gap="medium"
-                >
-                    {grid1}
-                    {grid2}
-                </Grid>
-                :
-                < Grid
-                    rows={{
-                        count: 2,
-                        size: 'auto',
-                    }}
-                    gap="medium"
-                >
-                    {grid1}
-                    {grid2}
-                </Grid>
-            }
-        </Box >
+        <React.Fragment>
+            <PageHeader title="Fixed Deposit Calculator" subTitle="Calculate your future investments" />
+            {/* https://groww.in/calculators/fd-calculator/ */}
+            <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" gap="medium">
+                {bigScreen === true ?
+                    <Grid
+                        columns={{
+                            count: 2,
+                            size: 'auto',
+                        }}
+                        gap="medium"
+                    >
+                        {grid1}
+                        {grid2}
+                    </Grid>
+                    :
+                    < Grid
+                        rows={{
+                            count: 2,
+                            size: 'auto',
+                        }}
+                        gap="medium"
+                    >
+                        {grid1}
+                        {grid2}
+                    </Grid>
+                }
+            </Box >
+        </React.Fragment>
     );
 }

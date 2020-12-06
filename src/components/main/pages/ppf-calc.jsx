@@ -2,6 +2,7 @@ import React, { useState, useRef } from 'react';
 import { Avatar, RadioButton, Grid, Select, Button, Grommet, Header, Heading, Box, Menu, Text, Form, FormField, TextInput, grommet } from 'grommet-v2';
 import { CodeSandbox, Grommet as GrommetIcon, Menu as MenuIcon } from 'grommet-icons';
 import MainTable from './MainTable';
+import PageHeader from '../../common/page-header';
 
 
 // 7 Arrays
@@ -15,7 +16,7 @@ import MainTable from './MainTable';
 // 7. withdraw,
 
 var chart_data = [];
-export default function PPFCalc() {
+export default function PPFCalculator() {
     const SerialArray = [];
     const OpeningBalance = [];
     const AmountDeposited = [];
@@ -122,6 +123,7 @@ export default function PPFCalc() {
 
     return (
         <React.Fragment>
+            <PageHeader title="Public Provident Fund Calculator" subTitle="Calculate your future investments" />
             <Box align="center" responsive pad={{ horizontal: "200px" }} gap="large" pad="xlarge">
                 <Box align="center" responsive background="light-1" pad="small" margin={{ bottom: "15px" }}>
                     <Text size="18px" weight="normal" color="#c96" s>PPF Current Interest Rate is 7.1%</Text>
@@ -152,7 +154,7 @@ export default function PPFCalc() {
                                 placeholder="Amount to be deposited"
                             />
                         </FormField>
-                        <FormField htmlFor="interest" name="four" label="Current Interest Rate in %" background="white" color="white">
+                        <FormField htmlFor="interest" name="four" label="Current Interest Rate" background="white" color="white">
                             <TextInput
                                 id="interest"
                                 name="interest"

@@ -2,7 +2,6 @@ import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
 import isotope from 'isotope-layout';
 import imagesLoaded from 'imagesloaded';
-import { Calculator } from 'grommet-icons';
 
 import store from '../store';
 
@@ -284,7 +283,7 @@ class Landing extends Component {
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/pord'}>
                                                         <div className="icon-box">
                                                             <i className="icon-clone-1"></i>
-                                                            <h4>Post Office Recurring Deposit Cal</h4>
+                                                            <h4>Post Office Recurring Deposit Calc</h4>
                                                             <p>Post Office Recurring Deposits are deposits that allow you to save regularly on a monthly basis.</p>
                                                         </div>
                                                     </Link>
@@ -299,7 +298,7 @@ class Landing extends Component {
                                                         </div>
                                                     </Link>
                                                 </div>
-                                                    {/* 12th Calc */}
+                                                {/* 12th Calc */}
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/nsc'}>
                                                         <div className="icon-box">
@@ -318,37 +317,38 @@ class Landing extends Component {
 
                         <section className="section section-support section-dark">
                             <div className="container molla-lz text-center" style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/assets/images/demos-img/support_bg.jpg)` }}>
-                                <h2>Outstanding Support Center<span className="fw-400">+</span>Extensive Documentation</h2>
-                                <p>Support is one of our priorities, our dedicatated support<br />will be waiting for you if you have any questions.</p>
+                                <h2>Are you ready to Invest?</h2>
+                                <p>We bring you MoneyPlanned to help you with the investment<br />500+ women will get free subscripton for 3 months to pull off her investment goals.</p>
+                                <p><Link className="btn btn-primary" to="#"><i className="icon-shopping-cart"></i>Go to Investment Module</Link></p>
                             </div>
                         </section>
-                        <section className="section section-light section-ready container text-center">
+                        {/* <section className="section section-light section-ready container text-center">
                             <h2 className="mb-1">Molla Is Ready To Use. Get It Now!</h2>
                             <p>DON'T FORGET TO APPRECIATE OUR WORK. RATE US NOW!</p>
                             <div className="star-rating pb-1" style={{ marginBottom: '1.5rem' }}>
                                 <i className="icon-star"></i><i className="icon-star"></i><i className="icon-star"></i><i className="icon-star"></i><i className="icon-star"></i>
+                                <Link className="btn btn-primary btn-outline" to="#"><p>Go to Investment Module</p></Link>
                             </div>
-                            <p><Link className="btn btn-primary btn-outline" to="#"><i className="icon-shopping-cart"></i>Buy Molla</Link></p>
-                        </section>
+                        </section> */}
                     </div>
 
-                    <footer id="footer" className="container-lg">
-                        <div className="row">
-                            <div className="col-md-6 text-center text-md-left mb-1 mb-md-0">
-                                <p className="copyright mb-0">Copyright © {(new Date()).getFullYear()} Molla Store. All Rights Reserved.<Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link></p>
-                            </div>
-                            <div className="col-md-6 text-center text-md-right social-icons">
-                                <label className="mr-3">Social Media</label>
-                                <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
-                                <Link to="#" title="Twitter"><i className="icon-twitter"></i></Link>
-                                <Link to="#" title="Instagram"><i className="icon-instagram"></i></Link>
-                                <Link to="#" title="Youtube"><i className="icon-youtube"></i></Link>
-                                <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link>
-                            </div>
-                        </div>
-                    </footer>
+                            <footer id="footer" className="container-lg">
+                                <div className="row">
+                                    <div className="col-md-6 text-center text-md-left mb-1 mb-md-0">
+                                        <p className="copyright mb-0">Copyright © {(new Date()).getFullYear()} Molla Store. All Rights Reserved.<Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link></p>
+                                    </div>
+                                    <div className="col-md-6 text-center text-md-right social-icons">
+                                        <label className="mr-3">Social Media</label>
+                                        <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
+                                        <Link to="#" title="Twitter"><i className="icon-twitter"></i></Link>
+                                        <Link to="#" title="Instagram"><i className="icon-instagram"></i></Link>
+                                        <Link to="#" title="Youtube"><i className="icon-youtube"></i></Link>
+                                        <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link>
+                                    </div>
+                                </div>
+                            </footer>
 
-                    <MobileMenu />
+                            <MobileMenu />
                 </div>
             </React.Fragment>
         )

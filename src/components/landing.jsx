@@ -8,6 +8,7 @@ import store from '../store';
 import MobileMenu from './common/header/common/mobile-menus/menu-3';
 import OuterOverlay from './common/overlay/outer-overlay';
 import { Box, Text, Heading } from 'grommet-v2';
+import { Info } from 'grommet-icons'
 
 // import Utils
 import { isotopeLoad, scrollToElement, mobileMenu } from '../utils/utils';
@@ -46,7 +47,6 @@ class Landing extends Component {
     }
 
     render() {
-        console.log("test", process.env.PUBLIC_URL);
         return (
             <React.Fragment>
                 <OuterOverlay />
@@ -78,16 +78,16 @@ class Landing extends Component {
                         <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
                             <div className="banner-text text-center">
-                                <Heading level={2}>Getting started</Heading>
-                                <Heading level={5}>In this Section , you will learn about most popular saving and investment options avalable</Heading>
-                                <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}>Explore Our First Module</Link></p>
+                                <Text color="black" size="46px" weight={500}>Getting started</Text>
+                                <Heading level={5}>Here's your first step towards Financial Independence !! </Heading>
+                                <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="16px" weight={650}>Explore Our First Module</Text></Link></p>
                             </div>
                         </section>
                         {/* Starting of - First Module margin={{ top: "25px", bottom: "25px" }} */}
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-demos text-center container-lg"  >
                                 <h2>Here goes our very first Module on Learning</h2>
-                                <p>In this Section , you will learn about most populat saving and investment options avalable</p>
+                                <p>In this Section , you will learn about most popular saving and investment options available</p>
                                 <div className="demo-filter menu" style={{
                                     display: 'flex',
                                     flexDirection: 'row',
@@ -316,10 +316,13 @@ class Landing extends Component {
                         </Box>
 
                         <section className="section section-support section-dark">
-                            <div className="container molla-lz text-center" style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/assets/images/demos-img/support_bg.jpg)` }}>
+                            <div className="text-center">
+                                <Box margin="medium" pad="small" justify="center" align="center">
+                                    <Info color="#c96" size="large" />
+                                </Box>
                                 <h2>Are you ready to Invest?</h2>
                                 <p>We bring you MoneyPlanned to help you with the investment<br />500+ women will get free subscripton for 3 months to pull off her investment goals.</p>
-                                <p><Link className="btn btn-primary" to="#"><i className="icon-shopping-cart"></i>Go to Investment Module</Link></p>
+                                <p><Link className="btn btn-primary" to={process.env.PUBLIC_URL + '/invest/moneyplanned'}>Go to Investment Module</Link></p>
                             </div>
                         </section>
                         {/* <section className="section section-light section-ready container text-center">
@@ -332,23 +335,23 @@ class Landing extends Component {
                         </section> */}
                     </div>
 
-                            <footer id="footer" className="container-lg">
-                                <div className="row">
-                                    <div className="col-md-6 text-center text-md-left mb-1 mb-md-0">
-                                        <p className="copyright mb-0">Copyright © {(new Date()).getFullYear()} Molla Store. All Rights Reserved.<Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link></p>
-                                    </div>
-                                    <div className="col-md-6 text-center text-md-right social-icons">
-                                        <label className="mr-3">Social Media</label>
-                                        <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
-                                        <Link to="#" title="Twitter"><i className="icon-twitter"></i></Link>
-                                        <Link to="#" title="Instagram"><i className="icon-instagram"></i></Link>
-                                        <Link to="#" title="Youtube"><i className="icon-youtube"></i></Link>
-                                        <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link>
-                                    </div>
-                                </div>
-                            </footer>
+                    <footer id="footer" className="container-lg">
+                        <div className="row">
+                            <div className="col-md-6 text-center text-md-left mb-1 mb-md-0">
+                                <p className="copyright mb-0">Copyright © {(new Date()).getFullYear()} Molla Store. All Rights Reserved.<Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link></p>
+                            </div>
+                            <div className="col-md-6 text-center text-md-right social-icons">
+                                <label className="mr-3">Social Media</label>
+                                <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
+                                <Link to="#" title="Twitter"><i className="icon-twitter"></i></Link>
+                                <Link to="#" title="Instagram"><i className="icon-instagram"></i></Link>
+                                <Link to="#" title="Youtube"><i className="icon-youtube"></i></Link>
+                                <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link>
+                            </div>
+                        </div>
+                    </footer>
 
-                            <MobileMenu />
+                    <MobileMenu />
                 </div>
             </React.Fragment>
         )

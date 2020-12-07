@@ -24,7 +24,6 @@ if (resizeWidth > 1000) {
 
 
 export default function Types({ types_data, name }) {
-    console.log("<> yooooooo", types_data)
     return (
         <React.Fragment>
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">

@@ -221,9 +221,7 @@ export const stickyContentHandle = () => {
  */
 export const scrollTop = function() {
     let scrollTop = document.querySelector('#scroll-top');
-    console.log("querySelector Searches for Button with ID #scroll-top ->", scrollTop)
     document.addEventListener("scroll", function() {
-        console.log("Page offSet Y axis vertical Scroll Bar Value ->", window.pageYOffset)
         if (window.pageYOffset >= 400) { 
             scrollTop.classList.add('show');
         } else {

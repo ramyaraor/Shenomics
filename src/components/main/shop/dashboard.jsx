@@ -5,14 +5,16 @@ import { Link } from 'react-router-dom';
 // import Custom Components
 import PageHeader from '../../common/page-header';
 import Breadcrumb from '../../common/breadcrumb';
+import QA from '../pages/components/0_QuestionAnswer';
+import { moneyPlannedPhilosophy, whyMoneyPlanned, servicesOfMoneyPlanned } from '../../../mock_data/data.jsx';
 
 class DashBoard extends Component {
     render() {
-        return(
+        return (
             <div className="main">
-                <PageHeader title="My Account" subTitle="Shop"/>
-                <Breadcrumb title="My Account" parent1={ ["Shop","shop/sidebar/list"] } adClass="mb-3"/>
-
+                <PageHeader title="Wondering from where to begin?" subTitle="We're introducing you MoneyPlanned... to begin your investment!" />
+                {/* <Breadcrumb title="My Account" parent1={["Shop", "shop/sidebar/list"]} adClass="mb-3" /> */}
+                <Breadcrumb title="MoneyPlanned" parent1={["Test", "Invest/MoneyPlanned"]} adClass="mb-3" />
                 <div className="page-content">
                     <div className="dashboard">
                         <div className="container">
@@ -22,47 +24,39 @@ class DashBoard extends Component {
                                         <aside className="col-md-4 col-lg-3">
                                             <TabList>
                                                 <Tab className="nav-item">
-                                                    <span className="nav-link">Dashboard</span>
+                                                    <span className="nav-link">Philosophy behind MoneyPlanned</span>
                                                 </Tab>
 
                                                 <Tab className="nav-item">
-                                                    <span className="nav-link">Orders</span>
+                                                    <span className="nav-link">Why MoneyPlanned?</span>
                                                 </Tab>
 
                                                 <Tab className="nav-item">
-                                                    <span className="nav-link">Downloads</span>
+                                                    <span className="nav-link">Services offered by MoneyPlanned</span>
                                                 </Tab>
 
                                                 <Tab className="nav-item">
-                                                    <span className="nav-link">Addresses</span>
+                                                    <span className="nav-link">Free Subscripton Details</span>
                                                 </Tab>
 
                                                 <Tab className="nav-item">
-                                                <span className="nav-link">Account Details</span>
-                                                </Tab>
-
-                                                <Tab className="nav-item">
-                                                    <Link to="#" className="nav-link">Sign Out</Link>
+                                                    <span className="nav-link">Support</span>
                                                 </Tab>
                                             </TabList>
                                         </aside>
-                                        
-                                        <div className="col-md-8 col-lg-9" style={ {marginTop: "1rem"} }>
+
+                                        <div className="col-md-8 col-lg-9" style={{ marginTop: "1rem" }}>
                                             <div className="tab-pane">
                                                 <TabPanel>
-                                                    <p>Hello <span className="font-weight-normal text-dark">User</span> (not <span className="font-weight-normal text-dark">User</span>? <Link to="#">Log out</Link>) 
-                                                    <br />
-                                                    From your account dashboard you can view your <Link to="#tab-orders" className="tab-trigger-link link-underline">recent orders</Link>, manage your <Link to="#tab-address" className="tab-trigger-link">shipping and billing addresses</Link>, and <Link to="#tab-account" className="tab-trigger-link">edit your password and account details</Link>.</p>
+                                                    <QA qa_data={moneyPlannedPhilosophy} />
                                                 </TabPanel>
 
                                                 <TabPanel>
-                                                    <p>No order has been made yet.</p>
-                                                    <Link to={ `${process.env.PUBLIC_URL}/shop/siebar/list`} className="btn btn-outline-primary-2"><span>GO SHOP</span><i className="icon-long-arrow-right"></i></Link>
+                                                    <QA qa_data={whyMoneyPlanned} />
                                                 </TabPanel>
 
                                                 <TabPanel>
-                                                    <p>No downloads available yet.</p>
-                                                    <Link to={ `${process.env.PUBLIC_URL}/shop/sidebar/list`} className="btn btn-outline-primary-2"><span>GO SHOP</span><i className="icon-long-arrow-right"></i></Link>
+                                                    <QA qa_data={servicesOfMoneyPlanned} />
                                                 </TabPanel>
 
                                                 <TabPanel>
@@ -80,7 +74,7 @@ class DashBoard extends Component {
                                                                     New York, NY 10001<br />
                                                                     1-234-987-6543<br />
                                                                     yourmail@mail.com<br />
-                                                                    <Link to="#">Edit <i className="icon-edit"></i></Link></p>
+                                                                        <Link to="#">Edit <i className="icon-edit"></i></Link></p>
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -91,13 +85,12 @@ class DashBoard extends Component {
                                                                     <h3 className="card-title">Shipping Address</h3>
 
                                                                     <p>You have not set up this type of address yet.<br />
-                                                                    <Link to="#">Edit <i className="icon-edit"></i></Link></p>
+                                                                        <Link to="#">Edit <i className="icon-edit"></i></Link></p>
                                                                 </div>
                                                             </div>
                                                         </div>
                                                     </div>
                                                 </TabPanel>
-
                                                 <TabPanel>
                                                     <form action="#">
                                                         <div className="row">
@@ -126,7 +119,7 @@ class DashBoard extends Component {
                                                         <input type="password" className="form-control" />
 
                                                         <label>Confirm new password</label>
-                                                        <input type="password" className="form-control mb-2"/>
+                                                        <input type="password" className="form-control mb-2" />
 
                                                         <button type="submit" className="btn btn-outline-primary-2">
                                                             <span>SAVE CHANGES</span>

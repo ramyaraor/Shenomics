@@ -20,21 +20,12 @@ export default class AutoCompletedText extends React.Component {
         if (value.length > 0) {
             const regex = new RegExp(`^${value}`, 'i');
             suggestions = countries.sort().filter(v => regex.test(v));
-            console.log("regex {}", regex);
-            console.log("suggestions {}", suggestions);
-            console.log("suggestions.length {}", suggestions.length);
 
         }
-        // this.setState(() => ({
-        //     suggestions,
-        //     text: value
-        // }))
-        // console.log("text {} in state", this.state.text);
-        // console.log("sugsestions  {} in state", this.state.suggestions);
 
         this.setState({ suggestions, text: value }, () => {
-            console.log("text {} in state", this.state.text);
-            console.log("sugsestions  {} in state", this.state.suggestions);
+            // console.log("text {} in state", this.state.text);
+            // console.log("sugsestions  {} in state", this.state.suggestions);
         });
     }
 
@@ -48,9 +39,6 @@ export default class AutoCompletedText extends React.Component {
         // console.log("i have been called ")
         // const redirection = false;
         this.setState({ suggestions: [], text: value, redirection: Boolean }, () => {
-            console.log("text {} in state", this.state.text);
-            console.log("suggestions  {} in state", this.state.suggestions);
-            console.log("Boolean {}", this.state.redirection);
         });
         //   if ( suggestions !== null || text !== null )
         //   {

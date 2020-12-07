@@ -1,6 +1,5 @@
 import React from 'react';
 import { Box, DataTable, grommet, Grommet, Text, Meter } from "grommet-v2";
-import { data } from './PointsList';
 import { FormAttachment } from 'grommet-icons';
 
 

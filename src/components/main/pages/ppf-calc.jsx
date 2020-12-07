@@ -110,9 +110,6 @@ export default function PPFCalculator() {
         });
 
         totalClosingBalance = DATA[DATA.length - 1]["ClosingBalance"];
-        console.log(`Total interest earned is ${totalInterestEarned}`);
-        console.log(`Total amount deposited is ${totalAmountDeposited}`);
-        console.log(`Total closing balance is ${totalClosingBalance}`);
         ref.current.refreshData(DATA, columns);
 
         chart_data.push(totalAmountDeposited);

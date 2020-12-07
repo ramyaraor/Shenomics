@@ -147,7 +147,7 @@ import Documentation from './components/docs';
 
 // import Utils
 import { initFunctions } from './utils/utils';
-import { Money } from 'grommet-icons';
+import DashBoard from './components/main/shop/dashboard';
 
 export class Root extends Component {
     constructor(props) {
@@ -285,6 +285,8 @@ export class Root extends Component {
                                         <Route exact path={`${process.env.PUBLIC_URL}/calculate/potd`} component={POTD_Calculator} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/calculate/pord`} component={PORD_Calculator} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/calculate/pomis`} component={POMIS_Calculator} />
+
+                                        <Route exact path={`${process.env.PUBLIC_URL}/invest/moneyplanned`} component={ DashBoard } />
                                         
 
                                         {/* Shop Pages */}

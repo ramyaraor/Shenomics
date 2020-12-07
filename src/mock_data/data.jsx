@@ -3293,11 +3293,26 @@ export const stocks_adv_glossary = [
 ];
 
 
+export const moneyPlannedPhilosophy = [{
+    question: "Can we put our hand on our heart and say that we are 100% financially planned for the future?",
+
+    answers: ["We are 100% planned for today; no doubt. We may be 100% planned for the next month or six months down the line.But we are NEVER really 100% financially planned for the future all by ourselves. No matter how well we think we may be doing, we might reach a 99.9% but never a 100%. ", "By definition and by design, financial planning starts with YOUR GOALS. It is not the investments, the deposits, the savings accounts, the stocks or the bonds that we care about. We care about OUR GOALS.", "Be it buying that dream home, that dream holiday home, that luxurious car, that plush retirement, that memorable vacation, or the best education for your child or for yourself.", "It is the vision that you have your life that you care about. Your dreams and aspirations for the life that you want to lead are your “end goals”. All else is but a means to achieve the same.", "Our mission at MoneyPlanned is to help you fulfill the vision that you have for your financial life. ", "We are here to help you live your dreams with effortless ease."]
+}];
+
+export const whyMoneyPlanned = [{
+
+    question: "Why MoneyPlanned?",
+
+    answers: ["Planning your finances may not be the most interesting thing you do. Many would prefer visiting a dentist over planning their finances on an excel sheet. It is indeed pain-staking, ineffective, non-optimal, and extremely boring.", "But what if optimizing your finances can feel like a breath of fresh air?", "MoneyPlanned is a super-app plan, execute, and track your financial goals; all in one place. ", "It brings your entire financial footprint under one app by allowing you to link any financial account to your goals thereby providing intelligent insights and recommendations to achieve your goals faster and smarter. ", "MoneyPlanned makes your financial life as easy as it can get. Our aim is to help you establish a beautiful and happy relationship with your money."]
+}];
 
 
+export const servicesOfMoneyPlanned = [{
 
+    question: "What are the services offered by MoneyPlanned? ",
 
-
+    answers: ["MoneyPlanned is an advanced technology platform that helps you plan like a pro without having to be one. ", "MoneyPlanned helps you plan your goals, intuitively and efficiently, in a way that suits you best. With parameters like market volatility, inflation, and tax implications factored in, you can only do better than your plans. ", "Link your bank accounts, investment accounts from other online platforms, trading accounts, etc to your goals with security and safety. You can execute your financial goal plans with the best investments and deposits along with tracking your goals real-time to see them through completion. ", "With the power of AI and ML, we also help create the best financial portfolio for you to unleash your full financial potential. ", "MoneyPlanned is perhaps the only App for finances you need on your phone.", "Whats more? Improve your Money IQ and EQ on the go with our nuggets of wisdom and fresh inspiration. ", "All this and much more at the price of lunch. "]
+}];
 
 
 

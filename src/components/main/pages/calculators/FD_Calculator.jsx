@@ -11,25 +11,27 @@ export default function FD_Calculator() { // done
     const [active, setActive] = React.useState(0);
     const [label, setLabel] = React.useState('');
 
-    var totalInterest = null;
-    var maturityValue = null;
+    var totalInterest, finalInvestment, maturityValue;
     if (investvalue !== 0) {
         totalInterest = parseInt((investvalue * ((interest) / 100)) * time)
         maturityValue = parseInt(totalInterest) + parseInt(investvalue);
+        finalInvestment = Number(investvalue);
     }
-
+    // resizer
     const resizeWidth = window.innerWidth || document.body.clientWidth;
-    var resizer;
-    var bigScreen;
-    var RangeInputWidth;
+    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
     if (resizeWidth > 1000) {
         resizer = "370px";
         RangeInputWidth = "400px"
+        headingWidth = "500px"
         bigScreen = true;
+        textSize = "20px";
     } else {
         resizer = "0px";
-        RangeInputWidth = "300px"
+        RangeInputWidth = "280px"
         bigScreen = false;
+        headingWidth = "600px";
+        textSize = "16px";
     }
 
     const grid1 = (<Box pad="small" background="light-1" elevation="small">
@@ -37,7 +39,7 @@ export default function FD_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small" >
-                    <Heading style={{ width: "300px" }} level={5}> Total Investment </Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Total Investment </Heading>
                     <TextInput
                         size="small"
                         placeholder="type here"
@@ -57,7 +59,7 @@ export default function FD_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: "300px" }} level={5}> Rate of Interest (P.A) </Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Rate of Interest (P.A) </Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -77,7 +79,7 @@ export default function FD_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: "300px" }} level={5}> Time Period in Years</Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Time Period in Years</Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -104,13 +106,13 @@ export default function FD_Calculator() { // done
                 (maturityValue !== null) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size="20px " weight={550}>Total Investment - {formatter(investvalue)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Maturity Value - {formatter(maturityValue)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Investment - {formatter(investvalue)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Value - {formatter(maturityValue)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center">
-                                Total Interest Earned <br />
+                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                Interest Earned - {formatter(totalInterest)}<br />
                             </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign:"center"}}>
+                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
                                 {convertNumberToWords(totalInterest)}
                             </Text>
                         </Box>
@@ -126,11 +128,11 @@ export default function FD_Calculator() { // done
                                     },
                                 },
                                 {
-                                    value: investvalue,
+                                    value: finalInvestment,
                                     label: 'investvalue',
                                     "color": "#c96",
                                     onHover: over => {
-                                        setActive(over ? formatter(investvalue) : 0);
+                                        setActive(over ? formatter(finalInvestment) : 0);
                                         setLabel(over ? 'Invested' : undefined);
                                     },
                                 }]}
@@ -141,8 +143,8 @@ export default function FD_Calculator() { // done
                             />
                             <Box align="center">
                                 <Box direction="row" pad={{ bottom: 'xsmall' }}>
-                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign:"center"}}>
-                                    {label || undefined} <br/>
+                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign: "center" }}>
+                                        {label || undefined} <br />
                                         {active || undefined}
                                     </Text>
                                 </Box>

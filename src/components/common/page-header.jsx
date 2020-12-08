@@ -3,7 +3,6 @@ import React, { Component } from 'react';
 class PageHeader extends Component {
     render() {
         const { title, subTitle, background = "url(assets/images/page-header-bg.jpg)", type } = this.props;
-        console.log("true <>", true);
         return (
             <React.Fragment>
                 { type === true ? (

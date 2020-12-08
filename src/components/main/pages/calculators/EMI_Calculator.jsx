@@ -11,11 +11,8 @@ export default function EMI_Calculator() { // done
     const [active, setActive] = React.useState(0);
     const [label, setLabel] = React.useState('');
 
-    var monthlyEMIval = null;
-    var totalInterestVal = null;
-    var totalAmountVal = null;
-    if (investvalue !== 0) {
-        if (investvalue >= 100000 && interest >= 1) {
+    var monthlyEMIval, totalInterestVal, totalAmountVal, loanBorrowed;
+    if (investvalue >= 100000 && interest >= 1) {
             let n = time * 12;
             let i = interest / (100 * 12);
         
@@ -24,21 +21,28 @@ export default function EMI_Calculator() { // done
             );
             totalInterestVal = monthlyEMIval * time * 12 - investvalue;
             totalAmountVal = monthlyEMIval * time * 12;
-    }
+            loanBorrowed = Number(totalAmountVal - totalInterestVal);
+
+
+        console.log("totalInterestVal <>", totalInterestVal);
+        console.log("investvalue <>", investvalue);
+        console.log("loanBorrowed", loanBorrowed);
 }
 
     const resizeWidth = window.innerWidth || document.body.clientWidth;
-    var resizer;
-    var bigScreen;
-    var RangeInputWidth;
+    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
     if (resizeWidth > 1000) {
         resizer = "370px";
         RangeInputWidth = "400px"
+        headingWidth = "500px"
         bigScreen = true;
+        textSize = "20px";
     } else {
         resizer = "0px";
         RangeInputWidth = "300px"
         bigScreen = false;
+        headingWidth = "700px";
+        textSize = "18px";
     }
 
     const grid1 = (<Box pad="small" background="light-1" elevation="small">
@@ -46,7 +50,7 @@ export default function EMI_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small" >
-                    <Heading style={{ width: "300px" }} level={5}> Borrowed Amount </Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Borrowed Amount </Heading>
                     <TextInput
                         size="small"
                         placeholder="type here"
@@ -66,7 +70,7 @@ export default function EMI_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: "300px" }} level={5}> Rate of Interest (P.A) </Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Rate of Interest (P.A) </Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -86,7 +90,7 @@ export default function EMI_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: "300px" }} level={5}> Loan Tenure</Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Loan Tenure</Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -110,12 +114,12 @@ export default function EMI_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (totalAmountVal !== null) ? (
+                (totalInterestVal >= 1) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size="20px " weight={550}>Principal Amount - {formatter(investvalue)} </Text>
-                        <Text color="#c96" size="20px " weight={550}>Total Interest - {formatter(totalInterestVal)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Total Amount Paid - {formatter(totalAmountVal)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Principal Amount - {formatter(investvalue)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Interest - {formatter(totalInterestVal)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Amount Paid - {formatter(totalAmountVal)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
                             <Text size="20px" weight={550} alignSelf="center">
                                 Monthly EMI - {formatter(monthlyEMIval)}<br />
@@ -127,11 +131,11 @@ export default function EMI_Calculator() { // done
                         <Stack anchor="center">
                             <Meter
                                 values={[{
-                                    value: investvalue,
+                                    value: loanBorrowed,
                                     label: 'Loan',
                                     "color": "#c96",
                                     onHover: over => {
-                                        setActive(over ? formatter(investvalue) : 0);
+                                        setActive(over ? formatter(loanBorrowed) : 0);
                                         setLabel(over ? 'Loan' : undefined);
                                     },
                                 },

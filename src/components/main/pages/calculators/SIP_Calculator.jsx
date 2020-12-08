@@ -21,13 +21,9 @@ export default function MF_Calculator() { // done
             var months = time * 12;
             var sip = Math.round(investvalue * ((Math.pow(1 + MonthlyROI, months) - 1) / MonthlyROI) * (1 + MonthlyROI));
         
-              investedAmountVal = investvalue * time * 12;
-              wealthGainedVal = sip - investedAmountVal;
+              investedAmountVal = parseInt(investvalue * time * 12);
+              wealthGainedVal = parseInt(sip - investedAmountVal);
               totalValue = sip;
-
-        console.log("<> investedAmountVal ", investedAmountVal);
-        console.log("<> wealthGainedVal ", wealthGainedVal);
-        console.log("<> totalValue ", totalValue);
 }
 
     const resizeWidth = window.innerWidth || document.body.clientWidth;
@@ -49,7 +45,7 @@ export default function MF_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small" >
-                    <Heading style={{ width: "300px" }} level={5}> Total Investment </Heading>
+                    <Heading style={{ width: "300px" }} level={5}> Monthly Investment </Heading>
                     <TextInput
                         size="small"
                         placeholder="type here"
@@ -60,7 +56,7 @@ export default function MF_Calculator() { // done
                 <RangeInput
                     style={{ width: RangeInputWidth }}
                     min={0}
-                    max={1000000}
+                    max={200000}
                     step={1}
                     value={investvalue}
                     onChange={event => setinvestvalue(event.target.value)}

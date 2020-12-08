@@ -39,10 +39,10 @@ export default function EMI_Calculator() { // done
         textSize = "20px";
     } else {
         resizer = "0px";
-        RangeInputWidth = "300px"
+        RangeInputWidth = "280px"
         bigScreen = false;
-        headingWidth = "700px";
-        textSize = "18px";
+        headingWidth = "600px";
+        textSize = "16px";
     }
 
     const grid1 = (<Box pad="small" background="light-1" elevation="small">

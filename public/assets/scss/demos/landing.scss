@@ -183,7 +183,6 @@ label {
 .demo-elem {
 	padding-bottom: 1rem;
 
-	
 	figure {
 		position: relative;
 		margin-left: .5rem;
@@ -345,11 +344,10 @@ section.banner {
 	}
 
 	.demo-elem { 
-		margin-bottom: 2rem; 
-		// background-color: white; 
+		margin-bottom: 3rem; 
 		> a { 
 			display: block; 
-			transition: transform .25s; 
+			transition: transform .55s; 
 		}
 
 		&:hover > a {
@@ -409,6 +407,10 @@ section.banner {
 	}
 }
 
+.img-box
+{
+	width: "200px";
+}
 // .section-elements .img-box { 
 // 	width: 100px; 
 // 	height: 50px; 

@@ -19,11 +19,14 @@ import style from './style.scss';
 
 const resizeWidth = window.innerWidth || document.body.clientWidth
 // const resizeHeight = window.innerHeight || document.body.clientHeight;
-var resizer;
+var resizer, headerfontSize;
 if (resizeWidth > 1000) {
     resizer = "200px";
+    headerfontSize = "22px"
 } else {
     resizer = "0px";
+    headerfontSize = "18px"
+
 }
 
 class Landing extends Component {
@@ -85,18 +88,18 @@ class Landing extends Component {
                         </section>
                         {/* Starting of - First Module margin={{ top: "25px", bottom: "25px" }} */}
                         <Box pad={{ horizontal: resizer }} background="light-1">
-                            <section className="section section-demos text-center container-lg"  >
+                            <section className="section section-demos text-center container-lg">
                                 <h2>Here goes our very first Module on Learning</h2>
                                 <p>In this Section , you will learn about most popular saving and investment options available</p>
-                                <div className="demo-filter menu" style={{
-                                    display: 'flex',
-                                    flexDirection: 'row',
+                                <div className="demo-filter menu" 
+                                style={{
                                     justifyContent: 'space-between',
-                                }}>
-                                    <Link to="#taxexemption" className="active" data-filter=".taxexemption" style={{ margin: '10px', fontSize: '20px' }}>Tax Exemption Schemes</Link>
-                                    <Link to="#popularinvests" data-filter=".popularinvests" style={{ margin: '10px', fontSize: '20px' }}>Popular Investment Options</Link>
-                                    <Link to="#govtschemes" data-filter=".govtschemes" style={{ margin: '10px', fontSize: '20px' }}>Government Schemes</Link>
-                                    <Link to="#others" data-filter=".others" style={{ margin: '10px', fontSize: '20px' }}>Others</Link>
+                                }}
+                                >
+                                    <Link to="#taxexemption" className="active" data-filter=".taxexemption" style={{ margin: '10px', fontSize: headerfontSize }}>Tax Exemption Schemes</Link>
+                                    <Link to="#popularinvests" data-filter=".popularinvests" style={{ margin: '10px', fontSize: headerfontSize }}>Popular Investment Options</Link>
+                                    <Link to="#govtschemes" data-filter=".govtschemes" style={{ margin: '10px', fontSize: headerfontSize }}>Government Schemes</Link>
+                                    <Link to="#others" data-filter=".others" style={{ margin: '10px', fontSize: headerfontSize }}>Others</Link>
                                 </div>
 
                                 <div className="row demos" id="scroll-to-content">
@@ -106,7 +109,7 @@ class Landing extends Component {
                                             <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 taxexemption" key={item.name}>
                                                 <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
-                                                        <Box pad={{ top: "20px", bottom: "20px" }} elevation="small">
+                                                        <Box pad={{ top: "20px", bottom: "20px" }} elevation="medium" background="white">
                                                             <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
                                                         </Box>
                                                     </div>

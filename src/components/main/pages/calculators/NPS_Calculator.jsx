@@ -17,25 +17,22 @@ export default function FD_Calculator() { // done
         var finalMaturityAmount = Math.round((investmentPerMonth * (Math.pow((1 + expectedReturns / 12 / 100), (60 - ageValue) * 12) - 1) / (expectedReturns / 12 / 100) * (1 + expectedReturns / 12 / 100)) * 0.6 / 100) * 100;
         var finalAnnuityAmount = Math.round((investmentPerMonth * (Math.pow((1 + expectedReturns / 12 / 100), (60 - ageValue) * 12) - 1) / (expectedReturns / 12 / 100) * (1 + expectedReturns / 12 / 100)) * 0.4 / 100) * 100;
     }
-
+    // resizer
     const resizeWidth = window.innerWidth || document.body.clientWidth;
-    var resizer;
-    var bigScreen;
-    var RangeInputWidth;
-    var headingWidth;
+    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
     if (resizeWidth > 1000) {
         resizer = "370px";
         RangeInputWidth = "400px"
-        bigScreen = true;
         headingWidth = "500px"
+        bigScreen = true;
+        textSize = "20px";
     } else {
         resizer = "0px";
-        RangeInputWidth = "300px"
+        RangeInputWidth = "280px"
         bigScreen = false;
-        headingWidth = "650px"
-
+        headingWidth = "600px";
+        textSize = "16px";
     }
-
     const grid1 = (<Box pad="small" background="light-1" elevation="small">
         <Box pad="large" gap="xlarge">
 
@@ -71,7 +68,7 @@ export default function FD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={0}
+                    min={1}
                     max={15}
                     step={0.5}
                     value={expectedReturns}
@@ -105,15 +102,15 @@ export default function FD_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (finalMaturityAmount !== null) ? (
+                (finalMaturityAmount >= 500) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size="20px " weight={550}>Total Investment - {formatter(finalTotalInvestment)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Interest  Earned - {formatter(finalexpectedReturns)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Maturity Vaue - {formatter(finalMaturityAmount)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(finalTotalInvestment)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Interest  Earned - {formatter(finalexpectedReturns)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Vaue - {formatter(finalMaturityAmount)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
                             <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
-                                Annuity Investment -  {formatter(finalAnnuityAmount)} <br />
+                                Annuity Investment - {formatter(finalAnnuityAmount)} <br />
                             </Text>
                             <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
                                 {convertNumberToWords(finalAnnuityAmount)}

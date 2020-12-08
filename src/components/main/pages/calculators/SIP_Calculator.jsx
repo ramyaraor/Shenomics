@@ -12,40 +12,39 @@ export default function MF_Calculator() { // done
     const [label, setLabel] = React.useState('');
 
     var totalInterest, investedAmountVal, wealthGainedVal, totalValue, maturityValue;
-    if (investvalue >= 500 && interest > 1 ) {
+    if (investvalue >= 500 && interest > 1) {
         maturityValue = Math.round(Math.pow(1 + interest / 100, time) * investvalue);
         totalInterest = Math.round(maturityValue - investvalue);
+        var MonthlyROI = interest / (100 * 12);
+        var months = time * 12;
+        var sip = Math.round(investvalue * ((Math.pow(1 + MonthlyROI, months) - 1) / MonthlyROI) * (1 + MonthlyROI));
 
-
-            var MonthlyROI = interest / (100 * 12);
-            var months = time * 12;
-            var sip = Math.round(investvalue * ((Math.pow(1 + MonthlyROI, months) - 1) / MonthlyROI) * (1 + MonthlyROI));
-        
-              investedAmountVal = parseInt(investvalue * time * 12);
-              wealthGainedVal = parseInt(sip - investedAmountVal);
-              totalValue = sip;
-}
-
+        investedAmountVal = parseInt(investvalue * time * 12);
+        wealthGainedVal = parseInt(sip - investedAmountVal);
+        totalValue = sip;
+    }
+    // resizer
     const resizeWidth = window.innerWidth || document.body.clientWidth;
-    var resizer;
-    var bigScreen;
-    var RangeInputWidth;
+    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
     if (resizeWidth > 1000) {
         resizer = "370px";
         RangeInputWidth = "400px"
+        headingWidth = "500px"
         bigScreen = true;
+        textSize = "20px";
     } else {
         resizer = "0px";
-        RangeInputWidth = "300px"
+        RangeInputWidth = "280px"
         bigScreen = false;
+        headingWidth = "600px";
+        textSize = "16px";
     }
-
     const grid1 = (<Box pad="small" background="light-1" elevation="small">
         <Box pad="large" gap="xlarge">
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small" >
-                    <Heading style={{ width: "300px" }} level={5}> Monthly Investment </Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Monthly Investment </Heading>
                     <TextInput
                         size="small"
                         placeholder="type here"
@@ -55,7 +54,7 @@ export default function MF_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={0}
+                    min={100}
                     max={200000}
                     step={1}
                     value={investvalue}
@@ -65,7 +64,7 @@ export default function MF_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: "300px" }} level={5}> Rate of Interest (P.A) </Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Rate of Interest (P.A) </Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -75,7 +74,7 @@ export default function MF_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={0}
+                    min={1}
                     max={30}
                     step={0.5}
                     value={interest}
@@ -85,7 +84,7 @@ export default function MF_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: "300px" }} level={5}> Time Period in Years</Heading>
+                    <Heading style={{ width: headingWidth }} level={5} >  Time Period in Years <br />(every month for x years)</Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -109,16 +108,16 @@ export default function MF_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (maturityValue !== null) ? (
+                (maturityValue >= 100) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size="20px " weight={550}>Total Investment - {formatter(investedAmountVal)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Maturity Value - {formatter(totalValue)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(investedAmountVal)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(totalValue)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center">
-                                Total Interest Earned {formatter(wealthGainedVal)}<br />
+                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
+                                Interest Earned {formatter(wealthGainedVal)}<br />
                             </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign:"center"}}>
+                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
                                 {convertNumberToWords(wealthGainedVal)}
                             </Text>
                         </Box>
@@ -149,8 +148,8 @@ export default function MF_Calculator() { // done
                             />
                             <Box align="center">
                                 <Box direction="row" pad={{ bottom: 'xsmall' }}>
-                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign:"center"}}>
-                                    {label || undefined} <br/>
+                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign: "center" }}>
+                                        {label || undefined} <br />
                                         {active || undefined}
                                     </Text>
                                 </Box>

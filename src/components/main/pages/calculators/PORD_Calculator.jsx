@@ -7,35 +7,36 @@ import { formatter } from './0_fomatter';
 export default function PORD_Calculator() { // done
     const [investvalue, setinvestvalue] = React.useState(1000)
     const [interest, setinterest] = React.useState(5.8);
-    const [time, settime] = React.useState(10);
+    const [time, settime] = React.useState(5);
     const [active, setActive] = React.useState(0);
     const [label, setLabel] = React.useState('');
 
     var maturityValue = 0;
     var TI, ER;
 
-  if (investvalue >= 500 && interest >= 1) {
-      for (let i = 1; i <= time * 12; i++) {
-        let temp = investvalue * Math.pow(1 + interest / 400, (4 * i) / 12);
-        maturityValue = Math.round(maturityValue + temp);
-      }
-      TI = investvalue * time * 12;
-      ER = Math.round(maturityValue - TI);
+    if (investvalue >= 500 && interest >= 1) {
+        for (let i = 1; i <= time * 12; i++) {
+            let temp = investvalue * Math.pow(1 + interest / 400, (4 * i) / 12);
+            maturityValue = Math.round(maturityValue + temp);
+        }
+        TI = investvalue * time * 12;
+        ER = Math.round(maturityValue - TI);
     }
-
-
+    // resizer
     const resizeWidth = window.innerWidth || document.body.clientWidth;
-    var resizer, bigScreen, RangeInputWidth, headingWidth;
+    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
     if (resizeWidth > 1000) {
         resizer = "370px";
         RangeInputWidth = "400px"
         headingWidth = "500px"
         bigScreen = true;
+        textSize = "20px";
     } else {
         resizer = "0px";
-        RangeInputWidth = "300px"
-        headingWidth = "700px"
+        RangeInputWidth = "280px"
         bigScreen = false;
+        headingWidth = "600px";
+        textSize = "16px";
     }
 
     const grid1 = (<Box pad="small" background="light-1" elevation="small">
@@ -53,7 +54,7 @@ export default function PORD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    investvaluen={0}
+                    min={500}
                     max={1000000}
                     step={1}
                     value={investvalue}
@@ -73,7 +74,7 @@ export default function PORD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    investvaluen={0}
+                    min={1}
                     max={30}
                     step={0.5}
                     value={interest}
@@ -83,7 +84,7 @@ export default function PORD_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: headingWidth }} level={5}> Time Period in Years <br/> (every month for x years)</Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Time Period in Years <br /> (every month for x years)</Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -93,31 +94,30 @@ export default function PORD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    investvaluen={1}
+                    min={1}
                     max={30}
                     step={1}
                     value={time}
                     onChange={event => settime(event.target.value)}
                 />
             </Box>
-
         </Box>
     </Box>)
 
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (maturityValue !== null) ? (
+                (investvalue > 500) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size="20px " weight={550}>Total Investment - {formatter(TI)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Maturity Value - {formatter(maturityValue)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(TI)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(maturityValue)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center">
+                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign:"center"}}>
                                 Total Interest Earned - {formatter(ER)}<br />
                             </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign:"center"}}>
-                                 {convertNumberToWords(ER)}
+                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                {convertNumberToWords(ER)}
                             </Text>
                         </Box>
                         <Stack anchor="center">
@@ -147,8 +147,8 @@ export default function PORD_Calculator() { // done
                             />
                             <Box align="center">
                                 <Box direction="row" pad={{ bottom: 'xsmall' }}>
-                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign:"center"}}>
-                                    {label || undefined} <br/>
+                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign: "center" }}>
+                                        {label || undefined} <br />
                                         {active || undefined}
                                     </Text>
                                 </Box>

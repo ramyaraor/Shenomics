@@ -25,21 +25,21 @@ export default function FD_Calculator() { // done
         );
         ER = MV - TI;
     }
-
-
-
+    // resizer
     const resizeWidth = window.innerWidth || document.body.clientWidth;
-    var resizer, bigScreen, RangeInputWidth, headingWidth;
+    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
     if (resizeWidth > 1000) {
         resizer = "370px";
         RangeInputWidth = "400px"
         headingWidth = "500px"
         bigScreen = true;
+        textSize = "20px";
     } else {
         resizer = "0px";
-        RangeInputWidth = "300px"
-        headingWidth = "700px"
+        RangeInputWidth = "280px"
         bigScreen = false;
+        headingWidth = "600px";
+        textSize = "16px";
     }
 
     const grid1 = (<Box pad="small" background="light-1" elevation="small">
@@ -57,7 +57,7 @@ export default function FD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    investvaluen={0}
+                    min={1}
                     max={1000000}
                     step={1}
                     value={investvalue}
@@ -77,7 +77,7 @@ export default function FD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    investvaluen={0}
+                    min={1}
                     max={30}
                     step={0.5}
                     value={interest}
@@ -112,17 +112,17 @@ export default function FD_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (maturityValue !== null) ? (
+                (maturityValue >= 100) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size="20px " weight={550}>Total Investment- {formatter(TI)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Maturity Year - {formatter(MY)} </Text>
-                        <Text color="#c96" size="20px" weight={550}>Maturity Value - {formatter(MV)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment- {formatter(TI)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Year - {formatter(MY)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(MV)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center">
+                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
                                 Total Interest Earned - {formatter(ER)}<br />
                             </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                            <Text size="16px" weight={550} style={{ textAlign:"center"}}>
                                 {convertNumberToWords(ER)}
                             </Text>
                         </Box>

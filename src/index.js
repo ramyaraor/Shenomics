@@ -288,7 +288,6 @@ export class Root extends Component {
 
                                         <Route exact path={`${process.env.PUBLIC_URL}/invest/moneyplanned`} component={ DashBoard } />
                                         
-
                                         {/* Shop Pages */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/shop/dashboard`} component={MyAccount} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/shop/sidebar/:grid`} component={ShopList} />

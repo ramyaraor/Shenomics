@@ -106,7 +106,7 @@ class Landing extends Component {
                                             <div className="demo-elem col-sm-6 col-md-3 col-lg-1-5 taxexemption" key={item.name}>
                                                 <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
-                                                        <Box pad={{ top: "25px", bottom: "25px" }} elevation="small">
+                                                        <Box pad={{ top: "20px", bottom: "20px" }} elevation="small">
                                                             <Text size="22px" weight={500} alignSelf="center"> {item.name} </Text>
                                                         </Box>
                                                     </div>

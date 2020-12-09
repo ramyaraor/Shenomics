@@ -11,10 +11,20 @@ const defaultProps = {
     stocks_types_data: '',
 };
 
+const resizeWidth = window.innerWidth || document.body.clientWidth;
+var resizer, marginBox;
+if (resizeWidth > 1000) {
+    resizer = "370px";
+    marginBox = "20px";
+} else {
+    resizer = "0px";
+    marginBox = "10px";
+}
+
 export default function StockTypes({ stocks_types_data }) {
     return (
         <React.Fragment>
-            <Box pad={{ horizontal: "370px" }} margin={{ top: "25px", bottom: "25px" }}>
+            <Box pad={{ horizontal: resizer }} background="light-1" margin={{ top: marginBox}}>
                 <Grid
                     rows={{
                         count: 4,
@@ -22,12 +32,12 @@ export default function StockTypes({ stocks_types_data }) {
                     }}
                     gap="medium"
                 >
-                     <Heading level={1}> Types of Stocks available in the Stock Market </Heading>
+                    <Text size="24px" weight={450} margin="small" style={{ textAlign: "center" }}> Types of Stocks available in the Stock Market </Text>
                     {
                         stocks_types_data.map((item, index) => (
-                            <Box key={index} background="light-1" responsive elevation="small" round="5px">
+                            <Box key={index} background="white" responsive elevation="small" round="5px">
                                 <Box direction="row-responsive" align="baseline" margin={{ top: "10px", left: "4px" }} >
-                                    <Text size="32px" weight="bold">{item.long_form}</Text>
+                                    <Text size="22px" weight={450}>{item.long_form}</Text>
                                 </Box>
                                 <Text size="18px" wordBreak="keep-all" margin="xsmall">{item.description}</Text>
                                 {

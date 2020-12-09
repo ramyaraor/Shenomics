@@ -247,11 +247,11 @@ export const stocks_about = [
 export const stocks_working = [
     {
         question: "Working of Stock Market",
-        point : "Lets try to understand How did stocks come into existence? When does a company list its shares? Who decides the price of a share?.. Before we delve deeper, let’s understand how stocks are formed, companies are classified and the role economy plays. There are few major contributors to the Indian Economy. Banking Sector, Securities Market, and Foreign Exchange Market.",
+        point: "Lets try to understand How did stocks come into existence? When does a company list its shares? Who decides the price of a share?.. Before we delve deeper, let’s understand how stocks are formed, companies are classified and the role economy plays. There are few major contributors to the Indian Economy. Banking Sector, Securities Market, and Foreign Exchange Market.",
     },
     {
         point: "The Financial Market in India is classified into two broad categories.",
-        sub_points: ["Money Market","Securities Market"],
+        sub_points: ["Money Market", "Securities Market"],
     },
     {
         point: "Money Market is a component of the economy that deals with short-term funds. The money market deals in short-term funds that have a maturity of less than a year. ",
@@ -261,11 +261,11 @@ export const stocks_working = [
     },
     {
         point: "The Securities Market is further divided into Primary Market and Secondary Market.",
-        sub_points: ["Primary Markets are where these securities are created whereas secondary markets are where these securities are sold. The first issue of shares of a company is done in the primary market. ","Secondary market offers liquidity to those investments as well as a platform to transact. "],
+        sub_points: ["Primary Markets are where these securities are created whereas secondary markets are where these securities are sold. The first issue of shares of a company is done in the primary market. ", "Secondary market offers liquidity to those investments as well as a platform to transact. "],
     },
     {
-        point:"There are two types of companies broadly speaking; Public companies and private companies. ",
-        sub_points: ["Public companies are those that are traded/listed on the Stock market. While private companies aren’t listed on the Stock Exchange or unlisted companies. ","When a private company “goes public” through an IPO or Initial Public Offering, it gets listed on the Stock Market. "]    
+        point: "There are two types of companies broadly speaking; Public companies and private companies. ",
+        sub_points: ["Public companies are those that are traded/listed on the Stock market. While private companies aren’t listed on the Stock Exchange or unlisted companies. ", "When a private company “goes public” through an IPO or Initial Public Offering, it gets listed on the Stock Market. "]
     },
     {
         point: "By going public, a company opens its shares to commoners. After an IPO, anyone can buy shares of the company and claim ownership in the same at a certain price at which it is available in the market. ",
@@ -275,7 +275,7 @@ export const stocks_working = [
     },
     {
         point: "Market price of a share is the value at which the stock is being bought or sold / traded. The price is determined by various factors.",
-        sub_points: [" Few of the major ones are the performance of the company", "revenue being generated", "brand image or value of the company", "reputation of the company and so on."," The better a company performs, the more will be the share price of the company." ]
+        sub_points: [" Few of the major ones are the performance of the company", "revenue being generated", "brand image or value of the company", "reputation of the company and so on.", " The better a company performs, the more will be the share price of the company."]
     },
     {
         point: "For having a stake of ownership in a company, few companies give voting rights and share dividends with their companies"
@@ -2782,6 +2782,40 @@ export const stocks_types = [
     },
 ];
 
+export const stocks_brokertypes = [
+    {
+        long_form: "Traditional Brokers",
+        steps: ["Traditional stock brokers or full-service stock brokers offer a wide array of services and products, including financial and retirement planning, investing and tax advice, regular portfolio updates, and margins to purchase investment products on credit which will be subjected to necessary terms and conditions. As they offer an array of services, their brokerage charges are expensive. ", "Few examples are Axis Securities, Kotak Securities, Share Khan, etc."],
+    },
+    {
+        long_form: "Discount Brokers",
+        steps: ["Discount stock brokers or online stock brokers usually allow clients to trade on their own with little or no interaction with a live broker. Discount brokers could be a better choice for the fee-conscious investors who prefer to do it all by themselves. These brokerages will generally not offer investment advice, although it’s common for a discount broker to offer free research and educational tools to help you make better investment decisions.", "Few examples of discount brokers are Zerodha, Upstock, etc."],
+    }];
+
+
+export const stocks_tradertypes = [
+    {
+        long_form: "Day Trader",
+        steps: ["Day traders are traders who execute intraday strategies to profit off price changes for a given asset.Day traders employ a wide variety of techniques in order to capitalize on market inefficiencies.", "Day trading can be a lucrative undertaking, but it also comes with a high degree of risk and uncertainty. Heightened market volatility excited them. "],
+    },
+    {
+        long_form: "Swing Trader",
+        steps: ["Swing traders are those who try to profit from market swings of a minimum of one day and as long as several weeks. In contrast to swing traders, day traders usually are in and out of the market in one day and trend traders often hold positions for several months.", "They look for definitive trends and reversals in prices."],
+    },
+    {
+        long_form: "Technical Trader",
+        steps: ["A trader who places trades based on the technical analysis of price charts. ", "Technical traders analyze price charts to develop theories about what direction the market is likely to move. A technical trader ignores fundamental factors such as the change in supply and demand. They ignore breaking news about the company.", "They are only concerned about the price trends and are methodical in their approach rather than impulsive or instinctive. "],
+    },
+    {
+        long_form: "Fundamental Trader",
+        steps: ["Fundamental trading is a method where a trader focuses on company-specific events to determine which stock to buy and when to buy it. Trading on fundamentals is more closely associated with a buy-and-hold strategy rather than short-term trading.", "These traders analyze the true value of an asset. They look out for overpriced or underpriced prices. They are attentive to economic data, company earnings, and revenue. "],
+    },
+    {
+        long_form: "The Long Term Trader",
+        steps: ["Long term trading trader holds on to a position for an extended period of time. A position trade can last anywhere from a few weeks to a couple of years.", "Typically, a long term trader would prefer putting money in the market rather than in a bank deposit earning minimal interest rate."],
+    }
+];
+
 export const stocks_adv_glossary = [
     {
         long_form: "Accumulation/Distribution",
@@ -3338,18 +3372,5 @@ export const servicesOfMoneyPlanned = [{
 
     answers: ["MoneyPlanned is an advanced technology platform that helps you plan like a pro without having to be one. ", "MoneyPlanned helps you plan your goals, intuitively and efficiently, in a way that suits you best. With parameters like market volatility, inflation, and tax implications factored in, you can only do better than your plans. ", "Link your bank accounts, investment accounts from other online platforms, trading accounts, etc to your goals with security and safety. You can execute your financial goal plans with the best investments and deposits along with tracking your goals real-time to see them through completion. ", "With the power of AI and ML, we also help create the best financial portfolio for you to unleash your full financial potential. ", "MoneyPlanned is perhaps the only App for finances you need on your phone.", "Whats more? Improve your Money IQ and EQ on the go with our nuggets of wisdom and fresh inspiration. ", "All this and much more at the price of lunch. "]
 }];
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

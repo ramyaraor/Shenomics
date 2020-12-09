@@ -196,7 +196,7 @@ export const stocks_about = [
     },
     {
         highlighter: "How",
-        question: "does the Stock Market work?",
+        question: "does the Stock Market work? a quick look",
         description: "To put it simply and succinctly this is how the stock market works.",
         answer_in_steps: ["A company goes public and opens up for investors to buy its shares. ", "The shareholders can earn money in two ways: Trade these stocks in the stock market or earn dividends from the company’s profits. Stock Market provides a platform for buyers and sellers to transact through Stock exchanges."]
     },
@@ -229,7 +229,59 @@ export const stocks_about = [
         description: "These are the procedure for opening Trading and Demat account ",
         answer_in_steps: ["Go to the selected broking firm or banks website", "Submit all the required documents with proper personal details", "Complete KYC process and await confirmation"]
     },
+    {
+        highlighter: "Pros",
+        question: "of investing in Stocks?",
+        description: "here are some advantages listed below",
+        answer_in_steps: ["Build Wealth - Long-term equity securities have better returns than most fixed-income deposits. Investments help build wealth for the long-term. If one decides to delve deep and acquire in-depth knowledge about how to invest", "Dividend Income - Some stocks allow investors to earn dividends and they are called dividend-paying stocks. These cater to people that prefer a regular stream of cash. ", "Voting rights - Companies Act provides that every member of a company limited by shares and holding equity share capital therein, shall have a right to vote on crucial decisions of the company. Anyone who owns stock in a company has a voting right to the decisions that the company makes.The fewer shares someone owns, the less voting power they have.Voting has a significant impact on the price of the shares someone owns. For this reason, education about a company's proposed decisions is of the utmost importance.", "The stock market allows you to sell your stock at any time. Economists use the term 'liquid' to mean you can turn your shares into cash quickly and with low transaction costs. That's important if you suddenly need your money in a hurry and stocks provide you that. ", "Helps beat Inflation - Historically, stocks have averaged an annualized return of 10%.﻿ That's better than the average annualized inflation rate. It does mean you must have a longer time horizon. That way, you can buy and hold even if the value temporarily drops."],
+    },
+
+    {
+        highlighter: "Cons",
+        question: "of investing in Stocks?",
+        description: "here are some disadvantages listed below",
+        answer_in_steps: ["Risky - In stock markets, timing is everything. A wrong move at the wrong time can make your hard-earned money go down the drain. ", "Risk in investments is basically the possibility that you might lose all your money.", "The most important types of risks to be aware of is the Market risk. There are two main types of Market risks involved: Equity risk and Interest rate risk. Equity risk applies to investments in shares. As the share prices are always fluctuating due to demand and supply, it is the risk that the share price might drop. Interest rate risk applies to debt bonds and is the risk of losing money due to the interest rate change. If the interest rate goes up, the market value of the bond will fall. ", "Expertise needed - Stock market investments, especially in large amounts, need knowledge and expertise. They are suitable only for people with a high risk appetite and tolerance. ", "It takes a seasoned investor to make strategic investments and grow wealth massively. The expertise doesn’t come easy. It requires you to study the markets thoroughly and efficiently."]
+    },
 ];
+
+export const stocks_working = [
+    {
+        question: "Working of Stock Market",
+        point : "Lets try to understand How did stocks come into existence? When does a company list its shares? Who decides the price of a share?.. Before we delve deeper, let’s understand how stocks are formed, companies are classified and the role economy plays. There are few major contributors to the Indian Economy. Banking Sector, Securities Market, and Foreign Exchange Market.",
+    },
+    {
+        point: "The Financial Market in India is classified into two broad categories.",
+        sub_points: ["Money Market","Securities Market"],
+    },
+    {
+        point: "Money Market is a component of the economy that deals with short-term funds. The money market deals in short-term funds that have a maturity of less than a year. ",
+    },
+    {
+        point: "Securities Market, on the other hand, a component of the wider financial market where securities can be bought and sold between subjects of the economy, on the basis of demand and supply. It is essentially the place where equity or debt instruments are bought or sold. ",
+    },
+    {
+        point: "The Securities Market is further divided into Primary Market and Secondary Market.",
+        sub_points: ["Primary Markets are where these securities are created whereas secondary markets are where these securities are sold. The first issue of shares of a company is done in the primary market. ","Secondary market offers liquidity to those investments as well as a platform to transact. "],
+    },
+    {
+        point:"There are two types of companies broadly speaking; Public companies and private companies. ",
+        sub_points: ["Public companies are those that are traded/listed on the Stock market. While private companies aren’t listed on the Stock Exchange or unlisted companies. ","When a private company “goes public” through an IPO or Initial Public Offering, it gets listed on the Stock Market. "]    
+    },
+    {
+        point: "By going public, a company opens its shares to commoners. After an IPO, anyone can buy shares of the company and claim ownership in the same at a certain price at which it is available in the market. ",
+    },
+    {
+        point: "These shares are listed on the Stock exchanges.Stock exchanges are a marketplace where the buyers and sellers meet. In India, there are several stock exchange platforms. Like Bombay Stock Exchange, National Stock Exchange, and so on.",
+    },
+    {
+        point: "Market price of a share is the value at which the stock is being bought or sold / traded. The price is determined by various factors.",
+        sub_points: [" Few of the major ones are the performance of the company", "revenue being generated", "brand image or value of the company", "reputation of the company and so on."," The better a company performs, the more will be the share price of the company." ]
+    },
+    {
+        point: "For having a stake of ownership in a company, few companies give voting rights and share dividends with their companies"
+    }
+];
+
 
 // verified
 export const elss_about = [
@@ -2378,33 +2430,6 @@ export const mobilei_FeatFact = [{
 
 // pending
 export const htoba_about = [];
-
-export const stocks_prosncons = [
-    {
-        pros_highlighter: 'Build Wealth Easily',
-        pros: 'Long-term equity securities have better returns than most fixed-income deposits. ',
-        cons_highlighter: 'Risky',
-        cons: 'In stock markets, timing is everything. A wrong move at the wrong time can make your hard-earned money go down the drain.',
-    },
-    {
-        pros_highlighter: 'Dividend Income ',
-        pros: 'Earn regular dividends',
-        cons_highlighter: 'Expertise needed',
-        cons: 'Stock market investments, especially in large amounts, need knowledge and expertise. They are suitable only for people with a high risk appetite and tolerance. It takes a seasoned investor to make strategic investments and grow wealth massively.',
-    },
-    {
-        pros_highlighter: 'Build Wealth Easily',
-        pros: 'Long-term equity securities have better returns than most fixed-income deposits. ',
-        cons_highlighter: 'Professional competition:',
-        cons: 'Professional traders and Institutional investors have more time and experience to invest in. They also have advanced trading tools at their hands, financial models, and computer systems. As an individual investor , We need to figure out how to make profit.',
-    },
-    {
-        //   pros_highlighter: 'Build Wealth Easily',
-        pros: 'Long-term equity securities have better returns than most fixed-income deposits. ',
-        cons_highlighter: 'Stockholders are paid last upon bankruptcy',
-        cons: 'If a company goes bankrupt, preferred stockholders and bondholders/creditors get paid first. But this could only happen if a corporation/company goes bankrupt. A well-diversified portfolio should keep you safe if any one of its company goes under.',
-    },
-];
 
 export const stocks_abbreviation = [
     {

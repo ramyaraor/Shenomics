@@ -12,7 +12,7 @@ class DashBoard extends Component {
     render() {
         return (
             <div className="main">
-                <PageHeader title="Wondering from where to begin?" subTitle="We're introducing you MoneyPlanned... to begin your investment!" />
+                <PageHeader title="Wondering where to begin?" subTitle="We're introducing you MoneyPlanned... to begin your investment!" />
                 {/* <Breadcrumb title="My Account" parent1={["Shop", "shop/sidebar/list"]} adClass="mb-3" /> */}
                 <Breadcrumb title="MoneyPlanned" parent1={["Test", "Invest/MoneyPlanned"]} adClass="mb-3" />
                 <div className="page-content">

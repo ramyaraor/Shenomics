@@ -4,15 +4,15 @@ import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from './components/1_Header';
 import WWWH from './components/0_WWWHAccordian';
-import Prosnsons from './components/0_ProsNCons';
 import Abbreviation from './components/0_Abbreviations';
 import StockTypes from './components/1.0_StockTypes';
 import TradingTypes from './components/1.1_StockTradingTypes';
 import OrderTypes from './components/1.2_StockOrderTypes';
-import { stocks_about, stocks_prosncons, stocks_abbreviation, stocks_basic_glossary, stocks_tradingtypes, stocks_ordertypes, stocks_types } from '../../../mock_data/data.jsx';
+import HowDoesItWork from './components/0_HowDoesItWork';
+import { stocks_about, stocks_abbreviation, stocks_basic_glossary, stocks_tradingtypes, stocks_ordertypes, stocks_types, stocks_working } from '../../../mock_data/data.jsx';
 import { scrollToElement } from '../../../utils/utils';
 
-const switch_panel = ["About", "How does it work?", "Types and Classifications", "Abbreviations", "Basic Glossary", "Advanced Glossary"];
+const switch_panel = ["About", "How does it work?", "Types N Classifications", "Abbreviations", "Basic Glossary", "Advanced Glossary"];
 
 export default function MultiTab_Stocks() {
     return (
@@ -32,10 +32,11 @@ export default function MultiTab_Stocks() {
                     <TabPanel>
                         <WWWH
                             about_data={stocks_about} />
-                        <Prosnsons
-                            stocks_prosncons_data={stocks_prosncons} />
                     </TabPanel>
-                    <TabPanel></TabPanel>
+                    <TabPanel>
+                        <HowDoesItWork 
+                        working_data={stocks_working}/>
+                    </TabPanel>
                     <TabPanel>
                         <Box align="center" justify="center">
                             <ul className="menu">

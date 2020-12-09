@@ -175,7 +175,7 @@ export class Root extends Component {
                                 <Switch>
                                     {/* Demoes and Individual Pages */}
                                     <Route exact path={`${process.env.PUBLIC_URL}/`} component={Landing} />
-                                    <Route exact path={`${process.env.PUBLIC_URL}/documentation`} component={Documentation} />
+                                    {/* <Route exact path={`${process.env.PUBLIC_URL}/documentation`} component={Documentation} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-1`} component={Index1} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-2`} component={Index2} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-3`} component={Index3} />
@@ -197,18 +197,18 @@ export class Root extends Component {
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-19`} component={Index19} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-20`} component={Index20} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-21`} component={Index21} />
-                                    <Route exact path={`${process.env.PUBLIC_URL}/demo-22`} component={Index22} />
+                                    <Route exact path={`${process.env.PUBLIC_URL}/demo-22`} component={Index22} /> */}
                                     <Route exact path={`${process.env.PUBLIC_URL}/learn`} component={Index23} />
-                                    <Route exact path={`${process.env.PUBLIC_URL}/demo-24`} component={Index24} />
+                                    {/* <Route exact path={`${process.env.PUBLIC_URL}/demo-24`} component={Index24} /> */}
 
-                                    <Route exact path={`${process.env.PUBLIC_URL}/pages/coming-soon`} component={ComingSoon} />
+                                    {/* <Route exact path={`${process.env.PUBLIC_URL}/pages/coming-soon`} component={ComingSoon} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/product/fullwidth/:id`} component={FullwidthProduct} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/shop/nosidebar/:type`} component={NoSideBar} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/shop/market`} component={ShopMarket} />
-                                    <Route exact path={`${process.env.PUBLIC_URL}/shop/category/:type`} component={ProductCategory} />
+                                    <Route exact path={`${process.env.PUBLIC_URL}/shop/category/:type`} component={ProductCategory} /> */}
                                     <Layout>
                                         {/* Element Pages */}
-                                        <Route exact path={`${process.env.PUBLIC_URL}/elements/list`} component={List} />
+                                        {/* <Route exact path={`${process.env.PUBLIC_URL}/elements/list`} component={List} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/elements/products`} component={Products} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/elements/categories`} component={Categories} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/elements/buttons`} component={Buttons} />
@@ -222,10 +222,10 @@ export class Root extends Component {
                                         <Route exact path={`${process.env.PUBLIC_URL}/elements/cta`} component={CTA} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/elements/icon-boxes`} component={IconBoxes} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/elements/blog-posts`} component={BlogPosts} />
-                                        <Route exact path={`${process.env.PUBLIC_URL}/elements/video-banners`} component={VideoBanners} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/elements/video-banners`} component={VideoBanners} /> */}
 
                                         {/* Blog Pages */}
-                                        <Route exact path={`${process.env.PUBLIC_URL}/blog/listing`} component={Listing} />
+                                        {/* <Route exact path={`${process.env.PUBLIC_URL}/blog/listing`} component={Listing} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/blog/classic`} component={classic} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/blog/grid/2cols`} component={Grid2Cols} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/blog/grid/3cols`} component={Grid3Cols} />
@@ -239,7 +239,7 @@ export class Root extends Component {
                                         <Route exact path={`${process.env.PUBLIC_URL}/blog/mask/masonry`} component={MaskMasonry} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/blog/single/:id`} component={SingleDefaultPost} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/blog/single-2/:id`} component={SingleFullWidth} />
-                                        <Route exact path={`${process.env.PUBLIC_URL}/blog/single-3/:id`} component={SingleFwSidebar} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/blog/single-3/:id`} component={SingleFwSidebar} /> */}
 
                                         {/* Pages not Found */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/404`} component={PageNotFound} />
@@ -289,11 +289,11 @@ export class Root extends Component {
                                         <Route exact path={`${process.env.PUBLIC_URL}/invest/moneyplanned`} component={ DashBoard } />
                                         
                                         {/* Shop Pages */}
-                                        <Route exact path={`${process.env.PUBLIC_URL}/shop/dashboard`} component={MyAccount} />
+                                        {/* <Route exact path={`${process.env.PUBLIC_URL}/shop/dashboard`} component={MyAccount} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/shop/sidebar/:grid`} component={ShopList} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/shop/wishlist`} component={Wishlist} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/shop/cart`} component={Cart} />
-                                        <Route exact path={`${process.env.PUBLIC_URL}/shop/checkout`} component={Checkout} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/shop/checkout`} component={Checkout} /> */}
                                     </Layout>
                                 </Switch>
                             </ThemeContext.Extend>

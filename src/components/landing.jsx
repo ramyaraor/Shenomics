@@ -86,20 +86,24 @@ class Landing extends Component {
                                 <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="16px" weight={650}>Explore Our First Module</Text></Link></p>
                             </div>
                         </section>
+
                         {/* Starting of - First Module margin={{ top: "25px", bottom: "25px" }} */}
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-demos text-center container-lg">
                                 <h2>Here goes our very first Module on Learning</h2>
                                 <p>In this Section , you will learn about most popular saving and investment options available</p>
-                                <div className="demo-filter menu" 
-                                style={{
-                                    justifyContent: 'space-between',
-                                }}
+                                <div className="demo-filter menu"
+                                    style={{
+                                        display: 'flex',
+                                        flexDirection: 'row',
+                                        justifyContent: 'space-between',
+                                    }}
                                 >
                                     <Link to="#taxexemption" className="active" data-filter=".taxexemption" style={{ margin: '10px', fontSize: headerfontSize }}>Tax Exemption Schemes</Link>
                                     <Link to="#popularinvests" data-filter=".popularinvests" style={{ margin: '10px', fontSize: headerfontSize }}>Popular Investment Options</Link>
                                     <Link to="#govtschemes" data-filter=".govtschemes" style={{ margin: '10px', fontSize: headerfontSize }}>Government Schemes</Link>
                                     <Link to="#others" data-filter=".others" style={{ margin: '10px', fontSize: headerfontSize }}>Others</Link>
+
                                 </div>
 
                                 <div className="row demos" id="scroll-to-content">

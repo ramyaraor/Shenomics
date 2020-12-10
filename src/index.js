@@ -5,7 +5,7 @@ import { Grommet, grommet, ThemeContext } from 'grommet-v2';
 import { BrowserRouter, Route, Switch } from 'react-router-dom';
 import { ScrollContext } from 'react-router-scroll-4';
 import 'react-app-polyfill/ie11';
-
+import firebase from 'firebase';
 // Store
 import store from './store';
 
@@ -157,6 +157,18 @@ export class Root extends Component {
 
     componentDidMount() {
         // close quick view modal if it is opened in new page
+        var firebaseConfig = {
+            apiKey: "AIzaSyAGF78xp7Gtl4KqiOnQzkNlTKUXEDrgVaA",
+            authDomain: "shefinance.firebaseapp.com",
+            projectId: "shefinance",
+            storageBucket: "shefinance.appspot.com",
+            messagingSenderId: "2409412221",
+            appId: "1:2409412221:web:8f1d4451a4f8eecca22314",
+            measurementId: "G-PMEL4KEFZ0"
+        };
+        firebase.initializeApp(firebaseConfig);
+        firebase.analytics();
+
         store.dispatch(closeQuickViewModal());
     }
 

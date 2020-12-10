@@ -14,7 +14,7 @@ import TraderTypes from './components/1.3_StockTradersTypes';
 import BrokerTypes from './components/1.4_StockBrokerTypes';
 
 import HowDoesItWork from './components/0_HowDoesItWork';
-import { stocks_about, stocks_abbreviation, stocks_basic_glossary, stocks_tradingtypes, stocks_ordertypes, stocks_brokertypes ,stocks_types, stocks_working, stocks_tradertypes} from '../../../mock_data/data.jsx';
+import { stocks_about, stocks_abbreviation, stocks_basic_glossary, stocks_tradingtypes, stocks_ordertypes, stocks_brokertypes, stocks_types, stocks_working, stocks_tradertypes, stocks_adv_glossary } from '../../../mock_data/data.jsx';
 import { scrollToElement } from '../../../utils/utils';
 
 const switch_panel = ["About", "How does it work?", "Types N Classifications", "Abbreviations", "Basic Glossary", "Advanced Glossary"];
@@ -90,7 +90,8 @@ export default function MultiTab_Stocks() {
                     </TabPanel>
                     <TabPanel>
                         <HowDoesItWork
-                            working_data={stocks_working} />
+                            working_data={stocks_working} 
+                            image="assets/images/demos/demo-15/assets/stock_market.png"/>
                     </TabPanel>
                     <TabPanel>
                         <Box align="center" justify="center">
@@ -129,7 +130,6 @@ export default function MultiTab_Stocks() {
                                     stocks_types_data={stocks_brokertypes} />
                             </section>
                         </Box>
-
                     </TabPanel>
                     <TabPanel>
                         <Abbreviation
@@ -138,6 +138,10 @@ export default function MultiTab_Stocks() {
                     <TabPanel>
                         <Abbreviation
                             stocks_abbreviation_data={stocks_basic_glossary} />
+                    </TabPanel>
+                    <TabPanel>
+                        <Abbreviation
+                            stocks_abbreviation_data={stocks_adv_glossary} />
                     </TabPanel>
                 </Tabs>
             </Box>

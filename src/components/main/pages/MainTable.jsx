@@ -44,34 +44,34 @@ class MainTable extends React.Component {
                             <Box background="light-1" gap="large" margin={{ bottom: 'medium' }} pad="small" direction="row" align="center" border={{ color: "rgba(204, 153, 102, 0.2)", size: "5px" }}>
                                 <Box gap="small" direction="column" width="400px">
                                     <Box direction="row" align="baseline">
-                                        <Text size="22px" weight={600} style={{ width: "170px"}}> Total Investment</Text>&nbsp;&nbsp;
-                                        <Text size="22px" weight="bold" > {this.formatter(this.props.passed_data[0])} </Text>
+                                        <Text size="22px" weight={600} style={{ width: "170px"}} style={{ textAlign: "center"}}> Total Investment</Text>&nbsp;&nbsp;
+                                        <Text size="22px" weight="bold" style={{ textAlign: "center"}}> {this.formatter(this.props.passed_data[0])} </Text>
                                     </Box>
                                     <Box direction="row" align="baseline">
-                                        <Text size="22px" weight={600} style={{ width: "170px"}}>Total Interest</Text>&nbsp;&nbsp;
-                                        <Text size="22px" weight="bold"> {this.formatter(this.props.passed_data[1])} </Text>
+                                        <Text size="22px" weight={600} style={{ width: "170px"}} style={{ textAlign: "center"}}>Total Interest</Text>&nbsp;&nbsp;
+                                        <Text size="22px" weight="bold" style={{ textAlign: "center"}}> {this.formatter(this.props.passed_data[1])} </Text>
                                     </Box>
                                     <Box direction="row" align="baseline">
-                                        <Text size="22px" weight={600} style={{ width: "170px"}}>Maturity Value</Text>&nbsp;&nbsp;
-                                    <Text size="22px" weight="bold"> {this.formatter(this.props.passed_data[2])} </Text>
+                                        <Text size="22px" weight={600} style={{ width: "170px"}} style={{ textAlign: "center"}}>Maturity Value</Text>&nbsp;&nbsp;
+                                    <Text size="22px" weight="bold" style={{ textAlign: "center"}}> {this.formatter(this.props.passed_data[2])} </Text>
                                     </Box>
                                 </Box>
                                 <Meter
                                     values={[{
                                         value: 375000,
                                         label: 'sixty',
-                                        "color": "status-critical",
+                                        "color": "dark-3",
                                         onClick: () => { }
                                     },
                                     {
                                         value: 303035,
                                         label: 'sixty',
-                                        "color": "status-ok",
+                                        "color": "#c96",
                                         onClick: () => { }
                                     }]}
                                     type="circle"
                                     aria-label="meter"
-                                    size="xsmall"
+                                    size="small"
                                     thickness="large"
                                 />
                             </Box>

@@ -78,6 +78,7 @@ import MultiTab_NSC from './components/main/pages/A_MultiTab_NSC';
 import MultiTab_TFD from './components/main/pages/A_MultiTab_TFD';
 
 // B
+import MultiTab_MF from './components/main/pages/B_MultiTab_MF';
 
 // C
 
@@ -257,7 +258,7 @@ export class Root extends Component {
                                         {/* Pages not Found */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/404`} component={PageNotFound} />
 
-                                        {/* Section */}
+                                        {/* Section A*/}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/test`} component={MultiTab_Test} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/ppf`} component={MultiTab_PPF} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/epf`} component={MultiTab_EPF} />
@@ -271,6 +272,9 @@ export class Root extends Component {
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/pomis`} component={MultiTab_POMIS} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/scss`} component={MultiTab_SCSS} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/tfd`} component={MultiTab_TFD} />
+
+                                        {/* Section - B */}
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/mutualfunds`} component={MultiTab_MF} />
 
                                         {/* Section E */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/lifei`} component={MultiTab_Lifei} />

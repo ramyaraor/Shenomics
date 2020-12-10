@@ -5,6 +5,8 @@ import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import { pord_about, pord_FeatFact } from '../../../mock_data/data.jsx';
 import FF from './components/0_FeaturesFactors';
+import PORD_Calculator from './calculators/PORD_Calculator';
+
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -29,7 +31,10 @@ export default function MultiTab_PORD() {
                     </TabPanel>
                     <TabPanel>
                         <FF featfact_data={pord_FeatFact}
-                            name="Post Office Recurring Deposits" />
+                            feat_name="Features of Post Office Recurring Deposits" />
+                    </TabPanel>
+                    <TabPanel>
+                        <PORD_Calculator headerdisplay={false} />
                     </TabPanel>
                 </Tabs>
             </Box>

@@ -31,14 +31,15 @@ export default function MultiTab_TFD() {
                     </TabPanel>
                     <TabPanel>
                         <FF featfact_data={tfd_FeatFact}
-                            name="Fixed Deposits" />
+                            feat_name="Features and Benefits of Fixed Deposits"
+                            fact_name="Factors to consider before buying Fixed Deposits" />
                     </TabPanel>
                     <TabPanel>
                         <Types types_data={tfd_types}
                             name="Fixed Deposits" />
                     </TabPanel>
                     <TabPanel>
-                        {/* <FD_Calc /> */}
+                         <FD_Calc headerdisplay={false} />
                     </TabPanel>
                 </Tabs>
             </Box>

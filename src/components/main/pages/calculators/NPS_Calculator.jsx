@@ -4,7 +4,7 @@ import PageHeader from '../../../common/page-header';
 import convertNumberToWords from '../calculators/0_To_Words';
 import { formatter } from './0_fomatter';
 
-export default function FD_Calculator() { // done
+export default function NPS_Calculator({ headerdisplay }) { // done
     const [investmentPerMonth, setinvestmentPerMonth] = React.useState(5000);
     const [expectedReturns, setexpectedReturns] = React.useState(12);
     const [ageValue, setageValue] = React.useState(26);
@@ -150,9 +150,9 @@ export default function FD_Calculator() { // done
                             </Box>
                         </Box>
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(finalTotalInvestment)} </Text>
-                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Interest  Earned - {formatter(finalexpectedReturns)} </Text>
-                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Vaue - {formatter(finalMaturityAmount)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign: "center" }}>Total Investment - {formatter(finalTotalInvestment)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign: "center" }}>Interest  Earned - {formatter(finalexpectedReturns)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Vaue - {formatter(finalMaturityAmount)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
                             <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
                                 Annuity Investment - {formatter(finalAnnuityAmount)} <br />
@@ -170,7 +170,10 @@ export default function FD_Calculator() { // done
         </Box>)
     return (
         <React.Fragment>
-            <PageHeader title="National Pension Scheme Calculator" subTitle="Calculate your future investments" />
+            {
+                headerdisplay === false ? null :
+                    (<PageHeader title="National Pension Scheme Calculator" subTitle="Calculate your future investments" />)
+            }
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" margin="large">
                 {bigScreen === true ?
                     <Grid

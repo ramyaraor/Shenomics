@@ -4,7 +4,7 @@ import PageHeader from '../../../common/page-header';
 import convertNumberToWords from '../calculators/0_To_Words';
 import { formatter } from './0_fomatter';
 
-export default function FD_Calculator() { // done
+export default function FD_Calculator({ headerdisplay }) { // done
     const [investvalue, setinvestvalue] = React.useState(10000)
     const [interest, setinterest] = React.useState(7.6);
     const [startYear, setstartYear] = React.useState(2020);
@@ -160,14 +160,14 @@ export default function FD_Calculator() { // done
                             </Box>
                         </Box>
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment- {formatter(TI)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Year - {formatter(MY)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(MV)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Investment- {formatter(TI)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Year - {formatter(MY)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Value - {formatter(MV)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
+                            <Text size="20px" weight={550} style={{ textAlign: "center" }}>
                                 Total Interest Earned - {formatter(ER)}<br />
                             </Text>
-                            <Text size="16px" weight={550} style={{ textAlign:"center"}}>
+                            <Text size="16px" weight={550} style={{ textAlign: "center" }}>
                                 {convertNumberToWords(ER)}
                             </Text>
                         </Box>
@@ -180,7 +180,10 @@ export default function FD_Calculator() { // done
         </Box>)
     return (
         <React.Fragment>
-            <PageHeader title="Sukanya Samriddhi Yojana Calculator" subTitle="Calculate your future investments" />
+            {
+                headerdisplay === false ? null :
+                    (<PageHeader title="Sukanya Samriddhi Yojana Calculator" subTitle="Calculate your future investments" />)
+            }
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" margin="large">
                 {bigScreen === true ?
                     <Grid

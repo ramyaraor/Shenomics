@@ -6,7 +6,7 @@ import WWWH from './components/0_WWWHAccordian';
 import FF from './components/0_FeaturesFactors';
 import { ulip_about, ulip_featfact } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About", "Features & Factors", "Calculator"];
+const switch_panel = ["About", "Features & Factors"];
 
 export default function MultiTab_ULIP({ }) {
     return (
@@ -29,7 +29,7 @@ export default function MultiTab_ULIP({ }) {
                     </TabPanel>
                     <TabPanel>
                         <FF featfact_data={ulip_featfact}
-                            name="Unit Linked Insurance Plan(ULIP)" />
+                            feat_name="Features and Benefits of Unit Linked Insurance Plan(ULIP)" />
                     </TabPanel>
                 </Tabs>
             </Box>

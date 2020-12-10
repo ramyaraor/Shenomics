@@ -6,13 +6,12 @@ import FF from './components/0_FeaturesFactors';
 import PageHeader from '../../common/page-header';
 import { scss_about, scss_featfact } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About", "Features & Factors", "Calculator"];
+const switch_panel = ["About", "Features & Factors"];
 
 export default function MultiTab_PPF() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                {/* <PageHeader title="Public Provident Fund" subTitle="a Governement Scheme" /> */}
                 <PageHeader title="Senior Citizen Savings Scheme" subTitle="a Governement Scheme" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
@@ -30,7 +29,8 @@ export default function MultiTab_PPF() {
                     </TabPanel>
                     <TabPanel>
                         <FF featfact_data={scss_featfact}
-                            name="Senior Citizens Savings Scheme(SCSS)" />
+                            feat_name="Features and Benefits of Senior Citizens Savings Scheme(SCSS)"
+                            fact_name="Factors to consider before buying SCSS" />
                     </TabPanel>
                 </Tabs>
             </Box>

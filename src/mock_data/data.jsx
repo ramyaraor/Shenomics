@@ -1120,7 +1120,6 @@ export const epf_about = [
     },
 ];
 
-
 export const epf_FeatFact = [{
     features:
         [
@@ -1179,6 +1178,45 @@ export const epf_FeatFact = [{
         ],
 },];
 
+export const epf_working = [
+    {
+        question: "Employee Provident Fund",
+        point: "The Employees’ Provident Fund is a fund where both the employer as well as the employee contributes a part of the salary. These contributions are made regularly on a monthly basis. The interest rate fixed depends upon the employee’s basic pay along with the dearness allowance in his salary. Here is a breakup of the EPF Contributions, ",
+    },
+    {
+        point: "**12% Employer’s contribution includes 3.67% EPF and 8.33% EPS For Example, If the monthly salary of a person is Rs.30,000. The contributions calculated are as follows -",
+        sub_points: ["12% of Rs.30,000 (Employee share)= Rs.3,600", "3.67% (in EPF) of Rs.30,000 (Employer’s share)= Rs.1,101", "8.33% (in EPS) of Rs.30,000 (Employer’s share)= Rs.2,499", "Which is a Total of Rs.7200/- "],
+    },
+    {
+        point: "Let's understand Employee’s Contribution towards EPF. In general, the contribution rate for the employee is fixed at 12%. However, the rate is fixed at 10% for the below-mentioned organizations -> ",
+        sub_points: ["Organizations or firms employing a maximum of 19 workers.", "Industries declared as sick industries by the BIFR", "Organizations suffering annual loss much more as compared to their net value.", "Coir, guar gum, beedi, brick and jute industries.", "Organizations operating under wage limit of ₹ 6,500."]
+    },
+    {
+        point: "Now Let's understand Employer’s Contribution towards EPF. The minimum amount of contribution to be made by the employer is set at a rate of 12% of ₹ 15,000 (although they can voluntarily contribute more). This amount equals to ₹ 1800 per month. It means that both the employer as well as the employee has to contribute ₹ 1800 each per month towards this scheme. Initially, this amount was set at 12% of ₹ 6,500 which would equal to ₹ 780 to be contributed both by the employer and the employee.",
+        sub_points: ["The contribution from both the parties is deposited into the EPFO (Employees Provident Fund Organisation)", "This is a long-term investment fund for the contributors which helps them continue an independent life after retirement", "EPF also provides its contributors the loan facility in need"]
+    },
+];
+
+export const epf_withdraw = [
+    {
+        question: "Under what circumstances can EPF be withdrawn & the process of EPF withdrawal?",
+        point: "Individuals may opt for either partial or complete withdrawal of EPF. But such withdrawals can be made only under specific circumstances.Here is a list of a few such circumstances under which individuals can withdraw EPF completely –",
+        sub_points: ["On retirement.", "If their unemployment period extends more than two months.", "While switching from one profession to another or in between jobs. But the duration without a job should be more than two months."]
+    },
+    {
+        point: "Here is a list of a few such circumstances under which individuals can withdraw EPF partially –",
+        sub_points: ["For a wedding.", "For higher education.", "For purchasing land or constructing a house.", "Repayment of home loan.", "Renovating a housing property."]
+    },
+    {
+        point: "EPF India members can withdraw EPF by submitting a withdrawal application either offline or through EPF online portal.For offline submission –",
+        sub_points: ["Individuals need to fill up a ‘new composite claim form’ or a ‘composite claim form” and submit the same to the EPFO office under their jurisdiction.", "A composite claim form needs to be attested by their employer."],
+    },
+    {
+        point: "For online submission –",
+        sub_points: ["Individuals must have an active Universal Account Number (UAN).", "The mobile number used to activate the UAN should be active as well.", "UAN should be linked to be linked with Aadhaar. They would also need the PAN and respective bank details with its IFSC code.", "After ensuring all the prerequisites are in place, they need to login into the UAN online portal.", "Individuals need to verify their KYC details and then proceed as per instructions."],
+    },
+
+];
 // verified
 export const nsc_about = [
     {

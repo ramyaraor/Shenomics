@@ -5,6 +5,7 @@ import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import { nsc_about, nsc_FeatFact } from '../../../mock_data/data.jsx';
 import FF from './components/0_FeaturesFactors';
+import NSC_Calculator from './calculators/NSC_Calculator';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -12,7 +13,7 @@ export default function MultiTab_NSC() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                <PageHeader title="National Pension Scheme" subTitle="a Government Scheme" />
+                <PageHeader title="National Saving Certificate Scheme" subTitle="a Government Scheme" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -28,8 +29,12 @@ export default function MultiTab_NSC() {
                             about_data={nsc_about} />
                     </TabPanel>
                     <TabPanel>
-                        <FF featfact_data={nsc_FeatFact}
-                            name="National Pension Scheme" />
+                    <FF featfact_data={nsc_FeatFact}
+                            feat_name="Features and Benefits of National Saving Certificate(NSC)" 
+                            fact_name="Factors to consider before buying NSC"/>
+                    </TabPanel>
+                    <TabPanel>
+                        <NSC_Calculator headerdisplay={false}/>
                     </TabPanel>
                 </Tabs>
             </Box>

@@ -4,7 +4,7 @@ import PageHeader from '../../../common/page-header';
 import convertNumberToWords from '../calculators/0_To_Words';
 import { formatter } from './0_fomatter';
 
-export default function PORD_Calculator() { // done
+export default function PORD_Calculator({ headerdisplay }) { // done
     const [investvalue, setinvestvalue] = React.useState(1000)
     const [interest, setinterest] = React.useState(5.8);
     const [time, settime] = React.useState(5);
@@ -155,10 +155,10 @@ export default function PORD_Calculator() { // done
                             </Box>
                         </Box>
                         <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(TI)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(maturityValue)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Investment - {formatter(TI)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Value - {formatter(maturityValue)} </Text>
                         <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign:"center"}}>
+                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
                                 Total Interest Earned - {formatter(ER)}<br />
                             </Text>
                             <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
@@ -173,8 +173,10 @@ export default function PORD_Calculator() { // done
             }
         </Box>)
     return (
-        <React.Fragment>
-            <PageHeader title="Post Office Recurring Deposit Calculator" subTitle="Calculate your future investments" />
+        <React.Fragment>     						{
+            headerdisplay === false ? null :
+                (<PageHeader title="Post Office Recurring Deposit Calculator" subTitle="Calculate your future investments" />)
+        }
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" margin="large">
                 {bigScreen === true ?
                     <Grid

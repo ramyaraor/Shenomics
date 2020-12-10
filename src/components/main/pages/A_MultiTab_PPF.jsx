@@ -31,7 +31,8 @@ export default function MultiTab_PPF({about_ppf}) {
                     </TabPanel>
                     <TabPanel>
                     <FF featfact_data={ppf_FeatFact}
-                            name="Public Provident Fund(PPF)" />
+                            feat_name="Features and Benefits of Public Provident Fund(PPF)" 
+                            fact_name="Factors to consider before buying PPF"/>
                     </TabPanel>
                     <TabPanel>
                     <PPFCalc />

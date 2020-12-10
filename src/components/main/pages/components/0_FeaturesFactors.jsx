@@ -5,12 +5,14 @@ import { FormNext } from 'grommet-icons';
 
 const propTypes = {
     featfact_data: PropTypes.string.isRequired,
-    name: PropTypes.string.isRequired,
+    feat_name: PropTypes.string.isRequired,
+    fact_name: PropTypes.string.isRequired,
 };
 
 const defaultProps = {
     featfact_data: ' ',
-    name: ' ',
+    feat_name: ' ',
+    fact_name: ' ',
 };
 
 const resizeWidth = window.innerWidth || document.body.clientWidth;
@@ -22,14 +24,12 @@ if (resizeWidth > 1000) {
 }
 
 
-export default function FF({ featfact_data, name }) {
-    // console.log("featfact_data <>", featfact_data);
-    // console.log("featfact_data[1].factors <>", featfact_data[1].factors.length);
+export default function FF({ featfact_data, feat_name, fact_name }) {
     return (
         <React.Fragment>
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
                 <Box background="light-1" round="05px" margin="small" elevation="medium" gap="medium" border={{ color: "rgba(204, 153, 102, 0.2)", size: "5px" }} pad="small" >
-                    <Text size="34px" textAlign="center" margin="small" weight={550}> Features and Benefits of {name} </Text>
+                    <Text size="34px" textAlign="center" margin="small" weight={550}> {feat_name} </Text>
                     {
                         featfact_data.map((item) => (
                             item.features && item.features.map((it) => it.f_highlighter && it.f_highlighter.length > 0 ?
@@ -47,10 +47,7 @@ export default function FF({ featfact_data, name }) {
                                 )
                             )))
                     }
-                    {/* {
-                        featfact_data[1].factors && featfact_data[1].factors.length > 0 ? 
-                        (<Text size="34px" textAlign="center" margin="small" weight={550}> Factors to consider before investing in {name} </Text>) : null
-                    } */}
+                    <Text size="34px" textAlign="center" margin="small" weight={550}> {fact_name} </Text>
                     {
                         featfact_data.map((item) => (
 

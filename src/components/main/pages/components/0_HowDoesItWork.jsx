@@ -5,10 +5,12 @@ import PropTypes from 'prop-types';
 
 const propTypes = {
     working_data: PropTypes.string.isRequired,
+    image: PropTypes.string,
 };
 
 const defaultProps = {
     working_data: '',
+    image: ' ',
 };
 
 const resizeWidth = window.innerWidth || document.body.clientWidth;
@@ -19,17 +21,18 @@ if (resizeWidth > 1000) {
     resizer = "0px";
 }
 
-export default function HowDoesItWork({ working_data }) {
+export default function HowDoesItWork({ working_data, image }) {
+    console.log("image <>", image);
     return (
         <React.Fragment>
             <Box direction="column" gap="medium" pad={{ horizontal: resizer, vertical: "10px" }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
-                <Heading level={2} alignSelf="center" margin="small" style={{ textDecoration: "underline"}}>{working_data[0].question}</Heading>
+                <Heading level={2} alignSelf="center" margin="small" style={{ textAlign: "center"}}>{working_data[0].question}</Heading>
                 <Image
                     a11yTitle="Imagecredit: Investor Academy"
                     fit="contain"
-                    src="assets/images/demos/demo-15/assets/stock_market.png"
+                    src={image}
                 />
-                <Text alignSelf="center" size="12px"> Imagecredit: Investor Academy </Text>
+                {/* <Text alignSelf="center" size="12px"> Imagecredit: Investor Academy </Text> */}
                 <Text size="28px" weight={600} alignself="center" style={{ textAlign: "center" }}>{working_data[0].title_heading}</Text>
                 {
                     working_data.map((item) => (

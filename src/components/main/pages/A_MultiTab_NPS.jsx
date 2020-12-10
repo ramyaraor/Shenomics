@@ -5,6 +5,7 @@ import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import { nps_about, nps_featfact } from '../../../mock_data/data.jsx';
 import FF from './components/0_FeaturesFactors';
+import NPS_Calculator from './calculators/NPS_Calculator';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -30,8 +31,13 @@ export default function MultiTab_NPS() {
                     </TabPanel>
                     <TabPanel>
                         <FF featfact_data={nps_featfact}
-                            name="Unit Linked Insurance Plan(ULIP)" />
+                            feat_name="Features and Benefits of National Pension Scheme(NPS)"
+                            fact_name="Factors to consider before buying NPS" />
                     </TabPanel>
+                    <TabPanel>
+                        <NPS_Calculator headerdisplay={false}/>
+                    </TabPanel>
+
                 </Tabs>
             </Box>
         </React.Fragment>

@@ -1,8 +1,8 @@
 import React from 'react';
-import { Box, Grid, RangeInput, RadioButton, TextInput, Heading, Text, Meter } from 'grommet-v2';
+import { Box, Grid, RangeInput, TextInput, Heading, Text, Meter } from 'grommet-v2';
 import PageHeader from '../../../common/page-header';
 
-export default function NSC_Calculator() {
+export default function NSC_Calculator({ headerdisplay }) {
     const [investvalue, setinvestvalue] = React.useState(1000);
     const [interest, setinterest] = React.useState(7);
     const [time, settime] = React.useState(2);
@@ -130,7 +130,10 @@ export default function NSC_Calculator() {
         </Box>)
     return (
         <React.Fragment>
-            <PageHeader title="National Saving Certificate (NSC) Calculator" subTitle="Calculate your future investments" />
+            {
+                headerdisplay === false ? null :
+                    (<PageHeader title="National Saving Certificate (NSC) Calculator" subTitle="Calculate your future investments" />)
+            }
             {/* https://groww.in/calculators/nps-calculator/ */}
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" gap="medium">
                 {bigScreen === true ?

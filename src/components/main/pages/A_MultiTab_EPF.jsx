@@ -4,10 +4,10 @@ import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import FF from './components/0_FeaturesFactors';
-import PPFCalc from './ppf-calc';
-import { epf_about, epf_FeatFact } from '../../../mock_data/data.jsx';
+import HowDoesItWork from './components/0_HowDoesItWork';
+import { epf_about, epf_FeatFact, epf_withdraw, epf_working } from '../../../mock_data/data.jsx';
 
-const switch_panel = ["About", "Working of EPF", "Features & Factors", "Calculate", "Withdrawal"];
+const switch_panel = ["About", "Working of EPF", "Features & Factors", "Withdrawal"];
 
 export default function MultiTab_EPF() {
     return (
@@ -28,19 +28,18 @@ export default function MultiTab_EPF() {
                         <WWWH
                             about_data={epf_about} />
                     </TabPanel>
-
                     <TabPanel>
+                        <HowDoesItWork
+                            working_data={epf_working} 
+                            image="assets/images/demos-img/epf_working.jpg"/>
                     </TabPanel>
-
                     <TabPanel>
                         <FF featfact_data={epf_FeatFact}
-                            name="Employee Provident Fund(PPF)" />
+                            feat_name="Features of Employee Provident Fund(EPF)" />
                     </TabPanel>
                     <TabPanel>
-                        <PPFCalc />
-                    </TabPanel>
-
-                    <TabPanel>
+                    <HowDoesItWork
+                            working_data={epf_withdraw} />
                     </TabPanel>
                 </Tabs>
             </Box>

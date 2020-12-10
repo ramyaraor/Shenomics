@@ -1,5 +1,5 @@
 import React from 'react';
-import { Box, Grid, Text, Heading, List } from 'grommet-v2';
+import { Box, Text } from 'grommet-v2';
 import PropTypes from 'prop-types';
 import { FormNextLink, Notes } from 'grommet-icons';
 
@@ -15,14 +15,14 @@ export default function Abbreviation({ stocks_abbreviation_data }) {
     return (
         <React.Fragment>
             <Box direction="column" gap="large" pad={{ horizontal: "370px" }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
-                <Heading level={4} align="center" justify="center"> Here are some zerodha listed product codes </Heading>
+                <Text size="24px" weight={450} margin={{ top: "30px"}} pad="small" style={{ textAlign: "center" }}> Here are some useful info </Text>
                 {
                     stocks_abbreviation_data.map((item, index) => (
                         <Box key={index} responsive elevation="small" round="5px" background="white">
                             <Box direction="row-responsive" align="baseline" margin={{ top: "10px", left: "4px" }} >
-                                <Text size="24px" weight="bold">{item.short_form}</Text>
+                                <Text size="24px" weight={400}>{item.short_form}</Text>
                                 &nbsp;
-                                <Text size="24px" weight="bold"> <FormNextLink color="#c96" /> {item.long_form}</Text>
+                                <Text size="24px" weight={400}> <FormNextLink color="#c96" /> {item.long_form}</Text>
                             </Box>
                             <Text size="18px" wordBreak="keep-all" margin="small" weight={380}>{item.description}</Text>
                             {

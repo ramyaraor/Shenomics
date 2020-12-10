@@ -27,7 +27,7 @@ export default function Types({ types_data, name }) {
     return (
         <React.Fragment>
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
-                <Box background="light-1" round="05px" margin="small" elevation="medium" gap="medium" border={{ color: "#33FFFF", size: "5px" }} pad="small" >
+                <Box background="light-1" round="05px" margin="small" elevation="medium" gap="medium"  border={{ color: "rgba(204, 153, 102, 0.2)", size: "5px" }} pad="small" >
                      <Text size="34px" textAlign="center" margin="small" weight={550}> Types in {name} </Text>
                     {
                         types_data.map((item) => (

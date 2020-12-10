@@ -31,7 +31,8 @@ export default function MultiTab_ELSS() {
                     </TabPanel>
                     <TabPanel>
                         <FF featfact_data={elss_featfact}
-                            name="Equity Linked Savings Scheme(ELSS)" />
+                            feat_name="Features of Equity Linked Savings Scheme(ELSS)" 
+                            fact_name="Factors to consider before buying ELSS "/>
                     </TabPanel>
                 </Tabs>
             </Box>

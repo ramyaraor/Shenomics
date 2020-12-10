@@ -4,7 +4,7 @@ import PageHeader from '../../../common/page-header';
 import convertNumberToWords from '../calculators/0_To_Words';
 import { formatter } from './0_fomatter';
 
-export default function FD_Calculator() { // done
+export default function FD_Calculator({headerdisplay}) { // done
     const [investvalue, setinvestvalue] = React.useState(100000);
     const [interest, setinterest] = React.useState(7);
     const [time, settime] = React.useState(2);
@@ -170,7 +170,10 @@ export default function FD_Calculator() { // done
         </Box>)
     return (
         <React.Fragment>
-            <PageHeader title="Fixed Deposit Calculator" subTitle="Calculate your future investments" />
+            {
+                headerdisplay === false ? null :
+                    (<PageHeader title="Fixed Deposit Calculator" subTitle="Calculate your future investments" />)
+            }
             {/* https://groww.in/calculators/fd-calculator/ */}
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" margin="large">
                 {bigScreen === true ?

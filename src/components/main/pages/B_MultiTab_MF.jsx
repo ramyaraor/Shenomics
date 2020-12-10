@@ -1,18 +1,15 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
-import Categories from '../pages/components/3_Categories';
-import Connections from '../pages/components/Connections';
-import PPFCalc from './ppf-calc';
 import WWWH from './components/0_WWWHAccordian';
-import { mutualfunds_about, mutualfunds_advantages, mutualfunds_categories_1, mutualfunds_categories_2 } from '../../../mock_data/data.jsx';
-import { scrollToElement } from '../../../utils/utils';
+import { mutualfunds_about, mutualfunds_categories_1, mutualfunds_categories_2 } from '../../../mock_data/data.jsx';
+import MF_Calculator from './calculators/MF_Calculator';
+import PageNotFound from '../pages/404';
 
-const switch_panel = ["About","How does it work?", "Types of Mutual Funds"];
+const switch_panel = ["About", "Types of Mutual Funds", "Calculator"];
 
-export default function MultiTab_MutualFunds() {
+export default function MultiTab_MF() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
@@ -33,12 +30,12 @@ export default function MultiTab_MutualFunds() {
                             about_data={mutualfunds_about} />
                     </TabPanel>
                     <TabPanel>
-                        
+                        <PageNotFound />
                     </TabPanel>
                     <TabPanel>
-                        <Connections />
-                        <Categories 
-                            Categories_data={mutualfunds_categories_2} />
+                        {/* <Categories 
+                            Categories_data={mutualfunds_categories_1} /> */}
+							 <MF_Calculator headerdisplay={false} />
                     </TabPanel>
                 </Tabs>
             </Box>

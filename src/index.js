@@ -211,7 +211,7 @@ export class Root extends Component {
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-20`} component={Index20} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-21`} component={Index21} />
                                     <Route exact path={`${process.env.PUBLIC_URL}/demo-22`} component={Index22} /> */}
-                                    <Route exact path={`${process.env.PUBLIC_URL}/learn`} component={Index23} />
+                                    {/* <Route exact path={`${process.env.PUBLIC_URL}/learn`} component={Index23} /> */}
                                     {/* <Route exact path={`${process.env.PUBLIC_URL}/demo-24`} component={Index24} /> */}
 
                                     {/* <Route exact path={`${process.env.PUBLIC_URL}/pages/coming-soon`} component={ComingSoon} />

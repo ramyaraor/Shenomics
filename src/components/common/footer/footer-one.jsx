@@ -72,9 +72,9 @@ class FooterOne extends Component {
 
                 <div className="footer-bottom">
                     <div className="container">
-                        <p className="footer-copyright">Copyright © { (new Date()).getFullYear() } she. All Rights Reserved.</p>
+                        <p className="footer-copyright">Copyright © { (new Date()).getFullYear() } shefinances All Rights Reserved.</p>
                         <figure className="footer-payments">
-                            <img src={ `${process.env.PUBLIC_URL}/assets/images/payments.png` } alt="Payment methods" width="272" height="20" />
+                           <p> Reach us out us - contact@shefinances.in</p>
                         </figure>
                     </div>
                 </div>

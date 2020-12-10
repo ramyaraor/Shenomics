@@ -282,7 +282,6 @@ export const stocks_working = [
     }
 ];
 
-
 // verified
 export const elss_about = [
     {
@@ -665,7 +664,6 @@ export const ssy_featfact = [{
 ];
 // done
 
-
 // verified
 export const nps_about = [
     {
@@ -900,7 +898,6 @@ export const scss_featfact = [{
 }
 ];
 //done
-
 
 // verified
 export const ppf_about = [

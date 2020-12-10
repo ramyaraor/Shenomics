@@ -23,6 +23,8 @@ if (resizeWidth > 1000) {
 
 
 export default function FF({ featfact_data, name }) {
+    // console.log("featfact_data <>", featfact_data);
+    // console.log("featfact_data[1].factors <>", featfact_data[1].factors.length);
     return (
         <React.Fragment>
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
@@ -45,9 +47,13 @@ export default function FF({ featfact_data, name }) {
                                 )
                             )))
                     }
-                    <Text size="34px" textAlign="center" margin="small" weight={550}> Factors to consider before investing in {name} </Text>
+                    {/* {
+                        featfact_data[1].factors && featfact_data[1].factors.length > 0 ? 
+                        (<Text size="34px" textAlign="center" margin="small" weight={550}> Factors to consider before investing in {name} </Text>) : null
+                    } */}
                     {
                         featfact_data.map((item) => (
+
                             item.factors && item.factors.map((it) => it.ff_highlighter && it.ff_highlighter.length > 0 ?
                                 (
                                     <Box elevation="small" margin="small" pad="xsmall" background="white">

@@ -7,7 +7,7 @@ import FF from './components/0_FeaturesFactors';
 import { elss_about, elss_featfact } from '../../../mock_data/data.jsx';
 
 
-const switch_panel = ["About", "Features & Factors", "Calculate"];
+const switch_panel = ["About", "Features & Factors"];
 
 export default function MultiTab_ELSS() {
     return (

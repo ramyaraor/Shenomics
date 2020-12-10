@@ -200,8 +200,18 @@
             "class": "img-buttons"
         },
         {
-            "url": "/learn/pos",
-            "name": "Post Office Schemes",
+            "url": "/learn/potd",
+            "name": "Post Office Term Deposit Scheme",
+            "class": "img-cta"
+        },
+        {
+            "url": "/learn/pord",
+            "name": "Post Office Recurring Deposit Scheme",
+            "class": "img-cta"
+        },
+        {
+            "url": "/learn/pomis",
+            "name": "Post Office Monthly Income Scheme",
             "class": "img-cta"
         },
         {

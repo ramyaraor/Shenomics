@@ -87,7 +87,7 @@ class HeaderOne extends Component {
                             <MainMenu/>
                         </div>
                         <div className="header-right">
-                            <SearchToggle />
+                            {/* <SearchToggle /> disabled the search for now*/} 
                             {/* <CompareMenu />
                             <CartMenu/> */}
                         </div>

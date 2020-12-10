@@ -72,10 +72,10 @@ class Landing extends Component {
                                     </li>
                                 </ul>
                             </div>
-                            <div className="header-right">
+                            {/* <div className="header-right">
                                 <Link to="#" className="mobile-menu-toggler mr-0 mr-sm-5"><i className="icon-bars"></i></Link>
                                 <Link to="#buymolla" className="btn btn-primary btn-outline">Checkout Latest Finance Blogs</Link>
-                            </div>
+                            </div> */}
                         </div>
                     </header>
 
@@ -347,15 +347,20 @@ class Landing extends Component {
                     <footer id="footer" className="container-lg">
                         <div className="row">
                             <div className="col-md-6 text-center text-md-left mb-1 mb-md-0">
-                                <p className="copyright mb-0">Copyright © {(new Date()).getFullYear()} Molla Store. All Rights Reserved.<Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link></p>
+                                <p className="copyright mb-0">Copyright © {(new Date()).getFullYear()} Shefinances. All Rights Reserved.
+                                {/* <Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link> */}
+                                </p>
                             </div>
                             <div className="col-md-6 text-center text-md-right social-icons">
-                                <label className="mr-3">Social Media</label>
-                                <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
+                                {/* <label className="mr-3">Social Media</label> */}
+                                {/* <Link to="#" title="Facebook"><i className="icon-facebook-f"></i></Link>
                                 <Link to="#" title="Twitter"><i className="icon-twitter"></i></Link>
                                 <Link to="#" title="Instagram"><i className="icon-instagram"></i></Link>
                                 <Link to="#" title="Youtube"><i className="icon-youtube"></i></Link>
-                                <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link>
+                                <Link to="#" title="Pinterest"><i className="icon-pinterest"></i></Link> */}
+                                <p className="copyright mb-0"> Contact Us - contact@shefinances.in
+                                {/* <Link to="#">Terms Of Use</Link>  | <Link to="#">Privacy Policy</Link> */}
+                                </p>
                             </div>
                         </div>
                     </footer>

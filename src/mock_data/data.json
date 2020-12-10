@@ -261,18 +261,63 @@
 
     "govtSchemes": [
         {
-            "url": "/learn/entrepreneurs",
-            "name": "Women Entrepreneurs ",
+            "url": "/learn/bmb",
+            "name": "Bhartiya Mahila Bank Business Loan",
             "class": "img-tabs"
         },
         {
-            "url": "/learn/child",
-            "name": "Young Girl Child",
+            "url": "/learn/ay",
+            "name": "Annapurna Yojana",
             "class": "img-accordions"
         },
         {
-            "url": "/learn/seniorcitizens",
-            "name": "Senior Citizens",
+            "url": "/learn/ssp",
+            "name": "Stree Shakti Package",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/omvs",
+            "name": "Orient Mahila Vikas Scheme",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/dss",
+            "name": "Dena Shakti Scheme",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/us",
+            "name": "Udyogini Scheme",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/muns",
+            "name": "Mahila Udyam Nidhi scheme",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/",
+            "name": "Cent Kalyani Scheme",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/bsy",
+            "name": "Balika Samridhi Yojana",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/mry",
+            "name": "Mukhyamantri Rajashri Yojana",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/cbse",
+            "name": "CBSE Single Girl Child Scholarship",
+            "class": "img-banners"
+        },
+        {
+            "url": "/learn/ly",
+            "name": "Ladli Yojana",
             "class": "img-banners"
         }
     ],
@@ -309,7 +354,7 @@
             "class": "img-tabs"
         },
         {
-            "url": "/learn/fixeddeposits",
+            "url": "/learn/tfd",
             "name": "Fixed Deposits Types",
             "class": "img-banners"
         },

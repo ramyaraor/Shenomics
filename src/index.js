@@ -82,9 +82,21 @@ import MultiTab_MF from './components/main/pages/B_MultiTab_MF';
 
 // C
 
-// D
+import MultiTab_BMB from './components/main/pages/C_MultiTab_BMB';
+import MultiTab_AY from './components/main/pages/C_MultiTab_AY';
 
-// E
+import MultiTab_SSP from './components/main/pages/C_MultiTab_SSP';
+import MultiTab_OMVS from './components/main/pages/C_MultiTab_OMVS';
+import MultiTab_US from './components/main/pages/C_MultiTab_US';
+import MultiTab_MUNS from './components/main/pages/C_MultiTab_MUNS';
+import MultiTab_DSS from './components/main/pages/C_MultiTab_DSS';
+import MultiTab_CKS from './components/main/pages/C_MultiTab_CKS';
+import MultiTab_BSY from './components/main/pages/C_MultiTab_BSY';
+import MultiTab_MRY from './components/main/pages/C_MultiTab_MRY';
+import MultiTab_CBSE from './components/main/pages/C_MultiTab_CBSE';
+import MultiTab_LY from './components/main/pages/C_MultiTab_LY';
+
+
 
 import MultiTab_Lifei from './components/main/pages/E_MultiTab_Lifei';
 import MultiTab_Healthi from './components/main/pages/E_MultiTab_Healthi';
@@ -276,6 +288,20 @@ export class Root extends Component {
                                         {/* Section - B */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/mutualfunds`} component={MultiTab_MF} />
 
+                                        {/* Section - C */}
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/bmb`} component={MultiTab_BMB} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/ay`} component={MultiTab_AY} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/ssp`} component={MultiTab_SSP} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/omvs`} component={MultiTab_OMVS} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/us`} component={MultiTab_US} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/muns`} component={MultiTab_MUNS} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/dss`} component={MultiTab_DSS} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/cks`} component={MultiTab_CKS} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/bsy`} component={MultiTab_BSY} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/mry`} component={MultiTab_MRY} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/cbse`} component={MultiTab_CBSE} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/ly`} component={MultiTab_LY} />
+                                        
                                         {/* Section E */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/lifei`} component={MultiTab_Lifei} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/healthi`} component={MultiTab_Healthi} />

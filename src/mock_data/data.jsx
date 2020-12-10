@@ -3415,6 +3415,111 @@ export const freeSubscription = [{
     answers: ["Step 1 -> Only the above link below to install the app.", "Step 2 -> Sign Up on MoneyPlanned ", "Step 3 -> You will be directed to the screen, such as shown below on signing up.", "Enter the code 'MICROFOC' here! ", "And click on 'Activate Reward'. ", "In case this screen doesn't appear, go to the 'Account' tab.", "Click on 'Invite and Earn'. ", "Go to tab 'My Rewards'. ", "Click on the button 'Get Sign Up Reward' ", "and enter the code 'MICROFOC'"]
 }];
 
+export const bmb_about = [
+    {
+        highlighter: "What",
+        question: "is a Bhartiya Mahila Bank Business Loan",
+        description: "The Bhartiya Mahila Bank is one such bank that lends the business loan up to the maximum value of Rs. 20 Crores to the manufacturing enterprises. It offers a loan to the women entrepreneurs at the concessional rate of interest and grants collateral free loan up to Rs. 1 crore under CGTMSE cover. ",
+        answer_in_steps:
+            ["A fixed deposit refers to an investment scheme that banks and non-banking financing companies provide. FDs offer greater returns on the principal invested when compared to the returns generated from a regular savings account.", "Fixed deposits have a fixed tenure, hence the name. Depending on a consumer’s investment portfolio, the FD investment period can either be short-term or long-term. The interest rates on fixed deposits vary from one company or bank to another.", "Fixed deposit investors need to remember, however, that they cannot withdraw money before maturity without financial repercussions. In emergencies, early withdrawal is possible after the payment of penalties."],
+    },
+    {
+        highlighter: "Who",
+        question: "can avail the business loan from BMB?",
+        description: "Any women business owner or women Entrepreneur is eligible to apply for a business loan from the Bharatiya Mahila Bank. The company should be registered as either one of these,",
+        answer_in_steps: ["Sole Proprietor","Partnership Firms","Pvt. Ltd. / Ltd. Companies","Co- op. Society"]
+    },
+    {
+        highlighter: "Benefits",
+        question: "of Bhartiya Mahila Bank Business Loan?",
+        answer_in_steps:["Concession of 0.25% in interest rate for women entrepreneurs","Combo of working capital and term loan","Flexible repayment tenure lasting up to 7 years","No collateral required for the loan up to Rs. 1,00,00,000"],
+    },
+    {
+        highlighter: "Loan",
+        question: "details offered Bharatiya Mahila Bank?",
+        answer_in_steps: ["Fixed deposits are perfect investment instruments for inexperienced investors. Further, risk-averse individuals can benefit greatly from such schemes. Since FDs offer assured returns, there is almost no risk of principal loss.", "However, investors should remember that the rate of return from such an investment is limited when compared to other high-risk options."]
+    },
+    {
+        highlighter: "Types",
+        question: "of Loans offered by Bhartiya Mahila Bank under CGTMSE Scheme",
+        answer_in_steps: ["Interest Rate-10.15% p.a. -13.65% p.a.","Loan Amount-For retail trader and service enterprises : Up to Rs. 5,00,00,000","For manufacturing enterprises : Up to Rs. 20,00,00,000","Collateral free loan: Up to Rs. 1,00,00,000","Tenure -7 years","Processing Fee - As per bank norms"]
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to apply for the Bhartiya Mahila Bank Business Loan",
+        description: "The following list of eligibility criterias that needs to be met to avail the loan",
+        answer_in_steps: ["offered for Sole Proprietor, Partnership Firms, Public and Private Limited Companies & Co-operative Society","Minimum 2 years of work experience; in case of self-employed, minimum of 2 years of business continuity","Minimum age of 21 years and maximum age for 60 years (loan completion age)","Minimum take home income of Rs. 25000/- per month","Co-applicant applicable in case of HL and LAP, Spouse/Parents/Children"]
+    },
+    {
+        highlighter: "Documents",
+        question: "required for Salaried to avail the Loan",
+        answer_in_steps: ["Identity Proof: PAN Card, Aadhar Card, Driving License, Voter ID Card Proprietor, partner of Director (if a company), etc.","Address Proof: Aadhar Card, Valid Passport, Utility bill, Property tax bill, etc.","Payslip of last 3 months","2 Passport size photographs","6 months Salary account bank statement","Latest year Form 16."]
+    },
+    {
+        highlighter: "Documents",
+        question: "required for for Self-employed to avail the Loan",
+        answer_in_steps: ["Identity Proof: PAN Card, Aadhar Card, Driving License, Voter ID Card of Proprietor, partner of Director (if a company), etc.","Address Proof: Aadhar Card, Valid Passport, Utility bill, Property tax bill, etc.","Latest 2 years ITR","Financial Documents (P & L account, Balance Sheet, Schedules to Balance Sheet & Tax Audit report) & 6 months Company primary Current account statement","Your current obligations, i.e. the other instalments (EMIs) that you are currently paying, the number of credit cards and the limits you have or use."]
+    },
+];
 
+export const ay_about = [
+    {
+        highlighter: "What",
+        question: "is Annapurna Yojana",
+        answer_in_steps:
+            ["The government encourages women who want to set up a food business through the Annapurna scheme. ","Under the Annapurna Yojana, women Entrepreneurs are provided a loan of up to RS. 50,000 for the food catering business. "],
+    },
+    {
+        highlighter: "Why",
+        question: "should we opt for Annapurna Yojana?",
+        description: "The amount granted as a loan under this scheme can be used for buying utensils, other kitchen tools, and equipment. The interest rate is depending upon the market rate and the concerned bank. A guarantor is required to secure the loan and it can be repaid in 3 years (36 monthly installments). Once the loan is approved, women don’t have to pay EMI for the first month.",
+    },
+    {
+        highlighter: "Who",
+        question: "can avail the Annapurna Scheme? ",
+        answer_in_steps: ["The applicant should be a woman hailing from a village with a Gram Panchayat and Gram Sabha. ","The applicant should not have any other source of income."]
+    },
+    {
+        highlighter: "Features",
+        question: "of Annapurna Scheme? ",
+        answer_in_steps: ["A guarantor is required to take this loan. Assets of the business have to be pledged as the collateral.","Once approved the loan must be repaid in 36 monthly installments.","The rate of interest varies according to bank norms. ","As an added benefit, the applicant can avail a 10 KG rice bag every month under this scheme. "]
+    },
+];
+
+export const ssp_about = [
+    {
+        highlighter: "What",
+        question: "is Stree Shakti Package",
+        descripton: "Businesses operated by women Entrepreneurs in retail trade, manufacturing, or related services are eligible for a business loan under this scheme. As per definition, a Women Entrepreneur business is “A small scale industrial unit/industry related service or business enterprise managed by one or more women entrepreneurs in proprietary concerns or in which she/they individually or jointly have a share capital of not less than 51% as partners /shareholders/Directors of Private Limited Company/Members of Co-operative Society.",
+    },
+    {
+        highlighter: "Loan",
+        question: "details of the scheme?",
+        description: "Loan can be in the form of term loan or working capital.The quantum of loan required would be based on the profile of the investor. ",
+        answer_in_steps: ["Retail traders: Rs. 50000 to Rs.2 Lakhs","Business enterprises: Rs. 50000 to Rs.2 Lakhs","Professionals: Rs. 50000 to Rs.25 Lakhs","SSI: Rs. 50000 to Rs.25 Lakhs"]
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to apply for this scheme",
+        description: "Eligibility for Stree Shakti Scheme The Stree Shakti Scheme requires the following to be eligible:",
+        answer_in_steps: ["Occupation Women involved in retail, manufacturing, service activities are eligible for the loan. Self-employed women like architects, Chartered Accountants (CAs), doctors, etc., are also eligible for the loan. ","Business Ownership The loan is provided for businesses that are solely held by women or at least have more than 50% stake. "," EDP It is required that the applicants are a part of or at least are pursuing the Entrepreneurship Development Programmes (EDP) organised by state agencies to avail loan under this scheme."]
+    },
+    {
+        highlighter: "Benefits",
+        question: "and features of Stree Shakti Scheme",
+        answer_in_steps:["As the package is aimed at Women Entrepreneurs, concessions or relaxations in the margin are in-built into the scheme along with the low floating rate of interest, linked to the base rate of the bank.","It does not require any collateral for a loan of upto Rs.10 lakhs, extended to MSME enterprises owned by Women Entrepreneurs. Further, loans to women entrepreneurs of upto Rs.100 lakhs that can be covered under the CGTMSE scheme also requires no collateral. However, collateral is a must for any loan above Rs.1 crore or based on the borrower profile.","This loan can be availed for boosting working capital or to purchase equipment for day-to-day trade. Following are the popular fields that attract loan applications under the scheme.","Clothing sector Women dealing in the manufacturing of the readymade clothing sector usually apply for loans under the Stree Shakti Scheme.  Dairy sector Women dealing with dairy products like milk, eggs, etc apply for loans under the Stree Shakti Loan scheme. ","Farm products Women dealing with farm products like seeds, etc apply for a loan under this scheme.","Home products Women dealing with unbranded soaps and detergents apply for a loan under the scheme. ","Cottage Industries Women involved with cottage industries like the manufacturing of spices and incense sticks can apply for a loan under the scheme"]        
+    },
+    {
+        highlighter: "Interest Rates",
+        question: "details of Stree Shakti Scheme",
+        descripton: "Interest Rates The interest rates vary according to the amount one borrows. The margin will be lowered by 5% as applicable to separate categories.."
+    },
+    {
+        highlighter: "Documents",
+        question: "required to apply for Stree Shakti Scheme",
+        answer_in_steps: ["Identity Proof : Voter Id Card Passport Driving License PAN Card"," Address Proof : Telephone bill Property tax receipt Electricity bill Voter’s ID card Company registration certificate Company partnership registration certificate (in case of partnership firms)"," Income Proof Balance Sheets (last 3 years) Income statements (last 3 years) GST Returns (last 3 years) "," Business Plan Business plan with projected financials for at least 2years in case of working capital","Profile of business enterprise -Promoter’s name, Directors’ names, Partners’ name, Business type, Business facilities and premises Shareholding ratios Lease agreements’ copy Ownership title deeds."]
+        
+    },
+];
 
 

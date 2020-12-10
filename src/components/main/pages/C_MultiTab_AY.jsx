@@ -12,7 +12,7 @@ export default function MultiTab_AY() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                <PageHeader title="is Annapurna Yojana" subTitle="helpful for women enterpreneurs" />
+                <PageHeader title="Annapurna Yojana" subTitle="helpful for women enterpreneurs" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {

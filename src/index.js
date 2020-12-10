@@ -168,7 +168,8 @@ export class Root extends Component {
         };
         firebase.initializeApp(firebaseConfig);
         firebase.analytics();
-
+        firebase.performance();
+        
         store.dispatch(closeQuickViewModal());
     }
 

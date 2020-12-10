@@ -2254,23 +2254,23 @@ export const healthi_FeatFact = [{
     factors:
         [
             {
-                f_title: 'Here is a quick checklist to consider before you finalize your insurance product.',
-                f_details: 'Be sure of the Sum Insured chosen. Think about whether it will be sufficient for you or your family members.'
+                ff_title: 'Here is a quick checklist to consider before you finalize your insurance product.',
+                ff_details: 'Be sure of the Sum Insured chosen. Think about whether it will be sufficient for you or your family members.'
             },
             {
-                f_details: 'Set the right Sum Insured limit for your dependent parents.'
+                ff_details: 'Set the right Sum Insured limit for your dependent parents.'
             },
             {
-                f_details: 'Choose the plan with the minimum waiting period.'
+                ff_details: 'Choose the plan with the minimum waiting period.'
             },
             {
-                f_details: 'Check for the maximum age-renewal.'
+                ff_details: 'Check for the maximum age-renewal.'
             },
             {
-                f_details: 'Buy health insurance policy from the companies that have a fast claim settlement ratio.'
+                ff_details: 'Buy health insurance policy from the companies that have a fast claim settlement ratio.'
             },
             {
-                f_details: 'Choose the insurance company that has the widest network of the hospital on their list.'
+                ff_details: 'Choose the insurance company that has the widest network of the hospital on their list.'
             },
 
         ],

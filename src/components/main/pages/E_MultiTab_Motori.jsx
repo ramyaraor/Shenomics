@@ -1,15 +1,15 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { motori_about, motori_types } from '../../../mock_data/data.jsx';
+import { motori_about, motori_FeatFact, motori_types } from '../../../mock_data/data.jsx';
 import Types from './components/0_Types';
+import FF from './components/0_FeaturesFactors';
 
-const switch_panel = ["About", "Features & Factors", "Calculate"];
+const switch_panel = ["About", "Features & Factors", "Types"];
 
-export default function MultiTab_HealthI() {
+export default function MultiTab_MotorI() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
@@ -29,12 +29,12 @@ export default function MultiTab_HealthI() {
                             about_data={motori_about} />
                     </TabPanel>
                     <TabPanel>
-                        {/* <Types featfact_data={motori_types}
-                            name="Motor Insurance Policy" /> */}
+                        <FF featfact_data={motori_FeatFact}
+                            feat_name="Features and Benefits of Motor Insurance Policy"/>
                     </TabPanel>
                     <TabPanel>
-                        {/* <Types featfact_data={motori_types}
-                            name="Motor Insurance Policy" /> */}
+                        <Types types_data={motori_types}
+                            name="Motor Insurance Policy" />
                     </TabPanel>
                 </Tabs>
             </Box>

@@ -30,10 +30,10 @@ export default function MultiTab_HealthI() {
                     </TabPanel>
                     <TabPanel>
                         <FF featfact_data={traveli_FeatFact}
-                            name="Travel Insurance" />
+                            feat_name="Features and Benefits of Travel Insurance" />
                     </TabPanel>
                     <TabPanel>
-                        <Types featfact_data={traveli_types}
+                        <Types types_data={traveli_types}
                             name="Travel Insurance" />
                     </TabPanel>
                 </Tabs>

@@ -1,10 +1,9 @@
 import React from 'react';
 import { Tab, Tabs, TabPanel, TabList } from 'react-tabs';
-import Link from 'react-router-dom/Link';
 import { Box } from 'grommet-v2';
 import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
-import { htoba_about  } from '../../../mock_data/data.jsx';
+import { htoba_about } from '../../../mock_data/data.jsx';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
@@ -24,7 +23,7 @@ export default function MultiTab_FD() {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={htoba_about} />
                     </TabPanel>
                     <TabPanel>

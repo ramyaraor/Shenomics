@@ -111,18 +111,6 @@ export default function EMI_Calculator() { // done
             {
                 (totalInterestVal >= 1) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
-                        <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Principal Amount - {formatter(investvalue)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Interest - {formatter(totalInterestVal)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Amount Paid - {formatter(totalAmountVal)} </Text>
-                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center">
-                                Monthly EMI - {formatter(monthlyEMIval)}<br />
-                            </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
-                                {convertNumberToWords(monthlyEMIval)}
-                            </Text>
-                        </Box>
                         <Stack anchor="center">
                             <Meter
                                 values={[{
@@ -149,7 +137,7 @@ export default function EMI_Calculator() { // done
                                 thickness="60px"
                             />
                             <Box align="center">
-                                <Box direction="row" pad={{ bottom: 'xsmall' }}>
+                                <Box direction="column" pad={{ bottom: 'xsmall' }}>
                                     <Text size="16px" weight={500} alignSelf="center" style={{ textAlign: "center" }}>
                                         {label || undefined} <br />
                                         {active || undefined}
@@ -157,6 +145,31 @@ export default function EMI_Calculator() { // done
                                 </Box>
                             </Box>
                         </Stack>
+                        {/* Legends */}
+                        <Box gap="medium" direction="row" margin={{ top: "15px" }}>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="dark-3" width="01px"></Box>
+                                <Heading level={5}>Total Interest</Heading>
+                            </Box>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="#c96" width="01px"></Box>
+                                <Heading level={5}>Loan Amount</Heading>
+                            </Box>
+                        </Box>
+                        <Box gap="small">
+                            <Text size="24px " weight={550} style={{ textAlign: "center" }}>Here's your data !</Text>
+                            <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Principal Amount - {formatter(investvalue)} </Text>
+                            <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Interest - {formatter(totalInterestVal)} </Text>
+                            <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Amount Paid - {formatter(totalAmountVal)} </Text>
+                            <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
+                                <Text size="20px" weight={550} alignSelf="center">
+                                    Monthly EMI - {formatter(monthlyEMIval)}<br />
+                                </Text>
+                                <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                    {convertNumberToWords(monthlyEMIval)}
+                                </Text>
+                            </Box>
+                        </Box>
                     </Box>
                 ) :
                     (

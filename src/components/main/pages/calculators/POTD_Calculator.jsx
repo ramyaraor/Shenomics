@@ -11,7 +11,7 @@ export default function POTD_Calculator() { // done
     const [active, setActive] = React.useState(0);
     const [label, setLabel] = React.useState('');
 
-    var totalInterest, intialInvestment, totalInterestValue ;
+    var totalInterest, intialInvestment, totalInterestValue;
     var MV, T;
     if (investvalue !== 0) {
         totalInterest = parseInt((investvalue * ((interest) / 100)) * time)
@@ -53,7 +53,7 @@ export default function POTD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={0}
+                    min={1000}
                     max={1000000}
                     step={1}
                     value={investvalue}
@@ -73,7 +73,7 @@ export default function POTD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={0}
+                    min={1}
                     max={30}
                     step={0.5}
                     value={interest}
@@ -107,19 +107,8 @@ export default function POTD_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (MV !== null) ? (
+                (intialInvestment >= 1000) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
-                        <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Investment - {formatter(investvalue)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Value - {formatter(MV)} </Text>
-                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
-                                Interest Earned - {formatter(totalInterestValue)}<br />
-                            </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
-                                {convertNumberToWords(totalInterestValue)}
-                            </Text>
-                        </Box>
                         <Stack anchor="center">
                             <Meter
                                 values={[{
@@ -154,6 +143,28 @@ export default function POTD_Calculator() { // done
                                 </Box>
                             </Box>
                         </Stack>
+                        {/* Legends */}
+                        <Box gap="medium" direction="row" margin={{ top: "15px" }}>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="dark-3" width="01px"></Box>
+                                <Heading level={5}>Total Interest</Heading>
+                            </Box>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="#c96" width="01px"></Box>
+                                <Heading level={5}>Total Investment</Heading>
+                            </Box>
+                        </Box>
+                        <Text size="24px " weight={550}>Here's your data !</Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Investment - {formatter(investvalue)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Value - {formatter(MV)} </Text>
+                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
+                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                Interest Earned - {formatter(totalInterestValue)}<br />
+                            </Text>
+                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                {convertNumberToWords(totalInterestValue)}
+                            </Text>
+                        </Box>
                     </Box>
                 ) :
                     (

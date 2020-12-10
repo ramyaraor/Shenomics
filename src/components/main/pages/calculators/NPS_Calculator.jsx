@@ -48,7 +48,7 @@ export default function FD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={500}
+                    min={501}
                     max={150000}
                     step={1}
                     value={investmentPerMonth}
@@ -104,18 +104,6 @@ export default function FD_Calculator() { // done
             {
                 (finalMaturityAmount >= 500) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
-                        <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(finalTotalInvestment)} </Text>
-                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Interest  Earned - {formatter(finalexpectedReturns)} </Text>
-                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Vaue - {formatter(finalMaturityAmount)} </Text>
-                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
-                                Annuity Investment - {formatter(finalAnnuityAmount)} <br />
-                            </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
-                                {convertNumberToWords(finalAnnuityAmount)}
-                            </Text>
-                        </Box>
                         <Stack anchor="center">
                             <Meter
                                 values={[{
@@ -124,7 +112,7 @@ export default function FD_Calculator() { // done
                                     "color": "dark-3",
                                     onHover: over => {
                                         setActive(over ? formatter(finalexpectedReturns) : 0);
-                                        setLabel(over ? 'Returns' : undefined);
+                                        setLabel(over ? 'Interest Earned' : undefined);
                                     },
                                 },
                                 {
@@ -150,6 +138,29 @@ export default function FD_Calculator() { // done
                                 </Box>
                             </Box>
                         </Stack>
+                        {/* Legends */}
+                        <Box gap="medium" direction="row" margin={{ top: "15px" }}>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="dark-3" width="01px"></Box>
+                                <Heading level={5}>Total Interest</Heading>
+                            </Box>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="#c96" width="01px"></Box>
+                                <Heading level={5}>Total Investment</Heading>
+                            </Box>
+                        </Box>
+                        <Text size="24px " weight={550}>Here's your data !</Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(finalTotalInvestment)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Interest  Earned - {formatter(finalexpectedReturns)} </Text>
+                        <Text color="#c96" weight={550} size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Vaue - {formatter(finalMaturityAmount)} </Text>
+                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
+                            <Text size="20px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                Annuity Investment - {formatter(finalAnnuityAmount)} <br />
+                            </Text>
+                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                {convertNumberToWords(finalAnnuityAmount)}
+                            </Text>
+                        </Box>
                     </Box>
                 ) :
                     (

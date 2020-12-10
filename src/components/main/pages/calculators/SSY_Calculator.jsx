@@ -6,12 +6,12 @@ import { formatter } from './0_fomatter';
 
 export default function FD_Calculator() { // done
     const [investvalue, setinvestvalue] = React.useState(10000)
-    const [interest, setinterest] = React.useState(5.5);
+    const [interest, setinterest] = React.useState(7.6);
     const [startYear, setstartYear] = React.useState(2020);
     const [active, setActive] = React.useState(0);
     const [label, setLabel] = React.useState('');
 
-    var maturityValue = 0;
+    // var maturityValue = 0;
     var TI, ER, MY, MV;
 
     if (investvalue >= 250) {
@@ -57,7 +57,7 @@ export default function FD_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={1}
+                    min={250}
                     max={1000000}
                     step={1}
                     value={investvalue}
@@ -112,20 +112,8 @@ export default function FD_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (maturityValue >= 100) ? (
+                (MV >= 250) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
-                        <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment- {formatter(TI)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Year - {formatter(MY)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(MV)} </Text>
-                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
-                                Total Interest Earned - {formatter(ER)}<br />
-                            </Text>
-                            <Text size="16px" weight={550} style={{ textAlign:"center"}}>
-                                {convertNumberToWords(ER)}
-                            </Text>
-                        </Box>
                         <Stack anchor="center">
                             <Meter
                                 values={[{
@@ -160,6 +148,29 @@ export default function FD_Calculator() { // done
                                 </Box>
                             </Box>
                         </Stack>
+                        {/* Legends */}
+                        <Box gap="medium" direction="row" margin={{ top: "15px" }}>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="dark-3" width="01px"></Box>
+                                <Heading level={5}>Total Interest</Heading>
+                            </Box>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="#c96" width="01px"></Box>
+                                <Heading level={5}>Total Investment</Heading>
+                            </Box>
+                        </Box>
+                        <Text size="24px " weight={550}>Here's your data !</Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment- {formatter(TI)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Year - {formatter(MY)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(MV)} </Text>
+                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
+                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
+                                Total Interest Earned - {formatter(ER)}<br />
+                            </Text>
+                            <Text size="16px" weight={550} style={{ textAlign:"center"}}>
+                                {convertNumberToWords(ER)}
+                            </Text>
+                        </Box>
                     </Box>
                 ) :
                     (

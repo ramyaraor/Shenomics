@@ -12,7 +12,7 @@ export default function MF_Calculator() { // done
     const [label, setLabel] = React.useState('');
 
     var totalInterest, investedAmountVal, wealthGainedVal, totalValue, maturityValue;
-    if (investvalue >= 500 && interest > 1) {
+    if (investvalue >= 500 && interest >= 1) {
         maturityValue = Math.round(Math.pow(1 + interest / 100, time) * investvalue);
         totalInterest = Math.round(maturityValue - investvalue);
         var MonthlyROI = interest / (100 * 12);
@@ -54,7 +54,7 @@ export default function MF_Calculator() { // done
                 </Box>
                 <RangeInput
                     style={{ width: RangeInputWidth }}
-                    min={100}
+                    min={500}
                     max={200000}
                     step={1}
                     value={investvalue}
@@ -108,19 +108,8 @@ export default function MF_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (maturityValue >= 100) ? (
+                (maturityValue >= 500) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
-                        <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(investedAmountVal)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(totalValue)} </Text>
-                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
-                                Interest Earned {formatter(wealthGainedVal)}<br />
-                            </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
-                                {convertNumberToWords(wealthGainedVal)}
-                            </Text>
-                        </Box>
                         <Stack anchor="center">
                             <Meter
                                 values={[{
@@ -155,6 +144,28 @@ export default function MF_Calculator() { // done
                                 </Box>
                             </Box>
                         </Stack>
+                        {/* Legends */}
+                        <Box gap="medium" direction="row" margin={{ top: "15px" }}>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="dark-3" width="01px"></Box>
+                                <Heading level={5}>Total Interest</Heading>
+                            </Box>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="#c96" width="01px"></Box>
+                                <Heading level={5}>Total Investment</Heading>
+                            </Box>
+                        </Box>
+                        <Text size="24px " weight={550}>Here's your data !</Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(investedAmountVal)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(totalValue)} </Text>
+                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
+                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
+                                Interest Earned {formatter(wealthGainedVal)}<br />
+                            </Text>
+                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                {convertNumberToWords(wealthGainedVal)}
+                            </Text>
+                        </Box>
                     </Box>
                 ) :
                     (

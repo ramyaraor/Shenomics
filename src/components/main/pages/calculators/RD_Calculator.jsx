@@ -11,49 +11,49 @@ export default function FD_Calculator() { // done
     const [active, setActive] = React.useState(0);
     const [label, setLabel] = React.useState('');
 
-    var maturityValue=0, initialInvestment, TI, ER;
+    var maturityValue = 0, initialInvestment, TI, ER;
 
-  if (investvalue >= 500 && interest >= 1) {
-    // if (interest === "YY") {
-      for (let i = 1; i <= time * 12; i++) {
-        let temp = investvalue * Math.pow(1 + interest / 400, (4 * i) / 12);
-        maturityValue = Math.round(maturityValue + temp);
-      }
-      TI = investvalue * time * 12;
-      ER = Number(Math.round(maturityValue - TI));
-      initialInvestment = Number(investvalue);
-      console.log("ER <>", ER);
+    if (investvalue >= 500 && interest >= 1) {
+        // if (interest === "YY") {
+        for (let i = 1; i <= time * 12; i++) {
+            let temp = investvalue * Math.pow(1 + interest / 400, (4 * i) / 12);
+            maturityValue = Math.round(maturityValue + temp);
+        }
+        TI = investvalue * time * 12;
+        ER = Number(Math.round(maturityValue - TI));
+        initialInvestment = Number(investvalue);
+        console.log("ER <>", ER);
 
-    //   TI = investvalue * T * 12;
-    // } else if (interest === "MM") {
-    //   for (let i = 1; i <= T; i++) {
-    //     let temp = investvalue * Math.pow(1 + interest / 400, (4 * i) / 12);
-    //     maturityValue = Math.round(maturityValue + temp);
-    //   }
-    //   TI = investvalue * time;
+        //   TI = investvalue * T * 12;
+        // } else if (interest === "MM") {
+        //   for (let i = 1; i <= T; i++) {
+        //     let temp = investvalue * Math.pow(1 + interest / 400, (4 * i) / 12);
+        //     maturityValue = Math.round(maturityValue + temp);
+        //   }
+        //   TI = investvalue * time;
 
-    // console.log("TI <>", TI);
-    // console.log("ER <>", ER);
-    // console.log("investvalue <>", investvalue);
-    // console.log("maturityValue <>", maturityValue);
+        // console.log("TI <>", TI);
+        // console.log("ER <>", ER);
+        // console.log("investvalue <>", investvalue);
+        // console.log("maturityValue <>", maturityValue);
     }
 
- // resizer
- const resizeWidth = window.innerWidth || document.body.clientWidth;
- var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
- if (resizeWidth > 1000) {
-     resizer = "370px";
-     RangeInputWidth = "400px"
-     headingWidth = "500px"
-     bigScreen = true;
-     textSize = "20px";
- } else {
-     resizer = "0px";
-     RangeInputWidth = "280px"
-     bigScreen = false;
-     headingWidth = "600px";
-     textSize = "16px";
- }
+    // resizer
+    const resizeWidth = window.innerWidth || document.body.clientWidth;
+    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
+    if (resizeWidth > 1000) {
+        resizer = "370px";
+        RangeInputWidth = "400px"
+        headingWidth = "500px"
+        bigScreen = true;
+        textSize = "20px";
+    } else {
+        resizer = "0px";
+        RangeInputWidth = "280px"
+        bigScreen = false;
+        headingWidth = "600px";
+        textSize = "16px";
+    }
 
     const grid1 = (<Box pad="small" background="light-1" elevation="small">
         <Box pad="large" gap="xlarge">
@@ -100,7 +100,7 @@ export default function FD_Calculator() { // done
 
             <Box direction="column" align="baseline" gap="medium">
                 <Box direction="row" align="baseline" gap="small">
-                    <Heading style={{ width: headingWidth }} level={5}> Time Period in Years <br/> (every month for x years)</Heading>
+                    <Heading style={{ width: headingWidth }} level={5}> Time Period in Years <br /> (every month for x years)</Heading>
                     <TextInput
                         size="xsmall"
                         placeholder="type here"
@@ -124,19 +124,8 @@ export default function FD_Calculator() { // done
     const grid2 = (
         <Box background="light-1" elevation="small">
             {
-                (initialInvestment > 500) ? (
+                (initialInvestment >= 500) ? (
                     <Box background="light-1" margin="small" align="center" justify="center" gap="medium" pad="medium">
-                        <Text size="24px " weight={550}>Here's your data !</Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Total Investment - {formatter(TI)} </Text>
-                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign:"center"}}>Maturity Value - {formatter(maturityValue)} </Text>
-                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
-                            <Text size="20px" weight={550} style={{ textAlign:"center"}}>
-                                Interest Earned - {formatter(ER)}<br />
-                            </Text>
-                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign:"center"}}>
-                                 {convertNumberToWords(ER)}
-                            </Text>
-                        </Box>
                         <Stack anchor="center">
                             <Meter
                                 values={[{
@@ -164,13 +153,35 @@ export default function FD_Calculator() { // done
                             />
                             <Box align="center">
                                 <Box direction="row" pad={{ bottom: 'xsmall' }}>
-                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign:"center"}}>
-                                    {label || undefined} <br/>
+                                    <Text size="16px" weight={500} alignSelf="center" style={{ textAlign: "center" }}>
+                                        {label || undefined} <br />
                                         {active || undefined}
                                     </Text>
                                 </Box>
                             </Box>
                         </Stack>
+                        {/* Legends */}
+                        <Box gap="medium" direction="row" margin={{ top: "15px" }}>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="dark-3" width="01px"></Box>
+                                <Heading level={5}>Total Interest</Heading>
+                            </Box>
+                            <Box direction="row" justify="center" align="baseline" gap="small">
+                                <Box pad={{ top: "5px", bottom: "5px", left: "5px", right: "5px" }} background="#c96" width="01px"></Box>
+                                <Heading level={5}>Total Investment</Heading>
+                            </Box>
+                        </Box>
+                        <Text size="24px " weight={550}>Here's your data !</Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Total Investment - {formatter(TI)} </Text>
+                        <Text color="#c96" size={textSize} weight={550} style={{ textAlign: "center" }}>Maturity Value - {formatter(maturityValue)} </Text>
+                        <Box background="white" align="center" justify="center" elevation="small" margin="xsmall" gap="small" pad="small">
+                            <Text size="20px" weight={550} style={{ textAlign: "center" }}>
+                                Interest Earned - {formatter(ER)}<br />
+                            </Text>
+                            <Text size="16px" weight={550} alignSelf="center" style={{ textAlign: "center" }}>
+                                {convertNumberToWords(ER)}
+                            </Text>
+                        </Box>
                     </Box>
                 ) :
                     (

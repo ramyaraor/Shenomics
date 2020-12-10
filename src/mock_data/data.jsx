@@ -3373,4 +3373,13 @@ export const servicesOfMoneyPlanned = [{
     answers: ["MoneyPlanned is an advanced technology platform that helps you plan like a pro without having to be one. ", "MoneyPlanned helps you plan your goals, intuitively and efficiently, in a way that suits you best. With parameters like market volatility, inflation, and tax implications factored in, you can only do better than your plans. ", "Link your bank accounts, investment accounts from other online platforms, trading accounts, etc to your goals with security and safety. You can execute your financial goal plans with the best investments and deposits along with tracking your goals real-time to see them through completion. ", "With the power of AI and ML, we also help create the best financial portfolio for you to unleash your full financial potential. ", "MoneyPlanned is perhaps the only App for finances you need on your phone.", "Whats more? Improve your Money IQ and EQ on the go with our nuggets of wisdom and fresh inspiration. ", "All this and much more at the price of lunch. "]
 }];
 
+export const freeSubscription = [{
+
+    question: "Here's your 3-Month Free Subscription Coupon code! Get. Set. Go.",
+
+    answers: ["Step 1 -> Only the above link below to install the app.", "Step 2 -> Sign Up on MoneyPlanned ", "Step 3 -> You will be directed to the screen, such as shown below on signing up.", "Enter the code 'MICROFOC' here! ", "And click on 'Activate Reward'. ", "In case this screen doesn't appear, go to the 'Account' tab.", "Click on 'Invite and Earn'. ", "Go to tab 'My Rewards'. ", "Click on the button 'Get Sign Up Reward' ", "and enter the code 'MICROFOC'"]
+}];
+
+
+
 

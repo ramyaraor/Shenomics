@@ -19,13 +19,15 @@ import style from './style.scss';
 
 const resizeWidth = window.innerWidth || document.body.clientWidth
 // const resizeHeight = window.innerHeight || document.body.clientHeight;
-var resizer, headerfontSize;
+var resizer, headerfontSize, flexDisplay;
 if (resizeWidth > 1000) {
     resizer = "200px";
     headerfontSize = "22px"
+    flexDisplay="flex";
 } else {
     resizer = "0px";
     headerfontSize = "18px"
+    flexDisplay="flow"
 
 }
 
@@ -60,13 +62,13 @@ class Landing extends Component {
                             <div className="header-main">
                                 <ul className="menu">
                                     <li>
-                                        <Link to="#" className="goto-demos" data-target=".section-demos" onClick={scrollToElement}>Learn</Link>
+                                        <Link to="#" className="goto-demos" data-target=".section-learn" onClick={scrollToElement}>Learn</Link>
                                     </li>
                                     <li>
-                                        <Link to="#" className="goto-features" data-target=".section-features" onClick={scrollToElement}>Calculate</Link>
+                                        <Link to="#" className="goto-features" data-target=".section-calculate" onClick={scrollToElement}>Calculate</Link>
                                     </li>
                                     <li>
-                                        <Link to="#" className="goto-elements" data-target=".section-elements" onClick={scrollToElement}>Invest</Link>
+                                        <Link to="#" className="goto-elements" data-target=".section-invest" onClick={scrollToElement}>Invest</Link>
                                     </li>
                                 </ul>
                             </div>
@@ -89,12 +91,12 @@ class Landing extends Component {
 
                         {/* Starting of - First Module margin={{ top: "25px", bottom: "25px" }} */}
                         <Box pad={{ horizontal: resizer }} background="light-1">
-                            <section className="section section-demos text-center container-lg">
+                            <section className="section section-learn text-center container-lg">
                                 <h2>Here goes our very first Module on Learning</h2>
                                 <p>In this Section , you will learn about most popular saving and investment options available</p>
                                 <div className="demo-filter menu"
                                     style={{
-                                        display: 'flex',
+                                        display: flexDisplay,
                                         flexDirection: 'row',
                                         justifyContent: 'space-between',
                                     }}
@@ -174,7 +176,7 @@ class Landing extends Component {
                         </Box>
                         {/* Staring of Second Module */}
                         <Box pad={{ horizontal: resizer }} background="light-1">
-                            <section className="section section-features">
+                            <section className="section section-calculate">
                                 <h2 className="text-center">Calculators for you</h2>
                                 <p className="text-center">We bring you some of the trending investmnets calculators to do your calculations . Lets start calculating and investing</p>
                                 <div className="divider-line">
@@ -322,7 +324,7 @@ class Landing extends Component {
                             </section>
                         </Box>
 
-                        <section className="section section-support section-dark section-elements">
+                        <section className="section section-support section-dark section-invest">
                             <div className="text-center">
                                 <Box margin="medium" pad="small" justify="center" align="center">
                                     <Info color="#c96" size="large" />

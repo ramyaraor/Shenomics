@@ -178,7 +178,7 @@ class Landing extends Component {
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-calculate">
                                 <h2 className="text-center">Calculators for you</h2>
-                                <p className="text-center">We bring you some of the trending investmnets calculators to do your calculations . Lets start calculating and investing</p>
+                                <p className="text-center">We bring you some of the trending investment calculators to do your calculation. Lets start calculating and investing</p>
                                 <div className="divider-line">
                                     <div className="container-lg">
                                         <div className="overflow-hidden">

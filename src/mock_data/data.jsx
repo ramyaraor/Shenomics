@@ -298,7 +298,7 @@ export const elss_about = [
     {
         highlighter: "Annal",
         question: "Scholarship offered by this women",
-        answer_in_steps: ["I to III - Rs.300/- for each class","IV - Rs. 500/-","V - Rs. 600/-","VI to VII - Rs. 700/- for each class","VIII - Rs. 800/-","IX to X - Rs. 1000/-"]
+        answer_in_steps: ["I to III - Rs.300/- for each class", "IV - Rs. 500/-", "V - Rs. 600/-", "VI to VII - Rs. 700/- for each class", "VIII - Rs. 800/-", "IX to X - Rs. 1000/-"]
     },
     {
         highlighter: "What",
@@ -3739,26 +3739,69 @@ export const mry_about = [
         highlighter: "What",
         question: "is a Mukhyamantri Rajshree Yojana",
         description: "The Government of Rajasthan has initiated the scheme entitled ”Mukhyamantri Rajshree Yojana” in which the Government grants a subsidy of Rs.50,000 to the families on birth of the girl child.  This scheme aims to improve the economic empowerment of girls in promoting education and provide them with a better future. ",
-        answer_in_steps: ["The primary objective of the Mukhyamantri Rajshree Yojana is to eradicate child mortality and child marriage in society."," This scheme ensures to improve girl child ratio and also promotes girls education in the state."," This scheme is implemented in both rural and urban areas."]
+        answer_in_steps: ["The primary objective of the Mukhyamantri Rajshree Yojana is to eradicate child mortality and child marriage in society.", " This scheme ensures to improve girl child ratio and also promotes girls education in the state.", " This scheme is implemented in both rural and urban areas."]
     },
     {
         highlighter: "More",
         question: "details about the scheme",
         descripton: "This fund will be provided to the beneficiary girls at various stages which are as follows –",
-        answer_in_steps: ["1st Instalment - On the birth of a girl child, Amount offered	is Rs. 2500","2nd Instalment -For the vaccination of one year, Amount offered is Rs. 2500","3rd Instalment	If whole Immunisation is completed within two years, Amount offered is Rs. 2000","4th Instalment - For admission in First Class, Amount offered is Rs. 4000","5th Instalment	For admission in Class 6th Std, Amount offered is Rs. 5000","6th Instalment - For admission in Class 10th Std, Amount offered is Rs. 11,000","7th Instalment -After the completion of 12th Std, Amount offered is Rs. 25,000"]
+        answer_in_steps: ["1st Instalment - On the birth of a girl child, Amount offered	is Rs. 2500", "2nd Instalment -For the vaccination of one year, Amount offered is Rs. 2500", "3rd Instalment	If whole Immunisation is completed within two years, Amount offered is Rs. 2000", "4th Instalment - For admission in First Class, Amount offered is Rs. 4000", "5th Instalment	For admission in Class 6th Std, Amount offered is Rs. 5000", "6th Instalment - For admission in Class 10th Std, Amount offered is Rs. 11,000", "7th Instalment -After the completion of 12th Std, Amount offered is Rs. 25,000"]
     },
     {
         highlighter: "Features",
         question: "& Benefits of the scheme?",
         description: "Mukhyamantri Rajshree Yojana various benefits associated with its use, which is listed below:",
-        answer_in_steps: ["Under this scheme, the Rajasthan government will provide financial assistance to the total amount of Rs. 50,000 from birth to the end of graduate education.","The beneficiaries will get the subsidy in their account at the fixed time frame by the government.","The government grants benefits in the form of financial assistance to the parents on the birth of the first girl child.","The beneficiaries under this scheme will get the amount in their account at the fixed time frame by the government.","The State Government has allotted funds of Rs. 2221 crore for the implementation of this scheme for benefiting the girl child of the state.","This scheme aims to create sustainable growth of all these people that further helps with improving their standard of living in society."]
+        answer_in_steps: ["Under this scheme, the Rajasthan government will provide financial assistance to the total amount of Rs. 50,000 from birth to the end of graduate education.", "The beneficiaries will get the subsidy in their account at the fixed time frame by the government.", "The government grants benefits in the form of financial assistance to the parents on the birth of the first girl child.", "The beneficiaries under this scheme will get the amount in their account at the fixed time frame by the government.", "The State Government has allotted funds of Rs. 2221 crore for the implementation of this scheme for benefiting the girl child of the state.", "This scheme aims to create sustainable growth of all these people that further helps with improving their standard of living in society."]
     },
     {
         highlighter: "Eligibility",
         question: "criteria to avail this scheme",
         description: "The below following are the eligibility criteria required to apply for the Mukhyamantri Rajshree Yojana:",
-        answer_in_steps: ["All the beneficiaries must be a native of Rajasthan","Only to those girls who were born in a private institution registered with the Government Hospital and Janani Suraksha Yojana (JSY).","The parents will receive both the instalments whereas if the third child is a girl, then the parents would not receive the benefit of further instalments in the scheme.","To get the benefit of the Rajasthan Mukhyamantri Rajshree Yojana, the beneficiaries should have the Bhamashah Card which will facilitate the applicants to get the benefit of this scheme."]
+        answer_in_steps: ["All the beneficiaries must be a native of Rajasthan", "Only to those girls who were born in a private institution registered with the Government Hospital and Janani Suraksha Yojana (JSY).", "The parents will receive both the instalments whereas if the third child is a girl, then the parents would not receive the benefit of further instalments in the scheme.", "To get the benefit of the Rajasthan Mukhyamantri Rajshree Yojana, the beneficiaries should have the Bhamashah Card which will facilitate the applicants to get the benefit of this scheme."]
     }
 ];
 
+export const ly_about = [
+    {
+        highlighter: "What",
+        question: "is a Ladli Yojna?",
+        description: "Ladli Yojna is a scheme launched by the Government of NCT of Delhi in the year 2008. With Ladli Yojna, the Delhi Government aims to empower a girl child by enhancing their social status and self-reliance through proper education, economic security and protection against discrimination and deprivation.",
+        answer_in_steps: ["The girls who are born in the last 1 year can avail the benefits of Delhi Ladli Scheme.", "As for those girl children who are born before this time period, they can also be the recipients of financial assistance under Delhi Ladli Scheme if they are enrolled in class 1, 6, 9 or class 12 of a government recognised school."]
+    },
+    {
+        highlighter: "Benefits",
+        question: "of Ladli Yojna?",
+        description: "Under Ladli Yojna, a girl child born in last 1 year receives INR 11,000 (if born in a hospital/nursing home of Delhi) or INR 10,000 (if born at home). In addition to the financial assistance received within the birth year, the girl children receive other financial benefits as well with the commencement of their education. The payments that are made in the name of the child are kept as fixed deposit in the child’s name. It can be redeemed along with the accrued interest when the girl reaches the age of maturity which is 18 years of age and has passed Class 10. Given below is the complete details about the benefits granted under the Delhi Ladli Scheme.",
+        answer_in_steps: ["A girl child born in the last 1 year - INR 11,000 will be provided in case of institutional delivery & INR 10,000 in case of child’s birth at home", "On admission of the girl child in Class 1 - INR 5000 will be provided", "On admission of the child in Class 6 - INR 5000 will be provided", "On admission of the child in Class 9 - INR 5000 will be provided", "On passing of Class 10 - INR 5000 will be provided", "On admission of the child in Class 12 - INR 5000 will be provided"]
+    },
+    {
+        highlighter: "Eligibility",
+        question: "criteria to avail this scheme",
+        answer_in_steps: ["The child must be born in Delhi.", "The parents of the child must be residing in Delhi for at least 3 years prior to the date of application of Delhi Ladli Scheme.", "The annual family income of the parents of the girl child must not exceed INR 1 Lakh.", "The girl student must be studying in a Government/MCD/NDMC or Government recognised school.", "The candidate must have been admitted in Class 1/6/9/12 or have passed Class 10.", "Also, the Ladli Yojna of Delhi is limited to 2 surviving girls per family."]
+    },
+    {
+        highlighter: "Documents",
+        question: "required to avail this scheme",
+        description: "While applying for Delhi Ladli Scheme, some important documents need to be submitted in support of the details provided in the form as the lack of these documents may lead to rejection. Find below the list of all the key documents that must be submitted with the completed application form of Ladli Yojna.",
+        answer_in_steps: ["Proof of residence to show that the parents of the candidate have been living in Delhi for at least 3 year (Copy of ration card/ Voter ID card/ any other related document)", "Birth certificate of the girl child issued by the Registrar (Births and Deaths) of National Capital Territory of Delhi to show that the candidate has been born in Delhi", "A joint photograph of the girl child and her parents", "A self-declaration form by the parents regarding their annual income", "Admission certificate of the child issued from Government/MCD/NDMC or Government recognised school in case the child is a school going candidate"]
+    },];
 
+
+export const cbse_about = [
+    {
+        highlighter: "What",
+        question: "is a CBSE Single Girl Child Scholarship",
+        description: "CBSE Scholarship for single girl children is one of the most popular schemes for post matriculation being provided by CBSE. The objective of the scheme is to provide financial scholarship for the education of girls who are the only child of their parents.",
+    },
+    {
+        highlighter: "Features",
+        question: "of this scheme?",
+        description: "The scholarship is provided for every girl Rs. 6000 per annum for an entire period of 2 years.",
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to apply this scheme",
+        description: "Any single girl child who is the only child of their parents is eligible to apply. The age of the girl shouldn’t exceed 15 years. This is available only to Indian nationals. The student should have passed Class X examination with 60% marks and should be pursuing Class XI or XII in CBSE affiliated schools",
+    },
+
+];

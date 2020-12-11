@@ -296,6 +296,11 @@ export const elss_about = [
         answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors.", "ELSS has many benefits over the traditional tax saving deposits like FD, NPS, etc. It has the lowest lock-in period for only 3 years. ", "Investments of up to 1.5 Lac done in ELSS Mutual Funds are eligible for tax deduction under section 80C of the Income Tax Act."],
     },
     {
+        highlighter: "Annal",
+        question: "Scholarship offered by this women",
+        answer_in_steps: ["I to III - Rs.300/- for each class","IV - Rs. 500/-","V - Rs. 600/-","VI to VII - Rs. 700/- for each class","VIII - Rs. 800/-","IX to X - Rs. 1000/-"]
+    },
+    {
         highlighter: "What",
         question: "are some things to keep in mind before starting ELSS-Mutual Fund?",
         answer_in_steps: ["ELSS takes 5-7 years to stabilize. So not keeping a short time horizon could be beneficial for the investors. Instead of making it a short-term investment and making a withdrawal during maturity, It's advisable to let it grow as it is.", "As there is equity exposure, higher returns can be expected but however there is risk involved. Timing is important and one must ensure that it is utilized. "]
@@ -3427,12 +3432,12 @@ export const bmb_about = [
         highlighter: "Who",
         question: "can avail the business loan from BMB?",
         description: "Any women business owner or women Entrepreneur is eligible to apply for a business loan from the Bharatiya Mahila Bank. The company should be registered as either one of these,",
-        answer_in_steps: ["Sole Proprietor","Partnership Firms","Pvt. Ltd. / Ltd. Companies","Co- op. Society"]
+        answer_in_steps: ["Sole Proprietor", "Partnership Firms", "Pvt. Ltd. / Ltd. Companies", "Co- op. Society"]
     },
     {
         highlighter: "Benefits",
         question: "of Bhartiya Mahila Bank Business Loan?",
-        answer_in_steps:["Concession of 0.25% in interest rate for women entrepreneurs","Combo of working capital and term loan","Flexible repayment tenure lasting up to 7 years","No collateral required for the loan up to Rs. 1,00,00,000"],
+        answer_in_steps: ["Concession of 0.25% in interest rate for women entrepreneurs", "Combo of working capital and term loan", "Flexible repayment tenure lasting up to 7 years", "No collateral required for the loan up to Rs. 1,00,00,000"],
     },
     {
         highlighter: "Loan",
@@ -3442,23 +3447,23 @@ export const bmb_about = [
     {
         highlighter: "Types",
         question: "of Loans offered by Bhartiya Mahila Bank under CGTMSE Scheme",
-        answer_in_steps: ["Interest Rate-10.15% p.a. -13.65% p.a.","Loan Amount-For retail trader and service enterprises : Up to Rs. 5,00,00,000","For manufacturing enterprises : Up to Rs. 20,00,00,000","Collateral free loan: Up to Rs. 1,00,00,000","Tenure -7 years","Processing Fee - As per bank norms"]
+        answer_in_steps: ["Interest Rate-10.15% p.a. -13.65% p.a.", "Loan Amount-For retail trader and service enterprises : Up to Rs. 5,00,00,000", "For manufacturing enterprises : Up to Rs. 20,00,00,000", "Collateral free loan: Up to Rs. 1,00,00,000", "Tenure -7 years", "Processing Fee - As per bank norms"]
     },
     {
         highlighter: "Eligibility Criteria",
         question: "to apply for the Bhartiya Mahila Bank Business Loan",
         description: "The following list of eligibility criterias that needs to be met to avail the loan",
-        answer_in_steps: ["offered for Sole Proprietor, Partnership Firms, Public and Private Limited Companies & Co-operative Society","Minimum 2 years of work experience; in case of self-employed, minimum of 2 years of business continuity","Minimum age of 21 years and maximum age for 60 years (loan completion age)","Minimum take home income of Rs. 25000/- per month","Co-applicant applicable in case of HL and LAP, Spouse/Parents/Children"]
+        answer_in_steps: ["offered for Sole Proprietor, Partnership Firms, Public and Private Limited Companies & Co-operative Society", "Minimum 2 years of work experience; in case of self-employed, minimum of 2 years of business continuity", "Minimum age of 21 years and maximum age for 60 years (loan completion age)", "Minimum take home income of Rs. 25000/- per month", "Co-applicant applicable in case of HL and LAP, Spouse/Parents/Children"]
     },
     {
         highlighter: "Documents",
         question: "required for Salaried to avail the Loan",
-        answer_in_steps: ["Identity Proof: PAN Card, Aadhar Card, Driving License, Voter ID Card Proprietor, partner of Director (if a company), etc.","Address Proof: Aadhar Card, Valid Passport, Utility bill, Property tax bill, etc.","Payslip of last 3 months","2 Passport size photographs","6 months Salary account bank statement","Latest year Form 16."]
+        answer_in_steps: ["Identity Proof: PAN Card, Aadhar Card, Driving License, Voter ID Card Proprietor, partner of Director (if a company), etc.", "Address Proof: Aadhar Card, Valid Passport, Utility bill, Property tax bill, etc.", "Payslip of last 3 months", "2 Passport size photographs", "6 months Salary account bank statement", "Latest year Form 16."]
     },
     {
         highlighter: "Documents",
         question: "required for for Self-employed to avail the Loan",
-        answer_in_steps: ["Identity Proof: PAN Card, Aadhar Card, Driving License, Voter ID Card of Proprietor, partner of Director (if a company), etc.","Address Proof: Aadhar Card, Valid Passport, Utility bill, Property tax bill, etc.","Latest 2 years ITR","Financial Documents (P & L account, Balance Sheet, Schedules to Balance Sheet & Tax Audit report) & 6 months Company primary Current account statement","Your current obligations, i.e. the other instalments (EMIs) that you are currently paying, the number of credit cards and the limits you have or use."]
+        answer_in_steps: ["Identity Proof: PAN Card, Aadhar Card, Driving License, Voter ID Card of Proprietor, partner of Director (if a company), etc.", "Address Proof: Aadhar Card, Valid Passport, Utility bill, Property tax bill, etc.", "Latest 2 years ITR", "Financial Documents (P & L account, Balance Sheet, Schedules to Balance Sheet & Tax Audit report) & 6 months Company primary Current account statement", "Your current obligations, i.e. the other instalments (EMIs) that you are currently paying, the number of credit cards and the limits you have or use."]
     },
 ];
 
@@ -3467,7 +3472,7 @@ export const ay_about = [
         highlighter: "What",
         question: "is Annapurna Yojana",
         answer_in_steps:
-            ["The government encourages women who want to set up a food business through the Annapurna scheme. ","Under the Annapurna Yojana, women Entrepreneurs are provided a loan of up to RS. 50,000 for the food catering business. "],
+            ["The government encourages women who want to set up a food business through the Annapurna scheme. ", "Under the Annapurna Yojana, women Entrepreneurs are provided a loan of up to RS. 50,000 for the food catering business. "],
     },
     {
         highlighter: "Why",
@@ -3477,12 +3482,12 @@ export const ay_about = [
     {
         highlighter: "Who",
         question: "can avail the Annapurna Scheme? ",
-        answer_in_steps: ["The applicant should be a woman hailing from a village with a Gram Panchayat and Gram Sabha. ","The applicant should not have any other source of income."]
+        answer_in_steps: ["The applicant should be a woman hailing from a village with a Gram Panchayat and Gram Sabha. ", "The applicant should not have any other source of income."]
     },
     {
         highlighter: "Features",
         question: "of Annapurna Scheme? ",
-        answer_in_steps: ["A guarantor is required to take this loan. Assets of the business have to be pledged as the collateral.","Once approved the loan must be repaid in 36 monthly installments.","The rate of interest varies according to bank norms. ","As an added benefit, the applicant can avail a 10 KG rice bag every month under this scheme. "]
+        answer_in_steps: ["A guarantor is required to take this loan. Assets of the business have to be pledged as the collateral.", "Once approved the loan must be repaid in 36 monthly installments.", "The rate of interest varies according to bank norms. ", "As an added benefit, the applicant can avail a 10 KG rice bag every month under this scheme. "]
     },
 ];
 
@@ -3490,24 +3495,24 @@ export const ssp_about = [
     {
         highlighter: "What",
         question: "is Stree Shakti Package",
-        descripton: "Businesses operated by women Entrepreneurs in retail trade, manufacturing, or related services are eligible for a business loan under this scheme. As per definition, a Women Entrepreneur business is “A small scale industrial unit/industry related service or business enterprise managed by one or more women entrepreneurs in proprietary concerns or in which she/they individually or jointly have a share capital of not less than 51% as partners /shareholders/Directors of Private Limited Company/Members of Co-operative Society.",
+        description: "Businesses operated by women Entrepreneurs in retail trade, manufacturing, or related services are eligible for a business loan under this scheme. As per definition, a Women Entrepreneur business is “A small scale industrial unit/industry related service or business enterprise managed by one or more women entrepreneurs in proprietary concerns or in which she/they individually or jointly have a share capital of not less than 51% as partners /shareholders/Directors of Private Limited Company/Members of Co-operative Society.",
     },
     {
         highlighter: "Loan",
         question: "details of the scheme?",
         description: "Loan can be in the form of term loan or working capital.The quantum of loan required would be based on the profile of the investor. ",
-        answer_in_steps: ["Retail traders: Rs. 50000 to Rs.2 Lakhs","Business enterprises: Rs. 50000 to Rs.2 Lakhs","Professionals: Rs. 50000 to Rs.25 Lakhs","SSI: Rs. 50000 to Rs.25 Lakhs"]
+        answer_in_steps: ["Retail traders: Rs. 50000 to Rs.2 Lakhs", "Business enterprises: Rs. 50000 to Rs.2 Lakhs", "Professionals: Rs. 50000 to Rs.25 Lakhs", "SSI: Rs. 50000 to Rs.25 Lakhs"]
     },
     {
         highlighter: "Eligibility Criteria",
         question: "to apply for this scheme",
         description: "Eligibility for Stree Shakti Scheme The Stree Shakti Scheme requires the following to be eligible:",
-        answer_in_steps: ["Occupation Women involved in retail, manufacturing, service activities are eligible for the loan. Self-employed women like architects, Chartered Accountants (CAs), doctors, etc., are also eligible for the loan. ","Business Ownership The loan is provided for businesses that are solely held by women or at least have more than 50% stake. "," EDP It is required that the applicants are a part of or at least are pursuing the Entrepreneurship Development Programmes (EDP) organised by state agencies to avail loan under this scheme."]
+        answer_in_steps: ["Occupation Women involved in retail, manufacturing, service activities are eligible for the loan. Self-employed women like architects, Chartered Accountants (CAs), doctors, etc., are also eligible for the loan. ", "Business Ownership The loan is provided for businesses that are solely held by women or at least have more than 50% stake. ", " EDP It is required that the applicants are a part of or at least are pursuing the Entrepreneurship Development Programmes (EDP) organised by state agencies to avail loan under this scheme."]
     },
     {
         highlighter: "Benefits",
         question: "and features of Stree Shakti Scheme",
-        answer_in_steps:["As the package is aimed at Women Entrepreneurs, concessions or relaxations in the margin are in-built into the scheme along with the low floating rate of interest, linked to the base rate of the bank.","It does not require any collateral for a loan of upto Rs.10 lakhs, extended to MSME enterprises owned by Women Entrepreneurs. Further, loans to women entrepreneurs of upto Rs.100 lakhs that can be covered under the CGTMSE scheme also requires no collateral. However, collateral is a must for any loan above Rs.1 crore or based on the borrower profile.","This loan can be availed for boosting working capital or to purchase equipment for day-to-day trade. Following are the popular fields that attract loan applications under the scheme.","Clothing sector Women dealing in the manufacturing of the readymade clothing sector usually apply for loans under the Stree Shakti Scheme.  Dairy sector Women dealing with dairy products like milk, eggs, etc apply for loans under the Stree Shakti Loan scheme. ","Farm products Women dealing with farm products like seeds, etc apply for a loan under this scheme.","Home products Women dealing with unbranded soaps and detergents apply for a loan under the scheme. ","Cottage Industries Women involved with cottage industries like the manufacturing of spices and incense sticks can apply for a loan under the scheme"]        
+        answer_in_steps: ["As the package is aimed at Women Entrepreneurs, concessions or relaxations in the margin are in-built into the scheme along with the low floating rate of interest, linked to the base rate of the bank.", "It does not require any collateral for a loan of upto Rs.10 lakhs, extended to MSME enterprises owned by Women Entrepreneurs. Further, loans to women entrepreneurs of upto Rs.100 lakhs that can be covered under the CGTMSE scheme also requires no collateral. However, collateral is a must for any loan above Rs.1 crore or based on the borrower profile.", "This loan can be availed for boosting working capital or to purchase equipment for day-to-day trade. Following are the popular fields that attract loan applications under the scheme.", "Clothing sector Women dealing in the manufacturing of the readymade clothing sector usually apply for loans under the Stree Shakti Scheme.  Dairy sector Women dealing with dairy products like milk, eggs, etc apply for loans under the Stree Shakti Loan scheme. ", "Farm products Women dealing with farm products like seeds, etc apply for a loan under this scheme.", "Home products Women dealing with unbranded soaps and detergents apply for a loan under the scheme. ", "Cottage Industries Women involved with cottage industries like the manufacturing of spices and incense sticks can apply for a loan under the scheme"]
     },
     {
         highlighter: "Interest Rates",
@@ -3517,9 +3522,243 @@ export const ssp_about = [
     {
         highlighter: "Documents",
         question: "required to apply for Stree Shakti Scheme",
-        answer_in_steps: ["Identity Proof : Voter Id Card Passport Driving License PAN Card"," Address Proof : Telephone bill Property tax receipt Electricity bill Voter’s ID card Company registration certificate Company partnership registration certificate (in case of partnership firms)"," Income Proof Balance Sheets (last 3 years) Income statements (last 3 years) GST Returns (last 3 years) "," Business Plan Business plan with projected financials for at least 2years in case of working capital","Profile of business enterprise -Promoter’s name, Directors’ names, Partners’ name, Business type, Business facilities and premises Shareholding ratios Lease agreements’ copy Ownership title deeds."]
-        
+        answer_in_steps: ["Identity Proof : Voter Id Card Passport Driving License PAN Card", " Address Proof : Telephone bill Property tax receipt Electricity bill Voter’s ID card Company registration certificate Company partnership registration certificate (in case of partnership firms)", " Income Proof Balance Sheets (last 3 years) Income statements (last 3 years) GST Returns (last 3 years) ", " Business Plan Business plan with projected financials for at least 2years in case of working capital", "Profile of business enterprise -Promoter’s name, Directors’ names, Partners’ name, Business type, Business facilities and premises Shareholding ratios Lease agreements’ copy Ownership title deeds."]
+
     },
+];
+
+export const omvs_about = [
+    {
+        highlighter: "What",
+        question: "is a Orient Mahila Vikas Scheme",
+        description: "Orient Mahila Vikas Scheme was launched by Oriental Bank of Commerce in India. The main objective of this scheme is to provide minimum credit needs of female/women entrepreneurs. ",
+    },
+    {
+        highlighter: "Benefits",
+        question: "and features of the scheme?",
+        description: "The Oriental Bank Of Commerce Has Two Schemes Designed For Self-Employed Women And Who Want To Set Up A Beauty Parlor / Salon.",
+        answer_in_steps: ["Scheme For Beauty Parlors / Boutiques:- The Scheme Aims To Promote Entrepreneurial Spirit Among Women, And Provides Loans Up To Rs 10 Lakh To Set Up Salons, Boutiques, Sewing Centers Or Beauty Parlors. The Loan Amount Can Be Used To Meet Any Expenses Associated With Setting Up Such A Center And Daily Expenses.", "Scheme For Self-Employed Women:- This Loan Can Be Used To Purchase Immovable Properties To Expand Or Start A Business. The Maximum Loan Amount Is Limited To Rs 5 Lakh, With A Repayment Period Of Between 5 And 7 Years."],
+    },
+    {
+        highlighter: "More",
+        question: "details of the scheme",
+        answer_in_steps: ["Amount: Rs 10 lakh to 25 lakh.", "Collateral security: not required.", "Repayment period: 7 years.", "Interest: decided by the bank which depends on market price. Concession on the interest rate of up to 2% is given."]
+    },
+    {
+        highlighter: "Eligibility Criteria",
+        question: "to apply for the Orient Mahila Vikas Scheme",
+        description: "Beneficiaries: women who hold 51% share capital individually or jointly in a proprietary concern.",
+    },
+];
+
+export const dss_about = [
+    {
+        highlighter: "What",
+        question: "is a Dena Shakti Scheme",
+        description: "Dena Bank is a public sector banking company started with the vision of promoting economic opportunities for women and to set a path towards the economic empowerment of women. The bank creates a platform for woman entrepreneurs to get business loans. These business loans are intended for most business purposes to meet the requirement of working capital or for business expansion.",
+    },
+    {
+        highlighter: "Who",
+        question: "can avail the scheme?",
+        description: "People who are working in ,",
+        answer_in_steps:
+            ["Agriculture and allied activities", "Small Enterprises (Direct and Indirect Finance", "Micro and small (manufacturing) enterprises", "Micro and small (service) enterprises which include small road and water transport operators, small business professional and self employees and all other service enterprises", "Retail Trade", "Micro Credit", "Education", "Housing"]
+    },
+    {
+        highlighter: "Features",
+        question: "& Benefits of the scheme?",
+        answer_in_steps: ["Interest Rate - 0.25% below base rates for women entrepreneurs who are majority stakeholders in the company", "Loan Amount for Agriculture - Up to Rs. 20 Lakhs", "Loan Amount for manufacturing, retail trader, or small enterprises (Direct and Indirect Finance) -Up to Rs. 20 Lakhs", "Loan Amount for Retail Trader and micro-credit -Up to Rs. 50,000 under micro credit schemes.", "Loan Tenure - Up to 7 years", "Processing Fee	0.50% of the loan amount"],
+    },
+    {
+        highlighter: "More",
+        question: "info of the scheme",
+        description: "Microcredit and retail stores are also eligible entities along with enterprises operating in the agriculture and allied sector.",
+    },
+    {
+        highlighter: "Documents",
+        question: "required to avail this loan",
+        description: "The required documents are to be submitted while applying for Dena Shakti Scheme.",
+        answer_in_steps: ["Identity Proof: PAN Card, Aadhaar Card, Driving License, Voter ID Card, etc.", "Address Proof: Aadhar Card, Valid Passport, Utility bill, Property tax bill, etc.", "Bank account details.", "One passport size photo of the applicant."]
+    },
+];
+
+export const us_about = [
+    {
+        highlighter: "What",
+        question: "is a Udyogini scheme?",
+        description: "Udyogini is a scheme to provide subsidised loans to aspiring women entrepreneurs from rural and underdeveloped areas. Various financial institutions provide loans under the scheme.",
+    },
+    {
+        highlighter: "More",
+        question: "details of the scheme?",
+        description: "Submit the following documents to complete your Udyogini application.",
+        answer_in_steps:
+            ["Aadhaar Card, Ration Card and BPL Card", "Essential certificates like a certificate of income, birth and caste", "A photocopy of bank passbook including account holder’s name, name of the bank and concerned branch, account number, IFSC and MICR"]
+    },
+    {
+        highlighter: "Features",
+        question: "& Benefits of the scheme?",
+        description: "Here are some essential Udyogini scheme details that you need to know.",
+        answer_in_steps: ["Interest-free loans to women.", "The scheme extends interest-free loans to women, from all sections of the society, seeking to fund their small business.", " Women belonging to special categories such as widowed, disabled or destitute, enjoy specific privileges.", "High-value loan amount - Applicants can avail a loan of up to Rs.3 lakh under this scheme, provided they meet the basic eligibility criteria.", "Loans available for 88 small-scale industries", "The Udyogini loan can be availed to start businesses categorised under 88 small-scale industries. Some of them are fish business, bakery, grocery, sewing, library, incense stick manufacturing, trade related to poultry and dairy, etc. Interest-free loans under the scheme are also available for women starting a business in the agriculture sector.", "Training for skill development - This scheme also aims to impart functional skills to women regarding business planning, pricing, costing, feasibility, etc. alongside financial support.", "Up to 30% loan subsidy - The Government proposes up to 30% subsidy on loans extended under this scheme to make repayment affordable for women.", "Transparent evaluation of the beneficiary - The evaluation process of Udyogini Yojana application form ensures a transparent assessment for beneficiary selection."]
+
+    },
+    {
+        highlighter: "Eligibility",
+        question: "criteria to avail this scheme",
+        description: "Aspiring women entrepreneurs can fill the Udyogini loan application form to apply for funding, once they have met the below eligibility criteria ,",
+        answer_in_steps: ["Applicant must be a woman", "She should be between 18 and 55 years of age", "Family income of the applicant should be less than Rs.1.5 lakh", "The upper limit for income is not applicable for women falling under special categories like disabled, widowed or destitute."]
+    },
+    {
+        highlighter: "Documents",
+        question: "required to avail this scheme",
+        description: "Here is the list",
+        answer_in_steps: ["2 passport size photo", "Aadhaar Card", "Birth certificate (10th mark sheet, certified letter from local tehsildar or village head /local Zilla Parishad", "Letter written on the letter pad of MLA/local MP", "Photocopy of BPL Card (Below Poverty Line)", "Caste certificate (if in ST-ST category)", "Income certificate"]
+    },
+];
+
+export const cks_about = [
+    {
+        highlighter: "What",
+        question: "is a Cent Kalyani Scheme?",
+        description: "Cent Kalyani Scheme was launched to encourage Women Entrepreneurs to start new project or expand / modernise the existing unit.It helps meet capital expenditure ( Plant & Machinery /Equipment etc). & To meet day to day expenditure",
+    },
+    {
+        highlighter: "Purpose",
+        question: "of Cent Kalyani Scheme Listed below ",
+        description: "Submit the following documents to complete your Udyogini application.",
+        answer_in_steps: ["To Cater - One of the main objectives of Cent Kalyani Scheme is to cater women entrepreneurs and help them through various government priorities such as offer them jobs, loans, subsidies, etc. ", "To Identify -  Another objective is to identify women with needs and encourage them by giving financial assistance to achieve their goals. ", "To Guide -  One of the major motto objectives behind the scheme is to guide women with business expansion and other business needs. ", "To Co-ordinate - One of the main objectives is to coordinate with government and non-government organisations to help more women to gain benefits from the bank’s scheme.. Read more at: https://www.fincash.com/l/loan/cent-kalyani-scheme"]
+    },
+    {
+        highlighter: "Interest Rates",
+        question: "offered under this scheme?",
+        answer_in_steps: ["Loan of Rs. 10, 00, 000 - 9.70% + 0.25% = 9.95%", "Loan of Rs. 10, 00, 000 - 100, 00, 000	9.70% + 0.50% = 10.20"]
+    },
+    {
+        highlighter: "Features",
+        question: "& Benefits of the scheme?",
+        description: "Here are some features that you need to know.",
+        answer_in_steps: ["Term Loan Fund Based Working capital Facility - Overdraft/ Cash Credit Non Fund Based Working Capital - Letter of Credit /Letter Of Guarantee etc", "Quantum of finance - Rs. 100 Lacs ", "Margin - 20%", "Concession in Rate of interest - Loan up to Rs. 10 Lacs - MCLR + 0.25% Loan above Rs. 10 Lacs and up to Rs.100 Lacs - MCLR + 0.50% Additional Interest concession of 0.25% if account is rated by external agency.", "No collateral security ", "No third party guarantee necessary "]
+    },
+    {
+        highlighter: "How",
+        question: "to apply this loan?",
+        description: "You could download the forms from the website to apply for the application, and along with supporting documents can apply at the nearest Central Bank of India branch.",
+    },
+    {
+        highlighter: "What",
+        question: "are the terms for Cent Kalyani?",
+        description: "The Cent Kalyani will charge on stock, any plant and machinery, any receivables. Unencumbered assets and equipment as well. There is no collateral security as advance. No Third party Guarantee is required. There are processing fees. The loan tenure will be a maximum of 7 years which will include a moratorium period of 6 months to 1 year.",
+    },
+    {
+        highlighter: "Eligibility",
+        question: "criteria to avail this scheme",
+        answer_in_steps: ["New as well as Existing Women entrepreneurs for her Micro / Small enterprise ( as defined under MSME Act- 2006) .i.e engaged in manufacturing and service activity for eg. Handloom weaving Handicraft, Food-Processing, Garment making etc. etc.", "Professionals & Self employed women - Doctors, Chartered Accountants, and Engineers or trained in Art or Craft etc. ", "Health /Beauty clinics/Dieticians/Fashion Designing Beauty Parlors .", "Small Business-Small lunch/canteen, mobile restaurant, circulating library/ tailoring /Day Creches for children ,Tailoring, Typing / STD/ Xerox booth etc.Transport Operators- Three wheeler /Four wheeler . (Retail Trade/ Education and training Institute/ Self Help Group not eligible)"]
+    },
+    {
+        highlighter: "Documents",
+        question: "for Cent Kalyani",
+        description: "Here is the list",
+        answer_in_steps: ["The KYC documents to be submitted, and if any name change that also should be recorded. Application form duly filled", "Balance Sheets, profit and loss accounts and other financial documents.", "The application will also need to provide letters of interest, understanding, continuity and hypothecation.", "Name of the applicants as well need to be disclosed."]
+    },
+];
+
+export const muns_about = [
+    {
+        highlighter: "What",
+        question: "is a Mahila Udyam Nidhi?",
+        description: "Mahila Udyam Nidhi (MUN) Scheme is a scheme offered under Small industrial Development Bank of India (SIDBI) to encourage and empower women entrepreneurs and promote women Entrepreneurship by providing financial assistance at concessional interest rates. The funding provided by Mahila Udyam Nidhi Scheme can be used by MSMEs to undertake service, manufacturing and production related activities",
+    },
+    {
+        highlighter: "More",
+        question: "details about the scheme",
+        answer_in_steps: ["Project cost must not exceed Rs. 10 lakh", "Loan limit of up to 25% of project cost, subject to maximum of Rs. 2.5 lakh per project is offered to deserving women entrepreneurs", "Repayment tenure of loan is up to 10 years, including moratorium period of 5 years", "Interest rate fixed by SIDBI and offered by banks that may vary from time to time and shall be communicated by SIDBI to women entrepreneurs", "Service charge of 1% per annum is charges by the respective bank, as per the sanctioned loan", "Service charge waiver depends on the lending office"]
+    },
+    {
+        highlighter: "Interest Rate",
+        question: "offered during Mahila Udyam Nidhi scheme?",
+        descripton: "The Mahila Udyam Nidhi scheme interest rate is ",
+        answer_in_steps: ["NSFDC to CA(s) - 4% p.a.", "Interest Spread to CA(s) - Up to 8%", "CA(s) to Beneficiaries - Up to 12% p.a."]
+    },
+    {
+        highlighter: "Features",
+        question: "& Benefits of the scheme?",
+        description: "This scheme is advantageous to some of these small industries listed below ,",
+        answer_in_steps: ["Auto-repairing and servicing centre", "Beauty parlour", "Cable TV Network", "Canteen and Restaurant", "Computerized Desk top publishing", "Cyber Café", "Day care centre", "ISD / STD Booth", "Laundry & Dry Cleaning", "Mobile Repairing", "Photocopying (Xerox) Centre", "Purchase of auto rickshaws, two-wheelers, cars", "TV Repairing", "Road transport operator", "Salon", "Servicing of Agricultural and Farm equipment", "Tailoring", "Training Institute", "Typing Centre", "Washing machine and other electronic and electrical gadgets, etc."]
+    },
+    {
+        highlighter: "Eligibility",
+        question: "criteria to avail this scheme",
+        answer_in_steps: ["Women entrepreneurs who have initiated existing and new MSMEs, Tiny Units or SSIs", "Financial holding of women entrepreneurs should not be less than 51%, engaged in manufacturing and production purposes", "Existing or new MSMEs engaged in services, trading and manufacturing sectors", "MSMEs or tiny enterprises with minimum investment of at least Rs. 5 lakh", "MSMEs engaged in various activities, such as business expansion, improvement, diversification, and technology upgradation"]
+    },
+];
+
+export const bsy_about = [
+    {
+        highlighter: "What",
+        question: "is a Balika Samridhi Yojana",
+        description: "Balika Samridhi Yojana was introduced by the Indian Government in 1997 under the policies for Women and Child Development to facilitate the girl child. It is widely known as a key initiative to support the birth and education of the girl child.",
+    },
+    {
+        highlighter: "More",
+        question: "details about this scheme",
+        description: "Initially, under Balika Samridhi Yojana (BSY), there were incentives assimilated- a gift of Rs.500/- presented to the mother on delivery of the girl child. Also, annual scholarships were provided for the child’s education by the Government. However, the exact guidelines were not received for the scholarships.",
+    },
+    {
+        highlighter: "Focus",
+        question: "of this scheme",
+        answer_in_steps: ["Improvising the enrolment as well as retention of the girl child in the schools", "Changing the negative attitude of the family and community towards the birth of a girl child", "Raising the girls till their legal age of marriage", "Assisting the girls in undertaking activities that can generate income"]
+    },
+    {
+        highlighter: "Rewards",
+        question: "offered by Balika Samridhi Yojana",
+        descripton: "The amount of financial assistance given to the mother of the girl child at the time of her birth is a one-time grant of INR 500. Besides this, when the girl child starts attending her school, she becomes entitled to receive an annual scholarship as mentioned hereunder –",
+        answer_in_steps: ["The scholarship amount for class 1 to 3 is INR 300 per annum.", "The scholarship amount for class 4 is INR 500 per annum.", "The scholarship amount for class 5 is INR 600 per annum.", "The scholarship amount for class 6 to 7 is INR 700 per annum.", "The scholarship amount for class 8 is INR 800 per annum.", "The scholarship amount for class 9 to 10 is INR 1000 per annum."]
+    },
+    {
+        highlighter: "Features",
+        question: "& Benefits of the scheme?",
+        description: "This scheme works for the welfare of the girls with the following objectives:",
+        answer_in_steps: ["Bring positive change in the attitude of the family, society or community towards the mother and the girl child", "Protecting and Improving the enrollment as well as retention of the girls in school", "Rightly raising the girl child till she reaches the legal age for marriage", "Helping the girls and motivating them to take up income generating activities for her own welfare"]
+    },
+    {
+        highlighter: "Terms",
+        question: "and Conditions associated with this scheme",
+        description: "The candidates who avail benefits under this scheme have to follow all of them –",
+        answer_in_steps: ["The amount of financial assistance is directly deposited into the account of the beneficiary. (Note: The beneficiary is the girl child in the name of whom an interest-bearing account has to be opened).", "It is preferable that the amount earns the maximum interest possible. Thus, it is advisable to the candidates to look up for schemes like Public Provident Fund or National Saving Certificate.", "The candidates can utilise a part of the grant or the scholarship amount towards paying the premium of the insurance policy under the Bhagyashri Balika Kalyan Bima Yojana in the girl’s name.", "The candidates can also utilise the scholarship amount for the purchasing the textbook or the uniform for the girl.", "There is also a provision of withdrawing the standing amount in the name of the child one her completion of 18 years subject to the production of a certificate issued by the Municipality/ Gram Panchayat stating that the girl is unmarried.", "In case the girl gets married before 18 years of age, she shall have to forego the scholarship amount and the interest accrued on it and shall be entitled to receive the post-birth grant and the interest accrued on it only.", "In the event of girl’s death before completing 18 years of age, the total accumulated amount available in her account can be withdrawn"]
+    },
+    {
+        highlighter: "Eligibility",
+        question: "criteria to avail this scheme",
+        description: "As the name suggests, Balika Samridhi Yojana is applicable only for girl children. Besides this, there are certain key eligibility conditions that the candidate should fulfil to avail benefits under this scheme. These conditions include –",
+        answer_in_steps: ["The post-birth grant is given to the mothers of the new-born girl child.", "The girl child should belong to a family below the poverty line.", "The scheme is implemented in both urban and rural areas.", "The girl should be born on or after 15th August 1997.", "All the benefits of this scheme are provided to only two girl children from every family irrespective of the number of children in the family.", "BSY covers both the rural and urban areas in all the districts of India. ", "For the residents of rural areas, families identified to be below the poverty line according to the criteria specified under Swarnajayanti Gram Swarozgar Yojana, will be taken as the target group.", "For the residents of urban areas, the families living in urban slums irrespective of their recognition, will be covered under Balika Samridhi Yojana. Also, families working as rag-pickers, vegetables & fruit sellers, payment vendors etc. are covered under the scheme. Moreover, according to the instructions of the Government of India, there are surveys conducted to check for the families BPL and lists are prepared under the Targeted Public Distribution System (TPDS) which can be followed to keep a record of the target groups"]
+    },
+];
+
+export const mry_about = [
+    {
+        highlighter: "What",
+        question: "is a Mukhyamantri Rajshree Yojana",
+        description: "The Government of Rajasthan has initiated the scheme entitled ”Mukhyamantri Rajshree Yojana” in which the Government grants a subsidy of Rs.50,000 to the families on birth of the girl child.  This scheme aims to improve the economic empowerment of girls in promoting education and provide them with a better future. ",
+        answer_in_steps: ["The primary objective of the Mukhyamantri Rajshree Yojana is to eradicate child mortality and child marriage in society."," This scheme ensures to improve girl child ratio and also promotes girls education in the state."," This scheme is implemented in both rural and urban areas."]
+    },
+    {
+        highlighter: "More",
+        question: "details about the scheme",
+        descripton: "This fund will be provided to the beneficiary girls at various stages which are as follows –",
+        answer_in_steps: ["1st Instalment - On the birth of a girl child, Amount offered	is Rs. 2500","2nd Instalment -For the vaccination of one year, Amount offered is Rs. 2500","3rd Instalment	If whole Immunisation is completed within two years, Amount offered is Rs. 2000","4th Instalment - For admission in First Class, Amount offered is Rs. 4000","5th Instalment	For admission in Class 6th Std, Amount offered is Rs. 5000","6th Instalment - For admission in Class 10th Std, Amount offered is Rs. 11,000","7th Instalment -After the completion of 12th Std, Amount offered is Rs. 25,000"]
+    },
+    {
+        highlighter: "Features",
+        question: "& Benefits of the scheme?",
+        description: "Mukhyamantri Rajshree Yojana various benefits associated with its use, which is listed below:",
+        answer_in_steps: ["Under this scheme, the Rajasthan government will provide financial assistance to the total amount of Rs. 50,000 from birth to the end of graduate education.","The beneficiaries will get the subsidy in their account at the fixed time frame by the government.","The government grants benefits in the form of financial assistance to the parents on the birth of the first girl child.","The beneficiaries under this scheme will get the amount in their account at the fixed time frame by the government.","The State Government has allotted funds of Rs. 2221 crore for the implementation of this scheme for benefiting the girl child of the state.","This scheme aims to create sustainable growth of all these people that further helps with improving their standard of living in society."]
+    },
+    {
+        highlighter: "Eligibility",
+        question: "criteria to avail this scheme",
+        description: "The below following are the eligibility criteria required to apply for the Mukhyamantri Rajshree Yojana:",
+        answer_in_steps: ["All the beneficiaries must be a native of Rajasthan","Only to those girls who were born in a private institution registered with the Government Hospital and Janani Suraksha Yojana (JSY).","The parents will receive both the instalments whereas if the third child is a girl, then the parents would not receive the benefit of further instalments in the scheme.","To get the benefit of the Rajasthan Mukhyamantri Rajshree Yojana, the beneficiaries should have the Bhamashah Card which will facilitate the applicants to get the benefit of this scheme."]
+    }
 ];
 
 

@@ -5,14 +5,13 @@ import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import { muns_about } from '../../../mock_data/data.jsx';
 
-
 const switch_panel = ["About"];
 
 export default function MultiTab_MUNS() {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
-                <PageHeader title="Bhartiya Mahila Bank Business Loan" subTitle="helpful for women enterpreneurs" />
+                <PageHeader title="Mahila Udyam Nidhi Scheme" subTitle="helpful for women enterpreneurs" />
                 <Tabs selectedTabClassName="show">
                     <TabList className="nav nav-pills nav-border-anim nav-big justify-content-center mb-3">
                         {
@@ -24,8 +23,8 @@ export default function MultiTab_MUNS() {
                         }
                     </TabList>
                     <TabPanel>
-                        {/* <WWWH
-                            about_data={muns_about} /> */}
+                        <WWWH
+                            about_data={muns_about} />
                     </TabPanel>
                 </Tabs>
             </Box>

@@ -3417,7 +3417,7 @@ export const freeSubscription = [{
 
     question: "Here's your 3-Month Free Subscription Coupon code! Get. Set. Go.",
 
-    answers: ["Step 1 -> Only the above link below to install the app.", "Step 2 -> Sign Up on MoneyPlanned ", "Step 3 -> You will be directed to the screen, such as shown below on signing up.", "Enter the code 'MICROFOC' here! ", "And click on 'Activate Reward'. ", "In case this screen doesn't appear, go to the 'Account' tab.", "Click on 'Invite and Earn'. ", "Go to tab 'My Rewards'. ", "Click on the button 'Get Sign Up Reward' ", "and enter the code 'MICROFOC'"]
+    answers: ["Step 1 -> Only the above link below to install the app.", "Step 2 -> Sign Up on MoneyPlanned ", "Step 3 -> You will be directed to the screen, such as shown below on signing up.", "Enter the code 'UNLOCK21' here! ", "And click on 'Activate Reward'. ", "In case this screen doesn't appear, go to the 'Account' tab.", "Click on 'Invite and Earn'. ", "Go to tab 'My Rewards'. ", "Click on the button 'Get Sign Up Reward' ", "and enter the code 'UNLOCK21'"]
 }];
 
 export const bmb_about = [
@@ -3785,7 +3785,6 @@ export const ly_about = [
         description: "While applying for Delhi Ladli Scheme, some important documents need to be submitted in support of the details provided in the form as the lack of these documents may lead to rejection. Find below the list of all the key documents that must be submitted with the completed application form of Ladli Yojna.",
         answer_in_steps: ["Proof of residence to show that the parents of the candidate have been living in Delhi for at least 3 year (Copy of ration card/ Voter ID card/ any other related document)", "Birth certificate of the girl child issued by the Registrar (Births and Deaths) of National Capital Territory of Delhi to show that the candidate has been born in Delhi", "A joint photograph of the girl child and her parents", "A self-declaration form by the parents regarding their annual income", "Admission certificate of the child issued from Government/MCD/NDMC or Government recognised school in case the child is a school going candidate"]
     },];
-
 
 export const cbse_about = [
     {

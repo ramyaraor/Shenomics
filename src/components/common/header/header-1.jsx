@@ -79,10 +79,10 @@ class HeaderOne extends Component {
                 <div className="header-middle sticky-header">
                     <div className={ container }>
                         <div className="header-left">
-                            <button className="mobile-menu-toggler">
+                            {/* <button className="mobile-menu-toggler">
                                 <span className="sr-only">Toggle mobile menu</span>
                                 <i className="icon-bars"></i>
-                            </button>
+                            </button> */}
                             {/* <Logo logo="logo.png"/> */}
                             <MainMenu/>
                         </div>

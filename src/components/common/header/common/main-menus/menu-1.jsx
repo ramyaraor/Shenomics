@@ -3,7 +3,16 @@ import { Link } from 'react-router-dom';
 import { connect } from 'react-redux';
 import BaseMenu from './base';
 import { Box, Text } from 'grommet-v2';
-import { Spa, Grow, TreeOption } from 'grommet-icons';
+import { Book } from 'grommet-icons';
+
+const resizeWidth = window.innerWidth || document.body.clientWidth
+// const resizeHeight = window.innerHeight || document.body.clientHeight;
+var bigScreen;
+if (resizeWidth > 1000) {
+    bigScreen = true;
+} else {
+    bigScreen = false;
+}
 
 class MainMenu extends BaseMenu {
 
@@ -49,9 +58,25 @@ class MainMenu extends BaseMenu {
                             </div>
                         </li> */}
                 <li>
-                    <Box pad="small" background="light-1" margin="small" border={{ color: "#c96" }} round="medium">
-                        <Text weight={400} size="20px"><Link to={`${process.env.PUBLIC_URL}/`}>Shefinances</Link></Text>
-                    </Box>
+                    { bigScreen === true ? 
+
+                    (<Box pad="xsmall" margin="small" border={{ color: "#c96" }} round="medium">
+                        <Link to={`${process.env.PUBLIC_URL}/`}>
+                            <Box align="baseline" direction="row">
+                                <Book size="medium" color="green" /><Text size="34px" color="#c96" weight={550}>She</Text>
+                                <Text size="16px" color="black" weight={450}>finances</Text>
+                            </Box>
+                        </Link>
+                    </Box>) : (<Box pad="xsmall" margin="small" border={{ color: "#c96" }} round="medium">
+                        <Link to={`${process.env.PUBLIC_URL}/`}>
+                            <Box align="baseline" direction="row">
+                                <Book size="medium" color="green" /><Text size="24px" color="#c96" weight={550}>She</Text>
+                                <Text size="12px" color="black" weight={450}>finances</Text>
+                            </Box>
+                        </Link>
+                    </Box>)
+    }
+
                 </li>
                 {/* 
                     <li>

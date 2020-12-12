@@ -2,6 +2,7 @@ import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
 import isotope from 'isotope-layout';
 import imagesLoaded from 'imagesloaded';
+import { Book } from 'grommet-icons';
 
 import store from '../store';
 
@@ -19,16 +20,17 @@ import style from './style.scss';
 
 const resizeWidth = window.innerWidth || document.body.clientWidth
 // const resizeHeight = window.innerHeight || document.body.clientHeight;
-var resizer, headerfontSize, flexDisplay;
+var resizer, headerfontSize, flexDisplay, bigScreen;
 if (resizeWidth > 1000) {
     resizer = "200px";
     headerfontSize = "22px"
     flexDisplay = "flex";
+    bigScreen = true;
 } else {
     resizer = "0px";
     headerfontSize = "18px"
     flexDisplay = "flow"
-
+    bigScreen = false;
 }
 
 class Landing extends Component {
@@ -72,6 +74,16 @@ class Landing extends Component {
                                     </li>
                                 </ul>
                             </div>
+                            {bigScreen === true ?
+                                (<Box direction="row" align="baseline" pad={{ left: "1000px" }}>
+                                    <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
+                                    <Text size="16px" color="black" weight={450}>finances</Text>
+                                </Box>) :
+                                (<Box direction="row" align="baseline" pad={{ left: "220px" }}>
+                                    <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
+                                    <Text size="16px" color="black" weight={450}>finances</Text>
+                                </Box>)
+                            }
                             {/* <div className="header-right">
                                 <Link to="#" className="mobile-menu-toggler mr-0 mr-sm-5"><i className="icon-bars"></i></Link>
                                 <Link to="#buymolla" className="btn btn-primary btn-outline">Checkout Latest Finance Blogs</Link>
@@ -82,11 +94,22 @@ class Landing extends Component {
                     <div id="main">
                         <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
-                            <div className="banner-text text-center">
-                                <Text color="black" size="46px" weight={500}>Getting started</Text>
-                                <Heading level={5}>Here's your first step towards Financial Independence !! </Heading>
-                                <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="16px" weight={650}>Explore Our First Module</Text></Link></p>
-                            </div>
+                            {bigScreen === true ?
+                                (<div className="banner-text text-center">
+                                    <Text color="black" size="46px" weight={500}>Getting started</Text>
+                                    <Heading level={5}>Here's your first step towards Financial Independence !! </Heading>
+                                    <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="16px" weight={650}>Explore Our First Module</Text></Link></p>
+                                </div>) :
+                                (
+
+                                    <div className="banner-text text-center">
+                                        <Box pad={{ bottom: "550px" }}>
+                                            <Heading level={6}>Here's your first step towards Financial Independence !! </Heading>
+                                            <p className="topStyle"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="12px" weight={650}>Explore Our First Module</Text></Link></p>
+                                        </Box>
+                                    </div>
+                                )
+                            }
                         </section>
 
                         {/* Starting of - First Module margin={{ top: "25px", bottom: "25px" }} */}

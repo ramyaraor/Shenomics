@@ -79,6 +79,7 @@ import MultiTab_TFD from './components/main/pages/A_MultiTab_TFD';
 
 // B
 import MultiTab_MF from './components/main/pages/B_MultiTab_MF';
+import MultiTab_SIP from './components/main/pages/B_MultiTab_SIP';
 
 // C
 
@@ -311,6 +312,7 @@ export class Root extends Component {
 
                                         {/* <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds }/> */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/stocks`} component={MultiTab_Stocks} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/sip`} component={MultiTab_SIP} />
 
                                         {/* Calculators */}
                                         {/* Section A */}

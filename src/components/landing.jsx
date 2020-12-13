@@ -19,17 +19,19 @@ import style from './style.scss';
 
 const resizeWidth = window.innerWidth || document.body.clientWidth
 // const resizeHeight = window.innerHeight || document.body.clientHeight;
-var resizer, headerfontSize, flexDisplay, bigScreen;
+var resizer, headerfontSize, flexDisplay, bigScreen, learnModuleText;
 if (resizeWidth > 1000) {
     resizer = "200px";
     headerfontSize = "22px"
     flexDisplay = "flex";
     bigScreen = true;
+    learnModuleText = "22px";
 } else {
     resizer = "0px";
     headerfontSize = "18px"
     flexDisplay = "flow"
     bigScreen = false;
+    learnModuleText = "18px";
 }
 
 class Landing extends Component {
@@ -134,7 +136,7 @@ class Landing extends Component {
                                                 <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "20px", bottom: "20px" }} elevation="medium" background="white">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                            <Text size={learnModuleText} weight={500} alignSelf="center"> {item.name} </Text>
                                                         </Box>
                                                     </div>
                                                 </Link>
@@ -149,7 +151,7 @@ class Landing extends Component {
                                                 <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "20px", bottom: "20px" }} elevation="medium" background="white">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                            <Text size={learnModuleText} weight={500} alignSelf="center"> {item.name} </Text>
                                                         </Box>
                                                     </div>
                                                 </Link>
@@ -164,7 +166,7 @@ class Landing extends Component {
                                                 <Link to={process.env.PUBLIC_URL + item.url}>
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "20px", bottom: "20px" }} elevation="medium" background="white">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                            <Text size={learnModuleText} weight={500} alignSelf="center"> {item.name} </Text>
                                                         </Box>
                                                     </div>
                                                 </Link>
@@ -180,7 +182,7 @@ class Landing extends Component {
                                                 <Link to={process.env.PUBLIC_URL + item.url} >
                                                     <div className="img-box all">
                                                         <Box pad={{ top: "20px", bottom: "20px" }} elevation="medium" background="white">
-                                                            <Text size="20px" weight={500} alignSelf="center"> {item.name} </Text>
+                                                            <Text size={learnModuleText} weight={500} alignSelf="center"> {item.name} </Text>
                                                         </Box>
                                                     </div>
                                                 </Link>

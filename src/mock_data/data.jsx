@@ -182,7 +182,6 @@ export const mutualfunds_categories_2 = [
 ];
 
 
-
 export const stocks_about = [
     {
         highlighter: "What",
@@ -3804,3 +3803,105 @@ export const cbse_about = [
     },
 
 ];
+
+export const sip_about = [
+    {
+        highlighter: "What",
+        question: "is Systematic Investment Plan(SIP)",
+        description: "Systematic Investment Plan is a type of investment method where you can invest a fixed amount at regular intervals in an investment scheme. When an investor chooses to pay his/her installment amount through SIP, a fixed amount is debited from their account, depending upon the frequency chosen by the investor and is transferred to the scheme which they’ve invested in. ",
+        answer_in_steps: ["Systematic Investments are introduced with the intent to inculcate financial discipline in investors, basically SIPs are merely a method of investing in mutual funds. By enabling investors to invest small amounts regularly, systematic investments pave the way to get started with investments in mutual funds.", "Once you apply for one or more SIP plans, the amount is automatically debited from your bank account and invested in the mutual funds you have purchased at the predetermined time interval. At the end of the day, you will be allocated the units of mutual funds depending on the NAV of a mutual fund."]
+    },
+    {
+        highlighter: "How",
+        question: "much can I invest in a SIP?",
+        description: "There is no limit to the amount you can invest in a SIP. The minimum amount that you can invest is Rs. 500 per month.",
+    },
+    {
+        highlighter: "Are",
+        question: "SIPs safe? Should I be investing in SIP ?",
+        description: "SIP is just a mode of investment. The safety/risky component is related to the mutual fund you choose."
+    },
+    {
+        highlighter: "Minimum",
+        question: "tenure you can go for SIP?",
+        description: "The minimum tenure you can go for is 3 years.",
+    },
+    {
+        highlighter: "Types",
+        question: "of SIP's available",
+        answer_in_steps: ["Step-up or top-up SIP: A step-up or top-up SIP enables you to increase the SIP amount automatically at specified intervals at a particular amount or percentage. These plans provide an advantage to invest in mutual fund schemes that are performing well in the market. Moreover, by increasing the investment amount at regular intervals, you can accumulate a huge corpus to achieve your financial goals.", "Perpetual SIP: A perpetual SIP enables you to keep investing as long as you wish to without any end date.In Perpetual SIP, the investors can invest periodically in a mutual fund scheme of their own choice every month for a pre-determined tenure. While signing up the SIP mandate, the investors have a choice not to enter the end date in the SIP mandate.", "Trigger SIP: A trigger SIP lets you start investing during a specific index level, NAV, date, or event.This option is beneficial for those investors who are aware of the market volatility and who have a proper understanding of the financial market. To start this SIP, you can set an index level, event, NAV or a specific date to start this SIP.", "Flexible SIP: A flexible SIP lets you change the amount you are investing according to your preference or cash flow .So, in case, if you face any type of cash crunch due to any reason then you can skip paying a few installments of SIP till your financial situation normalizes."]
+    },
+    {
+        highlighter: "Tax",
+        question: "Implication of SIPs",
+        description: "Only investments in ELSS mutual funds through SIP have tax exemption of up to Rs 1.5 lakh a year under Section 80C."
+    },
+    {
+        highlighter: "Is Extension",
+        question: "of SIP allowed",
+        description: "At the end of your SIP term, you will get an option for renewal of your investment. You can fill out that form and then choose the desired duration of the investment."
+    },
+    {
+        highlighter: "Can",
+        question: "I miss a SIP payment?",
+        description: "Yes, you can skip the bill, and your account won't be disabled. There are options for avoiding the payments in different mutual funds."
+    },
+    {
+        highlighter: "Does",
+        question: "SIP have a lock in period?",
+        description: "If you are investing in an open-ended mutual fund, there will be no lock-in period for your SIP as well. It completely depends on the mutual fund you invest in. Some mutual funds, do have a lock-in period. ELSS mutual funds have a lock-in period of 3 years. Many other mutual funds have lock-in periods too. Mutual funds that have lock-in periods are called close-ended mutual funds.",
+    },
+];
+
+export const sip_featfact = [{
+    features:
+        [
+            {
+                f_highlighter: 'Financial discipline',
+                f_details: 'A well known reason why SIP is so widely used is the fact that this brings about some discipline in mutual funds investments. Since the SIP’s are highly flexible, investments may be halted at any point of time while investors may also opt to decrease or increase the amount being invested.',
+            },
+
+            {
+                f_highlighter: 'Pocket-friendly',
+                f_details: 'With SIP plans, you can start investing in mutual funds with an amount as little as 500 a month. Here are the best mutual funds to start SIP investment with 500. Even if your savings are not very large, you can still take advantage of the growth being experienced by India by investing in mutual funds!',
+            },
+
+            {
+                f_highlighter: 'Compounding effect',
+                f_details: 'When you invest using an SIP plan, your monthly SIP investment gives returns. Those returns are added to your actual investment amount and invested again! So over time, your continuous monthly SIP and the returns earned by them is subjected to a compounding effect that ensures exponential growth',
+            },
+
+            {
+                f_highlighter: 'Options to start multiple SIPs',
+                f_details: 'If you start earning more or if you are able to save more, you can always start a new SIP plan in the same mutual fund or a different mutual fund. That way, the extra money will also be invested for the future',
+            },
+
+            {
+                f_highlighter: 'Stop the SIP Anytime',
+                f_details: 'There is no fine if you decide to stop an SIP plan. If you want to stop it, you simply have to opt out of the SIP plan. This has a very big advantage over recurring deposits (RD) which usually put a fine on you if you want to stop it. After stopping your regular SIP investment, you can choose to get back the amount or let it continue to be invested in the mutual fund.',
+            },
+        ],
+},
+{
+    factors:
+        [
+            {
+                ff_highlighter: 'Determine the amount',
+                ff_details: 'Calculate the right amount for SIP to meet your financial objectives through the investment. You can calculate the SIP amount using online SIP calculators on the basis of your financial goals, time horizon and expected rate of return. Also ensure that you should be able to easily pay the amount for the entirety of the SIP tenor.',
+            },
+            {
+                ff_highlighter: 'Select scheme options',
+                ff_details: 'One of the important factors to consider is the selection of the scheme option for regular or direct plan. If you want to get increase wealth and reinvest the surplus, go for the growth option. But if you want to get profit payouts at regular intervals, choose the dividend option.',
+            },
+            {
+                ff_highlighter: 'Select the asset class',
+                ff_details: 'Mutual funds are designed for different types of investors. Select a suitable asset class based on your risk appetite. Equity funds are suitable for aggressive investors as they carry high risk along with higher returns. Debt and balanced funds carry less risk when compared to equity and are thus more suitable for conservative investors.',
+            },
+            {
+                ff_highlighter: 'Analyze the performance',
+                ff_details: 'Understand the mutual fund in which you want to invest your money. Analyze the performance of funds over the last three to five years. A thorough comparison with other funds will help you understand the stability of the selected mutual fund. The key is to select funds which can survive market volatility and perform even when the market is down.',
+            },
+        ],
+}
+];
+

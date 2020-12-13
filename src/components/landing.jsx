@@ -113,7 +113,7 @@ class Landing extends Component {
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-learn text-center container-lg">
                                 <h2>Here goes our very first Module on Learning</h2>
-                                <Text size="16px" color="grey">In this Section , you will learn about most popular saving and investment options available</Text>
+                                <Text size="14px" color="grey">In this Section , you will learn about most popular saving and investment options available</Text>
                                 <div className="demo-filter menu"
                                     style={{
                                         display: flexDisplay,
@@ -196,7 +196,7 @@ class Landing extends Component {
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-calculate">
                                 <h2 className="text-center">Calculators for you</h2>
-                                <p className="text-center"><Text size="16px">We bring you some of the trending investment calculators to do your calculation. Lets start calculating and investing</Text></p>
+                                <p className="text-center"><Text size="14px">We bring you some of the trending investment calculators to do your calculation. Lets start calculating and investing</Text></p>
                                 <div className="divider-line">
                                     <div className="container-lg">
                                         <div className="overflow-hidden">

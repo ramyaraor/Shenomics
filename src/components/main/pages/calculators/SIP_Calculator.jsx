@@ -4,7 +4,7 @@ import PageHeader from '../../../common/page-header';
 import convertNumberToWords from '../calculators/0_To_Words';
 import { formatter } from './0_fomatter';
 
-export default function MF_Calculator() { // done
+export default function SIP_Calculator({headerdisplay}) { // done
     const [investvalue, setinvestvalue] = React.useState(2000);
     const [interest, setinterest] = React.useState(12);
     const [time, settime] = React.useState(10);
@@ -175,7 +175,10 @@ export default function MF_Calculator() { // done
         </Box>)
     return (
         <React.Fragment>
-            <PageHeader title="Systematic Investment Plan (Monthly) Calculator" subTitle="Calculate your future investments" />
+            {
+                headerdisplay === false ? null :
+                    (<PageHeader title="Systematic Investment Plan (Monthly) Calculator" subTitle="Calculate your future investments" />)
+            }
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} align="center" justify="center" margin="large">
                 {bigScreen === true ?
                     <Grid

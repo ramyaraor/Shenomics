@@ -29,12 +29,12 @@ export default function MultiTab_SIP() {
                             about_data={sip_about} />
                     </TabPanel>
                     <TabPanel>
-                    <FF featfact_data={sip_featfact}
+                        <FF featfact_data={sip_featfact}
                             feat_name="Features and Benefits of SIP"
                             fact_name="Factors to consider before buying SIP" />
                     </TabPanel>
                     <TabPanel>
-							 <SIP_Calculator headerdisplay={false} />
+                        <SIP_Calculator headerdisplay={false} />
                     </TabPanel>
                 </Tabs>
             </Box>

@@ -104,8 +104,7 @@ import MultiTab_Healthi from './components/main/pages/E_MultiTab_Healthi';
 import MultiTab_Traveli from './components/main/pages/E_MultiTab_Traveli';
 import MultiTab_Motori from './components/main/pages/E_MultiTab_Motori';
 import MultiTab_Mobilei from './components/main/pages/E_MultiTab_Mobilei';
-
-// F
+import MultiTab_HTOBA from './components/main/pages/E_multiTab_HTOBA';
 import MultiTab_Stocks from './components/main/pages/F_MultiTab_Stocks';
 
 
@@ -309,6 +308,8 @@ export class Root extends Component {
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/traveli`} component={MultiTab_Traveli} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/motori`} component={MultiTab_Motori} />
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/mobilei`} component={MultiTab_Mobilei} />
+                                        <Route exact path={`${process.env.PUBLIC_URL}/learn/bankacc`} component={MultiTab_HTOBA} />
+
 
                                         {/* <Route exact path={ `${process.env.PUBLIC_URL}/learn/mutualfunds`} component={ MultiTab_MutualFunds }/> */}
                                         <Route exact path={`${process.env.PUBLIC_URL}/learn/stocks`} component={MultiTab_Stocks} />

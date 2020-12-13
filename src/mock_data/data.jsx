@@ -2430,9 +2430,6 @@ export const mobilei_FeatFact = [{
 ];
 // done
 
-// pending
-export const htoba_about = [];
-
 export const stocks_abbreviation = [
     {
         short_form: "S.L",
@@ -3935,3 +3932,36 @@ export const mf_featfact = [{
         ],
 }
 ];
+
+export const htoba_about = [
+    {
+        highlighter: "What",
+        question: "is Bank Account?",
+        description: "A bank account is a financial account maintained by a bank or other financial institution in which the financial transactions between the bank and a customer are recorded.",
+    },
+    {
+        highlighter: "Why",
+        question: "should you open a Bank Account?",
+        description: "Having a bank account can be a great tool for managing your personal finances. Account statements can help you determine how and where you are spending your money and put you on track for a reasonable savings plan. Additionally, personal savings accounts often pay interest, which basically earns you free money.",
+    },
+    {
+        highlighter: "Benefits",
+        question: "of having a Bank Account",
+        answer_in_steps: ["Bank accounts are safe - Your money will be protected from theft and fires. Plus, your money will be insured by government so if your bank closes, you will get your money back. The maximum amount of money that can be insured is 1Lakh.", "Bank accounts offer convenience - if you have a checking/savings account, you can easily pay by check or through online bill pay.If you get a debit card for the account, you can withdraw money easily or make payments at stores. A debit card is usually accepted for purchases anywhere credit cards are accepted.", "It's an easy way to save money - Many banks offer an interest rate when you put your money in a savings account. The interest will help your money grow over time. Be sure to shop around and check what fees are involved - you don't want to wind up paying more in fees than you are gaining in interest.", " Bank accounts are cheaper - Banks generally offer their account holders free or low-cost services", "Bank accounts can help you access credit - Banks help you access credit to acquire a home, a car, student or personal loan, because banks tend to favor existing customers, particularly those who manage their money well. Plus, going to small loan lenders that lend you cash quickly can be quite expensive because they charge lending fees and high interest rates."]
+    },
+
+    {
+        highlighter: "Types",
+        question: "of Bank Account",
+        description: "Here are some basic Bank Account types in India",
+        answer_in_steps: ["Current account : The current account includes deposits, withdrawals, and contra transactions. Such accounts are also called the Demand Deposit Account. A Current account can be opened in most of the commercial banks. A current account being a zero-account, is generally associated with huge transactions on a regular basis", "Savings Account: A savings account is a bank account at a retail bank whose features include the requirements that only a limited number of withdrawals can take place, it does not have cheque facilities and usually do not have a linked debit card facility, it has limited transfer facilities and cannot be overdrawn. Banks offer a variety of savings accounts based on the type of depositor, features of the product, age or purpose of holding the account, and so on. There are regular savings accounts, savings accounts for children, senior citizens or women, institutional savings accounts, family savings accounts, and so many more", "Salary Account :A Salary Account is an account to which your salary gets credited. Usually, banks open these accounts on request of corporations and major companies. Employees can pick their type of salary account based on the features they want. The bank, where you have a salary account, also maintains reimbursement accounts; this is where your allowances and reimbursements are credited to."]
+    },
+    {
+        highlighter: "How",
+        question: "to open a Bank Account Offline?",
+        description: "Here are some easy steps which you need to follow to open a savings account",
+        answer_in_steps: ["Proof of identity – Passport, Driving license, Voter’s ID card, etc.", "Proof of address – Passport, Driving license, Voter’s ID card, etc.", "PAN card", "Form 16 (only if PAN card is not available)", "2 latest passport size photographs"],
+    },
+];
+
+

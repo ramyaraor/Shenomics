@@ -79,7 +79,7 @@ class Landing extends Component {
                                         <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
                                         <Text size="16px" color="black" weight={450}>finances</Text>
                                     </Box>) :
-                                    (<Box direction="row" align="baseline" pad={{ left: "220px" }}>
+                                    (<Box direction="row" align="baseline" pad={{ left: "180px" }}>
                                         <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
                                         <Text size="16px" color="black" weight={450}>finances</Text>
                                     </Box>)
@@ -101,7 +101,7 @@ class Landing extends Component {
 
                                     <div className="banner-text text-center">
                                         <Box pad={{ bottom: "550px" }}>
-                                            <Heading level={6}>Here's your first step towards Financial Independence !!  <Text margin="none" size="14px" weight={600}>Learn. Calculate. Invest.</Text> </Heading>
+                                            <Heading level={6}>Here's your first step towards Financial Independence!! <Text margin="none" size="13px" weight={600}>Learn. Calculate. Invest.</Text> </Heading>
                                             <p className="topStyle"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target=".section-learn" onClick={scrollToElement}><Text color="black" size="12px" weight={650}>Explore Our First Module</Text></Link></p>
                                         </Box>
                                     </div>
@@ -113,7 +113,7 @@ class Landing extends Component {
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-learn text-center container-lg">
                                 <h2>Here goes our very first Module on Learning</h2>
-                                <p>In this Section , you will learn about most popular saving and investment options available</p>
+                                <Text size="16px" color="grey">In this Section , you will learn about most popular saving and investment options available</Text>
                                 <div className="demo-filter menu"
                                     style={{
                                         display: flexDisplay,
@@ -125,9 +125,7 @@ class Landing extends Component {
                                     <Link to="#popularinvests" data-filter=".popularinvests" style={{ margin: '10px', fontSize: headerfontSize }}>Popular Investment Options</Link>
                                     <Link to="#govtschemes" data-filter=".govtschemes" style={{ margin: '10px', fontSize: headerfontSize }}>Government Schemes</Link>
                                     <Link to="#others" data-filter=".others" style={{ margin: '10px', fontSize: headerfontSize }}>Others</Link>
-
                                 </div>
-
                                 <div className="row demos" id="scroll-to-content">
                                     {/* Section - A */}
                                     <div className="row">
@@ -198,7 +196,7 @@ class Landing extends Component {
                         <Box pad={{ horizontal: resizer }} background="light-1">
                             <section className="section section-calculate">
                                 <h2 className="text-center">Calculators for you</h2>
-                                <p className="text-center">We bring you some of the trending investment calculators to do your calculation. Lets start calculating and investing</p>
+                                <p className="text-center"><Text size="16px">We bring you some of the trending investment calculators to do your calculation. Lets start calculating and investing</Text></p>
                                 <div className="divider-line">
                                     <div className="container-lg">
                                         <div className="overflow-hidden">

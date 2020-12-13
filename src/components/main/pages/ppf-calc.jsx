@@ -15,8 +15,16 @@ import PageHeader from '../../common/page-header';
 // 6. loan ,
 // 7. withdraw,
 
+const resizeWidth = window.innerWidth || document.body.clientWidth
+var directionDisplay;
+if (resizeWidth > 1000) {
+    directionDisplay = "row";
+} else {
+    directionDisplay = "column";
+}
+
 var chart_data = [];
-export default function PPFCalculator() {
+export default function PPFCalculator({headerdisplay}) {
     const SerialArray = [];
     const OpeningBalance = [];
     const AmountDeposited = [];
@@ -89,17 +97,6 @@ export default function PPFCalculator() {
             });
         }
 
-        // const formatter = new Intl.NumberFormat('en-IN', {
-        //     style: 'currency',
-        //     currency: 'INR',
-        //     minimumFractionDigits: 2
-        //   })
-
-        //   console.log(formatter.format(1000)); // "$1,000.00"
-        //   console.log(formatter.format(10)); // "$10.00"
-        //   console.log(formatter.format(123233000)); // "$123,233,000.00"
-
-
         let totalInterestEarned = 0;
         let totalClosingBalance = 0;
         let totalAmountDeposited = 0;
@@ -120,14 +117,18 @@ export default function PPFCalculator() {
 
     return (
         <React.Fragment>
-            <PageHeader title="Public Provident Fund Calculator" subTitle="Calculate your future investments" />
+            {
+                headerdisplay === false ? null :
+                    (<PageHeader title="Public Provident Fund Calculator" subTitle="Calculate your future investments" />)
+            }
+
             <Box align="center" responsive pad={{ horizontal: "200px" }} gap="large" pad="xlarge">
                 <Box align="center" responsive background="light-1" pad="small" margin={{ bottom: "15px" }}>
                     <Text size="18px" weight="normal" color="#c96" s>PPF Current Interest Rate is 7.1%</Text>
                 </Box>
 
                 <Form gridArea="calc">
-                    <Box gap="medium" direction="row">
+                    <Box gap="medium" direction={directionDisplay}>
                         <FormField name="one" label="Tenure in Years" background="white" color="white">
                             <Select
                                 options={[15, 20, 25, 30]}
@@ -135,13 +136,6 @@ export default function PPFCalculator() {
                                 onChange={({ option }) => setTenure(option)}
                             />
                         </FormField>
-                        {/* <FormField name="two" label="Deposit Frequency" background="white" color="white">
-                            <Select
-                                options={['Monthly', 'Yearly', 'Half-Yearly', 'Quaterly']}
-                                value={frequency}
-                                onChange={({ option }) => setFrequency(option)}
-                            />
-                        </FormField> */}
                         <FormField htmlFor="select" name="three" label="Investment Amount" background="white" color="white">
                             <TextInput
                                 id="amount"

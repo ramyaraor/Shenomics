@@ -7,7 +7,7 @@ import { nsc_about, nsc_FeatFact } from '../../../mock_data/data.jsx';
 import FF from './components/0_FeaturesFactors';
 import NSC_Calculator from './calculators/NSC_Calculator';
 
-const switch_panel = ["About", "Features & Factors", "Calculate"];
+const switch_panel = ["About", "Features & Factors"];
 
 export default function MultiTab_NSC() {
     return (
@@ -33,9 +33,9 @@ export default function MultiTab_NSC() {
                             feat_name="Features and Benefits of National Saving Certificate(NSC)" 
                             fact_name="Factors to consider before buying NSC"/>
                     </TabPanel>
-                    <TabPanel>
+                    {/* <TabPanel>
                         <NSC_Calculator headerdisplay={false}/>
-                    </TabPanel>
+                    </TabPanel> */}
                 </Tabs>
             </Box>
         </React.Fragment>

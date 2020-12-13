@@ -5,11 +5,11 @@ import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import FF from './components/0_FeaturesFactors';
 import PPFCalc from './ppf-calc';
-import {  ppf_about, ppf_FeatFact } from '../../../mock_data/data.jsx';
+import { ppf_about, ppf_FeatFact } from '../../../mock_data/data.jsx';
 
 const switch_panel = ["About", "Features & Factors", "Calculate"];
 
-export default function MultiTab_PPF({about_ppf}) {
+export default function MultiTab_PPF({ about_ppf }) {
     return (
         <React.Fragment>
             <Box direction="column" gap="large">
@@ -26,16 +26,16 @@ export default function MultiTab_PPF({about_ppf}) {
                         }
                     </TabList>
                     <TabPanel>
-                    <WWWH
+                        <WWWH
                             about_data={ppf_about} />
                     </TabPanel>
                     <TabPanel>
-                    <FF featfact_data={ppf_FeatFact}
-                            feat_name="Features and Benefits of Public Provident Fund(PPF)" 
-                            fact_name="Factors to consider before buying PPF"/>
+                        <FF featfact_data={ppf_FeatFact}
+                            feat_name="Features and Benefits of Public Provident Fund(PPF)"
+                            fact_name="Factors to consider before buying PPF" />
                     </TabPanel>
                     <TabPanel>
-                    <PPFCalc />
+                        <PPFCalc headerdisplay={false} />
                     </TabPanel>
                 </Tabs>
             </Box>

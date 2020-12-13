@@ -61,6 +61,7 @@ class Landing extends Component {
                     <header id="header">
                         <div className="container-lg">
                             {/* 3 main modules */}
+                            <Box basis flexDisplay>
                             <div className="header-main">
                                 <ul className="menu">
                                     <li>
@@ -75,15 +76,16 @@ class Landing extends Component {
                                 </ul>
                             </div>
                             {bigScreen === true ?
-                                (<Box direction="row" align="baseline" pad={{ left: "1000px" }}>
+                                (<Box direction="row" align="baseline" pad={{ left: "1000px" }} flex="grow">
                                     <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
                                     <Text size="16px" color="black" weight={450}>finances</Text>
                                 </Box>) :
-                                (<Box direction="row" align="baseline" pad={{ left: "180px" }}>
+                                (<Box direction="row" align="baseline" pad={{ left: "200px" }} flex="grow">
                                     <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
                                     <Text size="16px" color="black" weight={450}>finances</Text>
                                 </Box>)
                             }
+                            </Box>
                         </div>
                     </header>
                     <div id="main">

@@ -260,7 +260,7 @@ export const scrollToElement = (e) => {
             if (pos >= top)
                 clearInterval(timerId);
             window.scrollBy(0, 50);
-            pos += 50;
+             pos += 50;
         }, 1);
     } else {
         window.scrollTo({ 

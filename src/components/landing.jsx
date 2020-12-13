@@ -79,18 +79,13 @@ class Landing extends Component {
                                     <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
                                     <Text size="16px" color="black" weight={450}>finances</Text>
                                 </Box>) :
-                                (<Box direction="row" align="baseline" pad={{ left: "220px" }}>
+                                (<Box direction="row" align="baseline" pad={{ left: "180px" }}>
                                     <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
                                     <Text size="16px" color="black" weight={450}>finances</Text>
                                 </Box>)
                             }
-                            {/* <div className="header-right">
-                                <Link to="#" className="mobile-menu-toggler mr-0 mr-sm-5"><i className="icon-bars"></i></Link>
-                                <Link to="#buymolla" className="btn btn-primary btn-outline">Checkout Latest Finance Blogs</Link>
-                            </div> */}
                         </div>
                     </header>
-
                     <div id="main">
                         <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
@@ -104,7 +99,7 @@ class Landing extends Component {
 
                                     <div className="banner-text text-center">
                                         <Box pad={{ bottom: "550px" }}>
-                                            <Heading level={6}>Here's your first step towards Financial Independence !! </Heading>
+                                            <Heading level={6}>Here's your first step towards Financial Independence !!  <Text margin="none" size="14px" weight={600}>Learn. Calculate. Invest.</Text> </Heading>
                                             <p className="topStyle"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="12px" weight={650}>Explore Our First Module</Text></Link></p>
                                         </Box>
                                     </div>

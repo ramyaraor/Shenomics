@@ -13,8 +13,6 @@ class DashBoard extends Component {
         return (
             <div className="main">
                 <PageHeader title="Wondering where to begin?" subTitle="We're introducing you MoneyPlanned... to begin your investment!" />
-                {/* <Breadcrumb title="My Account" parent1={["Shop", "shop/sidebar/list"]} adClass="mb-3" /> */}
-                {/* <Breadcrumb title="MoneyPlanned" parent1={["Invest/MoneyPlanned"]} adClass="mb-3" /> */}
                 <Box pad="small" margin="small">
                     <div className="page-content">
                         <div className="dashboard">
@@ -65,7 +63,7 @@ class DashBoard extends Component {
                                                             image={true} />
                                                     </TabPanel>
                                                     <TabPanel>
-                                                        Contact MoneyPlanned here - info@moneyplanned.com
+                                                       Contact MoneyPlanned here - info@moneyplanned.com
                                                     </TabPanel>
                                                 </div>
                                             </div>

@@ -5,7 +5,7 @@ import PageHeader from '../../common/page-header';
 import WWWH from './components/0_WWWHAccordian';
 import { mutualfunds_about, mf_featfact, mutualfunds_categories_1, mutualfunds_categories_2 } from '../../../mock_data/data.jsx';
 import MF_Calculator from './calculators/MF_Calculator';
-import PageNotFound from '../pages/404';
+import FF from './components/0_FeaturesFactors';
 
 const switch_panel = ["About", "features & Factors", "Calculator"];
 

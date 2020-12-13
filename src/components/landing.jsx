@@ -7,7 +7,7 @@ import store from '../store';
 
 import MobileMenu from './common/header/common/mobile-menus/menu-3';
 import OuterOverlay from './common/overlay/outer-overlay';
-import { Box, Text, Heading } from 'grommet-v2';
+import { Box, Text, Heading, Image } from 'grommet-v2';
 import { Info, Book } from 'grommet-icons';
 
 // import Utils
@@ -205,7 +205,7 @@ class Landing extends Component {
                                                     {/* 1st calc */}
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/ppf'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/1.png"} width="30px" height="30px" />
                                                             <h4>Public Provident Fund Calc</h4>
                                                             <p>PPF is a long-term investment scheme for those who want to earn high but stable returns. It comes under the small savings instruments categories.</p>
                                                         </div>
@@ -215,7 +215,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/nps'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/2.png"} width="30px" height="30px" />
                                                             <h4>National Pension Scheme Calc</h4>
                                                             <p>NPS is a voluntary contribution pension system of India.It's the go-to way to create a corpus for retirement as an important part of financial planning.</p>
                                                         </div>
@@ -225,7 +225,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/sip'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/3.png"} width="30px" height="30px" />
                                                             <h4>Systematic Investment Plan Calc</h4>
                                                             <p>SIP is a facility offered by mutual funds to the investors to invest in a disciplined manner. SIP facility allows an investor to invest a fixed amount of money at pre-defined intervals in the selected mutual fund scheme.</p>
                                                         </div>
@@ -235,7 +235,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/mf'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/4.png"} width="30px" height="30px" />
                                                             <h4>Mutual Funds Calc</h4>
                                                             <p>Mutual Fund is a vehicle to mobilize funds to invest in various securities.it's a pool of funds collected from investors like you and me. This money is invested in various securities to earn profits and those profits are distributed to the investors. </p>
                                                         </div>
@@ -251,7 +251,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/emi'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/5.png"} width="30px" height="30px" />
                                                             <h4>EMI Calc</h4>
                                                             <p>Loan repayments include EMIs and borrower should consider the EMI amount to accurately plan their current and future finances.</p>
                                                         </div>
@@ -261,7 +261,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/ssy'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/6.png"} width="30px" height="30px" />
                                                             <h4>Sukanya Samridhi Yojana Calc</h4>
                                                             <p>SSY is a government backed scheme targeted at the parents of a young girl.It is a small deposit scheme launched under the “Beti Bachao Beti Padhao” scheme. </p>
                                                         </div>
@@ -271,7 +271,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/fd'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/7.png"} width="30px" height="30px" />
                                                             <h4>Fixed Deposit Calc</h4>
                                                             <p>Fixed Deposits are financial instruments offered by NBFCs or Banks which provide investors higher interest rates than a regular savings account until the given date of maturity</p>
                                                         </div>
@@ -281,7 +281,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/rd'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/8.png"} width="30px" height="30px" />
                                                             <h4>Recurring Deposit Calc</h4>
                                                             <p>RDs create a habit of regular investment among earning individuals ie., you have to make fixed monthly deposits in RDs.</p>
                                                         </div>
@@ -298,7 +298,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/potd'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/9.png"} width="30px" height="30px" />
                                                             <h4>Post Office Term Deposit Calc</h4>
                                                             <p> POFD or POTD is the oldest and preferred form of investment offered by the Indian Postal Services. They are considered as safe as the Government of India backs them. Hence it was a famous investment avenue for the previous generations.</p>
                                                         </div>
@@ -309,7 +309,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/pord'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/10.png"} width="30px" height="30px" />
                                                             <h4>Post Office Recurring Deposit Calc</h4>
                                                             <p>Post Office Recurring Deposits are deposits that allow you to save regularly on a monthly basis.</p>
                                                         </div>
@@ -319,7 +319,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/calculate/pomis'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-th"></i>
+                                                            <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/11.png"} width="30px" height="30px" />
                                                             <h4>Post Office Monthly Investment Calc</h4>
                                                             <p>The Post Office Monthly Income Scheme (POMIS) is a Government of India backed small savings scheme that allows the investor to set aside a specific amount every month</p>
                                                         </div>
@@ -329,7 +329,7 @@ class Landing extends Component {
                                                 <div className="col-sm-6 col-lg-3">
                                                     <Link to={process.env.PUBLIC_URL + '/pages/404'}>
                                                         <div className="icon-box">
-                                                            <i className="icon-delicious"></i>
+                                                        <Image margin={{ bottom: "20px" }} src={process.env.PUBLIC_URL + "/assets/images/icons/12.png"} width="30px" height="30px" />
                                                             <h4>We are building more calculators ... wait up !</h4>
                                                             {/* <p>NSC is one of best savings bond provided by Indian Government Savings Bond. As NSC is proving tax benefit up to 150000 rupees it is mainly used for income tax saving.</p> */}
                                                         </div>

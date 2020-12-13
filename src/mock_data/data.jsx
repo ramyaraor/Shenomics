@@ -1,9 +1,6 @@
 
 // Here goes the About Section
 
-export const mutualfunds_simpleterms = ["Investors pool their Money in a fund", "A Professional Manager invests in a diverse set of securities",
-    "Investment returns generated (gains or losses are shared by investors)"];
-
 export const mutualfunds_about = [
     {
         highlighter: "What",
@@ -36,43 +33,9 @@ export const mutualfunds_about = [
         answer_in_steps: ["A top-down approach is one where the macro-economic factors (market situation) are analyzed first and then the industry is selected, following which company-specific matters are looked at", "A bottom-up approach first considers the company-related matters and then evaluates the industry, following which the macro-economic factors are considered."]
     },
     {
-        highlighter: "Advantages",
+        highlighter: "Working",
         question: "of mutual funds? ",
-        advantages:
-            [
-                {
-                    info: 'Professional management',
-                    details: 'They are managed professionally by Asset Management Companies that reduce the burden on your part as an investor leaving the main task of fund allocation to the experts who know it best ',
-                },
-                {
-                    info: 'Cost-effective',
-                    details: 'Cost of investment research, infrastructure, and operational charges are not borne by the investor due to end-to-end management of the fund being taken up by the AMC.',
-                },
-                {
-                    info: 'Diversification',
-                    details: 'The biggest advantage of Mutual Funds is the diversification. It spreads your money across various sectors and hence reduces risk.',
-                },
-                {
-                    info: 'Liquidity',
-                    details: 'You can easily move your money in and out of mutual funds',
-                },
-                {
-                    info: 'Tax benefits',
-                    details: 'Various tax benefits are available for investments in Mutual Funds.',
-                },
-                {
-                    info: 'Convenient Options',
-                    details: 'Investors can structure their liquidity preference and tax position according to their convenience.',
-                },
-                {
-                    info: 'Regulatory comfort',
-                    details: 'Mutual Funds are regulated by SEBI which has mandated strict checks and balances in the structure of the Mutual funds. Mutual funds hence offer that kind of protection to the investor.',
-                },
-                {
-                    info: 'A systematic approach to investments ',
-                    details: 'Through plans that are regular and timely, mutual funds help people develop a disciplined approach to financial investments. Systematic Investment Plan (SIP), Systematic Transfer Plan (STP), and Systematic Withdrawal Plan (SWP)',
-                },
-            ],
+        answer_in_steps: ["Investors pool their Money in a fund", "A Professional Manager invests in a diverse set of securities", "Investment returns generated (gains or losses are shared by investors)"],
     },
 ];
 
@@ -3904,4 +3867,75 @@ export const sip_featfact = [{
         ],
 }
 ];
+
+export const mf_featfact = [{
+    features:
+        [
+            {
+                f_highlighter: 'A systematic approach to investments',
+                f_details: 'Through plans that are regular and timely, mutual funds help people develop a disciplined approach to financial investments. Systematic Investment Plan (SIP), Systematic Transfer Plan (STP), and Systematic Withdrawal Plan (SWP)',
+            },
+            {
+                f_highlighter: 'Liquidity',
+                f_details: 'You can easily move your money in and out of mutual funds',
+            },
+            {
+                f_highlighter: 'Cost-effective',
+                f_details: 'Cost of investment research, infrastructure, and operational charges are not borne by the investor due to end-to-end management of the fund being taken up by the AMC.',
+            },
+            {
+                f_highlighter: 'Tax benefits',
+                f_details: 'Various tax benefits are available for investments in Mutual Funds.',
+            },
+            {
+                f_highlighter: 'Diversification',
+                f_details: 'The biggest advantage of Mutual Funds is the diversification. It spreads your money across various sectors and hence reduces risk.',
+            },
+            {
+                f_highlighter: 'Professional management',
+                f_details: 'They are managed professionally by Asset Management Companies that reduce the burden on your part as an investor leaving the main task of fund allocation to the experts who know it best',
+            },
+            {
+                ff_highlighter: 'Convenient Options',
+                ff_details: 'Investors can structure their liquidity preference and tax position according to their convenience.',
+            },
+            {
+                ff_highlighter: 'Regulatory comfort',
+                ff_details: 'Mutual Funds are regulated by SEBI which has mandated strict checks and balances in the structure of the Mutual funds. Mutual funds hence offer that kind of protection to the investor.',
+            },
+        ],
+},
+{
+    factors:
+        [
+            {
+                ff_highlighter: 'Lump-sum or SIP',
+                ff_details: 'Lump sum is a one-time investment. If one has a substantial disposable amount in hand, then they may opt for making a lump sum investment. However, only an individual with a higher risk tolerance should do that. Regular investors are, however, advised to invest through a Systematic Investment Plan, or an SIP. For example, instead of investing Rs 60,000 in one go, one can invest Rs 5,000 every month through an SIP. SIPs diversify over time and meet the risk of timing cost. Benefit of rupee cost averaging kicks in over a period of time, especially when one gets an opportunity to buy at lows.',
+            },
+            {
+                ff_highlighter: 'Selecting a good mutual fund',
+                ff_details: 'When making investments, one should consider risk-adjusted returns rather than focusing on maximising returns, since the latter could result in taking undue risks. The factors to be mindful of are the pedigree of the fund house, their track record in managing investments across market cycles, to name a few. Being invested in a good scheme over the long-term can surely aid the investor in having a good investment experience',
+            },
+            {
+                ff_highlighter: 'Check the Investment Allocation',
+                ff_details: 'One should check about where is the money actually being invested in? Is only debt or debt + equity or only equity? And in that too in which bifurcation. The choice of asset class is very important and it should have features aligned with the investment objectives.',
+            },
+            {
+                ff_highlighter: 'Opportunity cost',
+                ff_details: 'Opportunity cost refers to a benefit that you as an investor could have achieved, if you hadn’t to take this course of action. Basically, it means checking out returns of other avenues of investments which you can invest in instead of investing in a mutual fund.',
+            },
+            {
+                ff_highlighter: 'Volatility Measure',
+                ff_details: 'One should check returns given by a fund during different time periods and compare them with a benchmark, usually an index and other funds in the same category. “This will help you to know how volatile is the fund as compared to other funds and if it is a correct fund for you, considering your investments attributes,” informs Angirish.',
+            },
+            {
+                ff_highlighter: 'Inquire regarding the taxation effect',
+                ff_details: 'It is important that you inquire of the tax liability arising from a particular scheme, before you plan to invest your money in it.',
+            },
+        ],
+}
+];
+
+
+
 

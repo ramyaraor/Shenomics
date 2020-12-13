@@ -2,14 +2,13 @@ import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
 import isotope from 'isotope-layout';
 import imagesLoaded from 'imagesloaded';
-import { Book } from 'grommet-icons';
 
 import store from '../store';
 
 import MobileMenu from './common/header/common/mobile-menus/menu-3';
 import OuterOverlay from './common/overlay/outer-overlay';
 import { Box, Text, Heading } from 'grommet-v2';
-import { Info } from 'grommet-icons'
+import { Info, Book } from 'grommet-icons';
 
 // import Utils
 import { isotopeLoad, scrollToElement, mobileMenu } from '../utils/utils';
@@ -61,7 +60,6 @@ class Landing extends Component {
                     <header id="header">
                         <div className="container-lg">
                             {/* 3 main modules */}
-                            <Box basis flexDisplay>
                             <div className="header-main">
                                 <ul className="menu">
                                     <li>
@@ -75,19 +73,21 @@ class Landing extends Component {
                                     </li>
                                 </ul>
                             </div>
-                            {bigScreen === true ?
-                                (<Box direction="row" align="baseline" pad={{ left: "1000px" }} flex="grow">
-                                    <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
-                                    <Text size="16px" color="black" weight={450}>finances</Text>
-                                </Box>) :
-                                (<Box direction="row" align="baseline" pad={{ left: "200px" }} flex="grow">
-                                    <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
-                                    <Text size="16px" color="black" weight={450}>finances</Text>
-                                </Box>)
-                            }
-                            </Box>
+                            <div className="header-right">
+                                {bigScreen === true ?
+                                    (<Box direction="row" align="baseline" pad={{ left: "1000px" }}>
+                                        <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
+                                        <Text size="16px" color="black" weight={450}>finances</Text>
+                                    </Box>) :
+                                    (<Box direction="row" align="baseline" pad={{ left: "220px" }}>
+                                        <Book size="medium" color="green" fill /><Text size="34px" color="#c96" weight={550}>She</Text>
+                                        <Text size="16px" color="black" weight={450}>finances</Text>
+                                    </Box>)
+                                }
+                            </div>
                         </div>
                     </header>
+
                     <div id="main">
                         <section className="banner section-dark mb-0" style={{ backgroundColor: "#222" }}>
                             <img src={`${process.env.PUBLIC_URL}/assets/images/demos-img/header_splash.jpg`} alt="splash" width="1920" height="1120" />
@@ -95,14 +95,14 @@ class Landing extends Component {
                                 (<div className="banner-text text-center">
                                     <Text color="black" size="46px" weight={500}>Getting started</Text>
                                     <Heading level={5}>Here's your first step towards Financial Independence !! </Heading>
-                                    <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="16px" weight={650}>Explore Our First Module</Text></Link></p>
+                                    <p className="mb-0"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target=".section-learn" onClick={scrollToElement}><Text color="black" size="16px" weight={650}>Explore Our First Module</Text></Link></p>
                                 </div>) :
                                 (
 
                                     <div className="banner-text text-center">
                                         <Box pad={{ bottom: "550px" }}>
                                             <Heading level={6}>Here's your first step towards Financial Independence !!  <Text margin="none" size="14px" weight={600}>Learn. Calculate. Invest.</Text> </Heading>
-                                            <p className="topStyle"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target="#scroll-to-content" onClick={scrollToElement}><Text color="black" size="12px" weight={650}>Explore Our First Module</Text></Link></p>
+                                            <p className="topStyle"><Link to="#" className="btn btn-primary btn-outline goto-demos" data-target=".section-learn" onClick={scrollToElement}><Text color="black" size="12px" weight={650}>Explore Our First Module</Text></Link></p>
                                         </Box>
                                     </div>
                                 )

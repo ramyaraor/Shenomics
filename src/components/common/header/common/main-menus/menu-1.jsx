@@ -59,15 +59,14 @@ class MainMenu extends BaseMenu {
                         </li> */}
                 <li>
                     { bigScreen === true ? 
-
-                    (<Box pad="xsmall" margin="small" border={{ color: "#c96" }} round="medium">
+                    (<Box pad={{ top:"03px", bottom:"03px", left: "03px" , right: "05px"}} margin="small" border={{ color: "#c96" }} round="medium">
                         <Link to={`${process.env.PUBLIC_URL}/`}>
                             <Box align="baseline" direction="row">
                                 <Book size="medium" color="green" /><Text size="34px" color="#c96" weight={550}>She</Text>
                                 <Text size="16px" color="black" weight={450}>finances</Text>
                             </Box>
                         </Link>
-                    </Box>) : (<Box pad="xsmall" margin="small" border={{ color: "#c96" }} round="medium">
+                    </Box>) : (<Box pad="xxsmall"  border={{ color: "#c96" }} margin="small"round="medium">
                         <Link to={`${process.env.PUBLIC_URL}/`}>
                             <Box align="baseline" direction="row">
                                 <Book size="medium" color="green" /><Text size="24px" color="#c96" weight={550}>She</Text>

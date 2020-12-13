@@ -3896,12 +3896,12 @@ export const mf_featfact = [{
                 f_details: 'They are managed professionally by Asset Management Companies that reduce the burden on your part as an investor leaving the main task of fund allocation to the experts who know it best',
             },
             {
-                ff_highlighter: 'Convenient Options',
-                ff_details: 'Investors can structure their liquidity preference and tax position according to their convenience.',
+                f_highlighter: 'Convenient Options',
+                f_details: 'Investors can structure their liquidity preference and tax position according to their convenience.',
             },
             {
-                ff_highlighter: 'Regulatory comfort',
-                ff_details: 'Mutual Funds are regulated by SEBI which has mandated strict checks and balances in the structure of the Mutual funds. Mutual funds hence offer that kind of protection to the investor.',
+                f_highlighter: 'Regulatory comfort',
+                f_details: 'Mutual Funds are regulated by SEBI which has mandated strict checks and balances in the structure of the Mutual funds. Mutual funds hence offer that kind of protection to the investor.',
             },
         ],
 },

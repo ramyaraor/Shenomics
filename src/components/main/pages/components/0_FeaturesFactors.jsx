@@ -30,7 +30,6 @@ export default function FF({ featfact_data, feat_name, fact_name }) {
             <Box pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
                 <Box background="light-1" round="05px" margin="small" elevation="medium" gap="medium" border={{ color: "rgba(204, 153, 102, 0.2)", size: "5px" }} pad="small" >
                     <Heading level={2} size="medium" margin="small" style={{ textAlign: "center" }}>{feat_name} </Heading>
-                    <Text size="34px" textAlign="center" margin="small" weight={550}> {feat_name} </Text>
                     {
                         featfact_data.map((item) => (
                             item.features && item.features.map((it) => it.f_highlighter && it.f_highlighter.length > 0 ?

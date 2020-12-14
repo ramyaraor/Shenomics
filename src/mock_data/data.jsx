@@ -258,11 +258,6 @@ export const elss_about = [
         answer_in_steps: ["ELSS is the best investment for salaried employees as well as first-time investors.", "ELSS has many benefits over the traditional tax saving deposits like FD, NPS, etc. It has the lowest lock-in period for only 3 years. ", "Investments of up to 1.5 Lac done in ELSS Mutual Funds are eligible for tax deduction under section 80C of the Income Tax Act."],
     },
     {
-        highlighter: "Annal",
-        question: "Scholarship offered by this women",
-        answer_in_steps: ["I to III - Rs.300/- for each class", "IV - Rs. 500/-", "V - Rs. 600/-", "VI to VII - Rs. 700/- for each class", "VIII - Rs. 800/-", "IX to X - Rs. 1000/-"]
-    },
-    {
         highlighter: "What",
         question: "are some things to keep in mind before starting ELSS-Mutual Fund?",
         answer_in_steps: ["ELSS takes 5-7 years to stabilize. So not keeping a short time horizon could be beneficial for the investors. Instead of making it a short-term investment and making a withdrawal during maturity, It's advisable to let it grow as it is.", "As there is equity exposure, higher returns can be expected but however there is risk involved. Timing is important and one must ensure that it is utilized. "]

@@ -11,10 +11,18 @@ const defaultProps = {
     stocks_abbreviation_data: '',
 };
 
+const resizeWidth = window.innerWidth || document.body.clientWidth;
+var resizer;
+if (resizeWidth > 1000) {
+    resizer = "370px";
+} else {
+    resizer = "0px";
+}
+
 export default function Abbreviation({ stocks_abbreviation_data }) {
     return (
         <React.Fragment>
-            <Box direction="column" gap="large" pad={{ horizontal: "370px" }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
+            <Box direction="column" gap="large" pad={{ horizontal: resizer }} margin={{ top: "25px", bottom: "25px" }} background="light-1">
                 <Text size="24px" weight={450} margin={{ top: "30px"}} pad="small" style={{ textAlign: "center" }}> Here are some useful info </Text>
                 {
                     stocks_abbreviation_data.map((item, index) => (

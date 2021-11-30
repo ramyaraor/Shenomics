@@ -19,16 +19,14 @@ export default function NPS_Calculator({ headerdisplay }) { // done
     }
     // resizer
     const resizeWidth = window.innerWidth || document.body.clientWidth;
-    var resizer, headingWidth, bigScreen, RangeInputWidth, textSize;
+    var resizer, headingWidth, bigScreen, textSize;
     if (resizeWidth > 1000) {
-        resizer = "370px";
-        RangeInputWidth = "400px"
+        resizer = "15%";
         headingWidth = "500px"
         bigScreen = true;
         textSize = "20px";
     } else {
         resizer = "0px";
-        RangeInputWidth = "280px"
         bigScreen = false;
         headingWidth = "600px";
         textSize = "16px";
@@ -47,7 +45,6 @@ export default function NPS_Calculator({ headerdisplay }) { // done
                     />
                 </Box>
                 <RangeInput
-                    style={{ width: RangeInputWidth }}
                     min={501}
                     max={150000}
                     step={1}
@@ -67,7 +64,6 @@ export default function NPS_Calculator({ headerdisplay }) { // done
                     />
                 </Box>
                 <RangeInput
-                    style={{ width: RangeInputWidth }}
                     min={1}
                     max={15}
                     step={0.5}
@@ -87,7 +83,6 @@ export default function NPS_Calculator({ headerdisplay }) { // done
                     />
                 </Box>
                 <RangeInput
-                    style={{ width: RangeInputWidth }}
                     min={1}
                     max={60}
                     step={1}

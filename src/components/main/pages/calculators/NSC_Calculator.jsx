@@ -21,7 +21,7 @@ export default function NSC_Calculator({ headerdisplay }) {
     var resizer;
     var bigScreen;
     if (resizeWidth > 1000) {
-        resizer = "370px";
+        resizer = "15%";
         bigScreen = true;
     } else {
         resizer = "0px";

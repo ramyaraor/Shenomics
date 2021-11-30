@@ -15,7 +15,7 @@ const defaultProps = {
 const resizeWidth = window.innerWidth || document.body.clientWidth;
 var resizer, marginBox;
 if (resizeWidth > 1000) {
-    resizer = "370px";
+    resizer = "15%";
     marginBox = "20px";
 } else {
     resizer = "0px";

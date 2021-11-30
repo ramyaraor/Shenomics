@@ -19,7 +19,7 @@ const defaultProps = {
 const resizeWidth = window.innerWidth || document.body.clientWidth;
 var resizer;
 if (resizeWidth > 1000) {
-    resizer = "370px";
+    resizer = "15%";
 } else {
     resizer = "0px";
 }
